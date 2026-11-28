@@ -2,8 +2,19 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-11-28T07:07:24.012Z",
+  "updatedAt": "2026-11-28T19:45:54.075Z",
   "daily": [
+    {
+      "id": "ihacx8",
+      "title": "How spy drama ‘Vivant’ set off a furor — and a fervor",
+      "summary": "The second season of the hit spy thriller from TBS proves the whole isn't always greater than the sum of its parts.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/culture/2026/11/28/tv-streaming/vivant-season-2-controversies/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576297.jpg",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "sample": false
+    },
     {
       "id": "3yi9ge",
       "title": "Number of births in Japan rises for the first time in 11 years",
@@ -35,6 +46,17 @@
       "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/japan-nuclear-submarines-security-documents/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/thumbs/400x400/576444.jpg",
       "publishedAt": "2026-11-28T05:48:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "u4vdt7",
+      "title": "Evidence of deepest explosive volcanic eruption found in Pacific trench",
+      "summary": "The researchers are trying to understand how these explosive eruptions occurred at a depth of 6,500 meters below the surface.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/11/28/world/science-health/deepest-explosive-volcanic-eruption/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/28/thumbs/400x400/576440.jpg",
+      "publishedAt": "2026-11-28T03:57:00.000Z",
       "sample": false
     },
     {
@@ -234,7 +256,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/575710.jpg",
       "publishedAt": "2026-11-27T23:00:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "hjj0lc",
       "title": "Kobe city government proposes tax on vacant condo units",
@@ -300,9 +324,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576351.jpg",
       "publishedAt": "2026-11-27T07:17:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "9qlduj",
       "title": "Sony launches its new Walkman series, with a price tag of up to ¥655,000",
@@ -312,28 +334,6 @@
       "url": "https://www.japantimes.co.jp/business/2026/11/27/companies/new-sony-walkman/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576361.jpg",
       "publishedAt": "2026-11-27T07:01:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "14pyfi",
-      "title": "Japan releases new guidelines on use of AI by Self-Defense Forces",
-      "summary": "The new guidelines build on the Defense Ministry's basic policy for promoting the use of artificial intelligence, released in 2024.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/11/27/japan/self-defense-forces-ai-use/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576348.jpg",
-      "publishedAt": "2026-11-27T06:30:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "tpkh37",
-      "title": "NFL serves up trio of thrilling finishes on Thanksgiving",
-      "summary": "The Buffalo Bills edged the Kansas City Chiefs 13-10 in a heavyweight AFC matchup, and the Philadelphia Eagles 21-point third-quarter deficit to beat the Dallas Cowboys.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/sports/2026/11/27/more-sports/nfl-thanksgiving-day-games/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/27/thumbs/400x400/576355.jpg",
-      "publishedAt": "2026-11-27T06:28:00.000Z",
       "sample": false
     }
   ],
