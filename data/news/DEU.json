@@ -2,8 +2,52 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-11-29T20:11:58.359Z",
+  "updatedAt": "2026-11-30T07:20:49.739Z",
   "daily": [
+    {
+      "id": "jy4psj",
+      "title": "India news: Parliament to debate introducing a quota for female members",
+      "summary": "The opposition has accused the Modi government of using a proposed women's quota as a pretext to redraw the electoral map of India.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-news-parliament-to-debate-introducing-a-quota-for-female-members/live-80094419?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-11-30T06:46:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "24zaem",
+      "title": "Pakistani astronaut returns from China's space station",
+      "summary": "A Pakistani national who went to China's space station for a brief stay returned to Earth on Monday. Muhammad Zeeshan Ali became the first foreign astronaut to visit China's Tiangong space station.",
+      "category": "health",
+      "source": "dw",
+      "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-11-30T04:19:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "az4ihm",
+      "title": "Spain's conservatives and far-right win general election",
+      "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-11-29T23:16:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "blxtjx",
+      "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+      "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-11-29T20:33:00.000Z",
+      "sample": false
+    },
     {
       "id": "wnvw6d",
       "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
@@ -73,25 +117,16 @@
     {
       "id": "n47w1c",
       "title": "Germany news: Christmas tree fires prompt safety warning",
-      "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions. Follow DW for the latest.",
+      "summary": "German insurers and firefighters are warning of Christmas tree and candle fire risks after a rise in festive season incidents. Meanwhile, pension reform is causing fresh coalition tensions.",
       "category": "military",
       "source": "dw",
       "url": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-11-29T08:34:00.000Z",
       "sample": false
-    },
-    {
-      "id": "gi07l6",
-      "title": "Polls close in Spain's snap election, as voters turn out in numbers",
-      "summary": "Voter turnout shortly before polls closed reached 68%, surpassing the total turnout of the last election. The results could bring an end to Pedro Sanchez's center-left leadership.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/polls-close-in-spain-s-snap-election-as-voters-turn-out-in-numbers/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-29T07:59:00.000Z",
-      "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "3xc9wn",
       "title": "India, Denmark adopt five-year action plan to boost ties",
@@ -179,9 +214,7 @@
       "image": null,
       "publishedAt": "2026-11-28T20:39:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "z9jj3",
       "title": "UK pensions department confirms cyberattack",
@@ -191,39 +224,6 @@
       "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-11-28T19:16:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "4j1b32",
-      "title": "Afghanistan: Several killed in blast near middle school",
-      "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-28T17:35:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "63ceee",
-      "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-      "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-28T17:28:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "uq8xad",
-      "title": "Albania: Clashes erupt at anti-government protest in Tirana",
-      "summary": "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation. Clashes broke out as police used tear gas and water cannons against demonstrators.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-28T16:34:00.000Z",
       "sample": false
     },
     {
@@ -818,28 +818,6 @@
       "url": "https://www.dw.com/en/germany-s-early-start-pension-can-child-investment-accounts-help/a-79852185?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-11-23T09:26:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "4f2r41",
-      "title": "Germany news: Metalworkers go on strike as pay dispute heats up",
-      "summary": "Germany's biggest union is calling for more strikes over heated pay disputes with car makers like Mercedes and shipyards among the companies impacted. Meanwhile, a Berlin hospital fire leaves many injured.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/germany-news-metalworkers-go-on-strike-as-pay-dispute-heats-up/live-80015633?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-23T07:11:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "bb0h95",
-      "title": "Rule-breaking is contagious — and good examples barely help",
-      "summary": "Seeing someone break a rule makes people more likely to break it too, a new study has found, especially when the rule-breaker is on their side politically. Watching others behave well barely made a difference.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-23T06:33:00.000Z",
       "sample": false
     }
   ],
