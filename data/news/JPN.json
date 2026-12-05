@@ -2,8 +2,19 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-12-05T06:56:49.814Z",
+  "updatedAt": "2026-12-05T20:08:50.386Z",
   "daily": [
+    {
+      "id": "a8l1r1",
+      "title": "How Japan shaped Monet —and how he shaped Japan",
+      "summary": "A century after Monet's death on Dec. 5, 1926, exhibitions around the world have spent the year celebrating his work. Japan has been among the most enthusiastic participants.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/05/art/claude-monet-japan-paintings/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577410.jpg",
+      "publishedAt": "2026-12-05T12:33:00.000Z",
+      "sample": false
+    },
     {
       "id": "sjdlqe",
       "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
@@ -160,7 +171,7 @@
     },
     {
       "id": "ph1hia",
-      "title": "Rakuten securities eyes compensation for data breach victims",
+      "title": "Rakuten Securities eyes compensation for data breach victims",
       "summary": "An investigative team of experts from the parent firm, Mizuho Financial Group and others, has been set up to determine the full extent of the breach.",
       "category": "politics",
       "source": "japan-times",
@@ -256,7 +267,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/576947.jpg",
       "publishedAt": "2026-12-04T23:00:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "iv0v80",
       "title": "Japanese TV looked beyond its borders in 2026",
@@ -322,19 +335,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577619.jpg",
       "publishedAt": "2026-12-04T09:12:00.000Z",
       "sample": false
-    },
-    {
-      "id": "irq58d",
-      "title": "Classics revived, Grand Theft AI: Gaming’s wild 2026",
-      "summary": "A remake of a 1998 classic might be the year's best game, but the most consequential story of the year happened away from controllers.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/life/2026/12/04/digital/japan-games-2026/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/576862.jpg",
-      "publishedAt": "2026-12-04T08:22:00.000Z",
-      "sample": false
     }
   ],
-  "weekly": [],
   "developing": []
 }
