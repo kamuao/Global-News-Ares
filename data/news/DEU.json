@@ -2,15 +2,70 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-05T20:08:48.280Z",
+  "updatedAt": "2026-12-06T06:47:00.605Z",
   "daily": [
     {
-      "id": "tlfzsv",
-      "title": "Pakistan: Three foreign nationals killed in mine attack",
-      "summary": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+      "id": "3r0ppy",
+      "title": "Less sex, fewer children: How technology is changing our sexuality",
+      "summary": "People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be partly to blame.",
+      "category": "technology",
+      "source": "dw",
+      "url": "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-06T06:19:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "w3tl87",
+      "title": "Germany is desperately seeking its fighter jet of the future",
+      "summary": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
       "category": "military",
       "source": "dw",
-      "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-06T06:10:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "h6bm64",
+      "title": "Barrow seeking third term in Gambia's presidential election",
+      "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+      "category": "economy",
+      "source": "dw",
+      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-06T05:56:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "vgvysf",
+      "title": "Human remains found after shark attack on surfer in Australia",
+      "summary": "A surfboard was also found by the search and rescue operation launched after the reported shark attack.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-06T01:49:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "e2n5pk",
+      "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+      "summary": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-05T22:20:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "4s5v2",
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "summary": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces killed all seven gunmen.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-05T20:01:00.000Z",
       "sample": false
@@ -82,17 +137,6 @@
       "sample": false
     },
     {
-      "id": "h6bm64",
-      "title": "Barrow seeking third term in Gambia's presidential election",
-      "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
-      "category": "economy",
-      "source": "dw",
-      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-05T10:56:00.000Z",
-      "sample": false
-    },
-    {
       "id": "a4e7y6",
       "title": "The far-right AfD has a pathway to power in Saxony-Anhalt",
       "summary": "Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.",
@@ -124,14 +168,16 @@
       "image": null,
       "publishedAt": "2026-12-05T07:46:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
-      "id": "ul8071",
-      "title": "Bland times for India's SpiceJet: Airline halts flights over cash woes",
-      "summary": "India's SpiceJet airline is experiencing financial turbulence. Parliament will begin its winter session December 21. Political heat is likely to soar following the approval of a bill to expand the legislature. Follow DW.",
+      "id": "r6kfx9",
+      "title": "India news: Dozens dead in Odisha after consuming illicit alcohol",
+      "summary": "At least 34 people have died and 96 others are undergoing treatment after allegedly consuming spurious liquor in Odisha. DW has the latest.",
       "category": "politics",
       "source": "dw",
-      "url": "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/india-news-dozens-dead-in-odisha-after-consuming-illicit-alcohol/live-80147575?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-05T06:30:00.000Z",
       "sample": false
@@ -181,30 +227,6 @@
       "sample": false
     },
     {
-      "id": "x8f2nz",
-      "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
-      "summary": "Sextortion networks based in Nigeria and Ivory Coast targeted thousands of victims, including teenagers, across the US, Canada and countries in Europe.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/meta-bans-1-8m-accounts-tied-to-west-africa-sextortion/a-80147087?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-04T23:22:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "5wxn1o",
-      "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-      "summary": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-04T23:02:00.000Z",
-      "sample": false
-    }
-  ],
-  "weekly": [
-    {
       "id": "zvnq2",
       "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
       "summary": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
@@ -213,17 +235,6 @@
       "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-04T20:03:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ht0yb1",
-      "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-      "summary": "A federal appeals court overturned a ruling pausing the execution of the ex-Army major convicted of killing 13 people at Fort Hood in 2009. Hasan appealed to the US Supreme Court for a temporary stay but did not succeed.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-04T19:54:00.000Z",
       "sample": false
     },
     {
@@ -686,28 +697,6 @@
       "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-11-29T19:14:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "j8o0js",
-      "title": "How East Germany turbocharged Vietnam's coffee industry",
-      "summary": "When East Germany could no longer afford to import coffee, it introduced a substitute blend containing rye and chicory in 1977. A public outcry ensued. The solution to the problem lay 9,000 kilometers away — in Vietnam.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-29T05:16:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "mnc8j0",
-      "title": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
-      "summary": "We live in an era of overlapping crises, from wars and inflation to climate change and energy shortages. Researchers say the resulting sense of powerlessness is driving support for more radical political change.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/wars-climate-crisis-energy-insecurity-fuel-support-for-disruptive-politics/a-80076740?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-11-29T05:15:00.000Z",
       "sample": false
     }
   ],
