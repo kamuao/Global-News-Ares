@@ -2,8 +2,30 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-06T20:09:19.627Z",
+  "updatedAt": "2026-12-07T07:17:23.264Z",
   "daily": [
+    {
+      "id": "13mbi6",
+      "title": "US military kills 2 in Caribbean boat strike",
+      "summary": "No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-07T01:28:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "4pmmx0",
+      "title": "US F-16 downed near Iran mistakenly targeted by own side, US says",
+      "summary": "The US military says a preliminary assessment points to \"incorrect targeting\" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as \"friendly fire.\"",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-06T23:26:00.000Z",
+      "sample": false
+    },
     {
       "id": "cxq23v",
       "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
@@ -13,6 +35,17 @@
       "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-06T19:30:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "t2hzw9",
+      "title": "Israel: Gadi Eisenkot tells president he can form government",
+      "summary": "Israel's opposition leader Gadi Eisenkot says he can form a government after weeks of talks. The former military chief still needs to win a vote in parliament before he can replace Benjamin Netanyahu.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-06T19:20:00.000Z",
       "sample": false
     },
     {
@@ -40,7 +73,7 @@
     {
       "id": "z6ornk",
       "title": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
-      "summary": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia. DW has more",
+      "summary": "Ukraine's president is making a surprise visit to boost ties with London. Meanwhile, Ukrainian emergency services said 24 people were injured in Russian strikes in Zaporizhzhia.",
       "category": "politics",
       "source": "dw",
       "url": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-xml-mrss",
@@ -82,12 +115,12 @@
       "sample": false
     },
     {
-      "id": "fnkcnw",
-      "title": "Huge car bomb exploded near Pakistani copper mine, officials say",
+      "id": "ke41kt",
+      "title": "Car bomb used in militant attack on Pakistani mine, officials say",
       "summary": "Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.",
       "category": "politics",
       "source": "dw",
-      "url": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-06T13:51:00.000Z",
       "sample": false
@@ -113,7 +146,9 @@
       "image": null,
       "publishedAt": "2026-12-06T09:40:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "3r0ppy",
       "title": "Less sex, fewer children: How technology is changing our sexuality",
@@ -168,9 +203,7 @@
       "image": null,
       "publishedAt": "2026-12-05T22:20:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "4s5v2",
       "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
@@ -191,17 +224,6 @@
       "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-05T19:26:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "4ln6h8",
-      "title": "Yemen: Saudi coalition launches operation against Houthis",
-      "summary": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-05T18:17:00.000Z",
       "sample": false
     },
     {
@@ -251,7 +273,7 @@
     {
       "id": "udky4n",
       "title": "Germany news: Steinmeier urges Israel to pursue two-state solution",
-      "summary": "Frank-Walter Steinmeier has renewed his call for a two-state solution during a visit to Israel. The German president is on a tour of the Middle East that also includes stops in Qatar and Jordan. DW has more.",
+      "summary": "Frank-Walter Steinmeier has renewed his call for a two-state solution during a visit to Israel. The German president is on a tour of the Middle East that also includes stops in Qatar and Jordan.",
       "category": "politics",
       "source": "dw",
       "url": "https://www.dw.com/en/germany-news-steinmeier-urges-israel-to-pursue-two-state-solution/live-80147897?maca=en-rss-en-all-1573-xml-mrss",
