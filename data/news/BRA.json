@@ -2,8 +2,19 @@
   "id": "BRA",
   "name": "Brazil",
   "sample": false,
-  "updatedAt": "2026-12-08T01:39:11.918Z",
+  "updatedAt": "2026-12-08T17:56:16.417Z",
   "daily": [
+    {
+      "id": "zdoinu",
+      "title": "Brazilian Women Undertake Expedition to Antarctica's Highest Point",
+      "summary": "Exploring inhospitable environments in the solar system will present challenges that no expedition on Earth can simulate. But there is much to learn from experiences on Earth, and a Brazilian mission is trying to push the boundaries of what can be validated here with a journey to Mount Vinson, Antarctica's highest peak",
+      "category": "environment",
+      "source": "folha",
+      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/world/2026/12/brazilian-women-undertake-expedition-to-antarcticas-highest-point.shtml",
+      "image": null,
+      "publishedAt": "2026-12-08T16:16:00.000Z",
+      "sample": false
+    },
     {
       "id": "d98j9q",
       "title": "Italian Neo-Fascist Movement Reaches Brazil and Mobilizes Italian Descendants",
@@ -25,7 +36,9 @@
       "image": null,
       "publishedAt": "2026-12-07T20:12:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "lqmbxn",
       "title": "'We Only Export Our Talent,' Says Brazilian Ballerina Living in U.S.",
@@ -58,9 +71,7 @@
       "image": null,
       "publishedAt": "2026-12-07T15:51:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "vcqqyz",
       "title": "Rubio and Vieira Speak by Phone as Brazil Demands U.S. Gestures to Overcome Political Crisis",
@@ -158,17 +169,6 @@
       "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/brazilian-court-upholds-suspension-of-flavio-bolsonaros-passports.shtml",
       "image": null,
       "publishedAt": "2026-12-01T22:11:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ib24h8",
-      "title": "Wildfire Smoke Worsens Air Quality in Brazil's Amazonas State, Where Classes Remain Suspended",
-      "summary": "The government of Amazonas state decided on Sunday (29) to keep in-person classes suspended at public schools in 25 municipalities because of air pollution. More than 400,000 children and teenagers are affected, with no date set for their return.\nLeia mais (12/01/2026 - 14h10)",
-      "category": "environment",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/wildfire-smoke-worsens-air-quality-in-brazils-amazonas-state-where-classes-remain-suspended.shtml",
-      "image": null,
-      "publishedAt": "2026-12-01T17:10:00.000Z",
       "sample": false
     }
   ],
