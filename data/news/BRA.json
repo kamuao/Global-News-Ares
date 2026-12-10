@@ -2,7 +2,7 @@
   "id": "BRA",
   "name": "Brazil",
   "sample": false,
-  "updatedAt": "2026-12-09T20:19:15.102Z",
+  "updatedAt": "2026-12-10T13:54:05.639Z",
   "daily": [
     {
       "id": "c3fz4f",
@@ -36,7 +36,9 @@
       "image": null,
       "publishedAt": "2026-12-09T16:12:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "c5rfes",
       "title": "Gold Mining in Northern Brazil's Volta Grande do Xingu Suspended as Prosecutors Warn of 'Serious Risk'",
@@ -47,9 +49,7 @@
       "image": null,
       "publishedAt": "2026-12-09T01:42:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "zdoinu",
       "title": "Brazilian Women Undertake Expedition to Antarctica's Highest Point",
@@ -147,28 +147,6 @@
       "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/el-nino-shrinks-amazon-lake-by-70.shtml",
       "image": null,
       "publishedAt": "2026-12-03T21:49:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "9h76yc",
-      "title": "S�o Paulo Court Orders Google to Pay for Keeping AI-Generated Fake Doctor Channels on YouTube",
-      "summary": "A S�o Paulo court ordered Google to pay R$2 million ($356,000) in collective moral damages for keeping monetized YouTube channels in which avatars created with generative artificial intelligence posed as doctors. The ruling can be appealed. The channels promoted cures without scientific evidence and primarily targeted ",
-      "category": "technology",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/sao-paulo-court-orders-google-to-pay-for-keeping-ai-generated-fake-doctor-channels-on-youtube.shtml",
-      "image": null,
-      "publishedAt": "2026-12-03T12:54:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ujj7la",
-      "title": "All Cities in Brazil's Northern Amap� State Under Emergency Declaration Due to Fires and Drought",
-      "summary": "Amap�, a state in northern Brazil, is facing a wildfire and drought crisis fueled by El Ni�o. In November alone, 1,951 fire hotspots were recorded, the third-highest number in the Amazon during the period, and all 16 municipalities in the state are under an emergency declaration recognized by the federal government thr",
-      "category": "environment",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/all-cities-in-brazils-northern-amapa-state-under-emergency-declaration-due-to-fires-and-drought.shtml",
-      "image": null,
-      "publishedAt": "2026-12-02T22:00:00.000Z",
       "sample": false
     }
   ],
