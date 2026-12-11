@@ -2,8 +2,668 @@
   "id": "GBR",
   "name": "United Kingdom",
   "sample": false,
-  "updatedAt": "2026-12-10T13:54:01.806Z",
+  "updatedAt": "2026-12-11T09:01:36.280Z",
   "daily": [
+    {
+      "id": "g6imh4",
+      "title": "UK economy stalls in October but overall growth robust",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+      "publishedAt": "2026-12-11T09:00:30.000Z",
+      "sample": false
+    },
+    {
+      "id": "4r7s9b",
+      "title": "UK life expectancy at highest-ever level but north-south divide widens",
+      "summary": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a9e/live/54feed50-f49a-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-11T08:54:46.000Z",
+      "sample": false
+    },
+    {
+      "id": "r1n7ww",
+      "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
+      "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/735bc140-f4bf-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-11T08:48:47.000Z",
+      "sample": false
+    },
+    {
+      "id": "u59wwq",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg",
+      "publishedAt": "2026-12-11T08:45:53.000Z",
+      "sample": false
+    },
+    {
+      "id": "huuixo",
+      "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+      "summary": "Security researcher says he gained access to information of world leaders and royals including Harry and Meghan\nThe UK government is urgently investigating claims a security researcher accessed the personal information of world leaders, including passports and visa information of prime ministers and royals, after findi",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+      "image": "https://i.guim.co.uk/img/media/6dc1d900193a04d85525a2744aec5cfa29cb3d07/1052_0_6195_4956/master/6195.jpg?width=140&quality=85&auto=format&fit=max&s=c38feaf3abb029138a69b62527bcbb9a",
+      "publishedAt": "2026-12-11T08:34:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "uly9cs",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "category": "technology",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7806/live/0f8f7050-f530-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-11T08:25:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "ekan1t",
+      "title": "At least 200 UK shopping centres need major redevelopment, experts say",
+      "summary": "About 40 ageing malls should be completely demolished, report suggests – but there are signs that the shift away from physical stores is slowing \nAt least 200 shopping centres need complete or major redevelopment into housing, hotels or leisure attractions due to an oversupply of shops in ageing UK malls, according to ",
+      "category": "society",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
+      "image": "https://i.guim.co.uk/img/media/e89b6878cf5c3db0c9c0157a048fd16558a26731/0_207_4741_3793/master/4741.jpg?width=140&quality=85&auto=format&fit=max&s=66594812e8f0c1803d219a7ce10f8cea",
+      "publishedAt": "2026-12-11T08:00:09.000Z",
+      "sample": false
+    },
+    {
+      "id": "2o8bq6",
+      "title": "UK economy stalled in October as consumers faced higher energy costs",
+      "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month\n\nBusiness live – latest updates\n\nBritain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East.\nFigures from the Office for National Stat",
+      "category": "military",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+      "image": "https://i.guim.co.uk/img/media/6d7fabdc1e534f27e695f1c3721f1889a11237a6/818_0_2710_2169/master/2710.jpg?width=140&quality=85&auto=format&fit=max&s=ad3ee71786b70fbe2e84d65180ed81f8",
+      "publishedAt": "2026-12-11T07:01:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "2yd31h",
+      "title": "Baby girl's rare condition identified after she couldn't lift her head up",
+      "summary": "Gracie-Jo's mum says she has been showing signs of improvement, even giggling for the first time.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg28ljg6njo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c54/live/645074d0-f3c4-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-11T06:25:09.000Z",
+      "sample": false
+    },
+    {
+      "id": "ya7xaw",
+      "title": "What GWR renationalisation means for passengers",
+      "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e47/live/8a20ce30-f49b-11f1-95e4-7551c3b45a6e.jpg",
+      "publishedAt": "2026-12-11T06:20:05.000Z",
+      "sample": false
+    },
+    {
+      "id": "wfdyvq",
+      "title": "Mice destroy £10k of donated toys before Christmas",
+      "summary": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cc2/live/fa466630-f4bd-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-11T06:19:42.000Z",
+      "sample": false
+    },
+    {
+      "id": "yxikvq",
+      "title": "All-night trains and extra police as city prepares for Fury v Joshua superfight",
+      "summary": "A crowd of more than 70,000 is expected for the heavyweight clash between the two Brits.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b875/live/991c9770-f52c-11f1-8f49-6bf71e046217.jpg",
+      "publishedAt": "2026-12-11T06:15:38.000Z",
+      "sample": false
+    },
+    {
+      "id": "dlomdp",
+      "title": "Women waiting months in Scotland for contraception appointments",
+      "summary": "There are 10,000 fewer procedures being done now in primary care than five years ago.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cw20x8851mpeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0141/live/e694fd10-f53d-11f1-9603-853cf5de6bc0.jpg",
+      "publishedAt": "2026-12-11T06:15:26.000Z",
+      "sample": false
+    },
+    {
+      "id": "5ioxb4",
+      "title": "Christmas gifts donated for 1,400 children",
+      "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b40/live/8d5bd640-f32d-11f1-bdf3-0bcad70d3196.jpg",
+      "publishedAt": "2026-12-11T06:15:25.000Z",
+      "sample": false
+    },
+    {
+      "id": "i17e8j",
+      "title": "School spent £10k on mentors trained in unproven mental health technique",
+      "summary": "Longridge High School in Preston paid \"facilitators\" linked to the Belief Coding wellness brand.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53c5/live/a1674670-e42c-11f1-99a1-253766e7ad8b.jpg",
+      "publishedAt": "2026-12-11T06:13:29.000Z",
+      "sample": false
+    },
+    {
+      "id": "8fjv5q",
+      "title": "Warnings over surgeon years before he was stopped",
+      "summary": "A BBC investigation finds concerns about Tony Dixon were raised years before he was suspended.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1yv478r8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d3/live/7b2cf5f0-f222-11f1-a094-5fdc692f3e33.png",
+      "publishedAt": "2026-12-11T06:11:46.000Z",
+      "sample": false
+    },
+    {
+      "id": "5k8dsy",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "category": "environment",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea5/live/199b8860-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+      "publishedAt": "2026-12-11T06:02:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "rv5pm5",
+      "title": "Heat pump grant scheme in England and Wales may run out of money, industry warns",
+      "summary": "Surge in applications for grant to help replace gas boilers means households could be turned away unless funding is increased\nRecord interest in green home upgrades has left the government’s heat pump grant scheme at risk of running short of cash, according to industry analysis.\nThe number of households applying for a ",
+      "category": "military",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/heat-pump-grant-scheme-england-wales-may-run-out-money-industry-warns",
+      "image": "https://i.guim.co.uk/img/media/75a996113ee1c34dbbd71e4df1e65dcf9f0f5170/342_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=d9bd46bdca8661a57dcc7fe5993ec70a",
+      "publishedAt": "2026-12-11T06:00:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "a7d4u2",
+      "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+      "summary": "Researchers raise concern over ‘newer threats’ to lung health amid increase in home wood-burning in England\nOlder people who heat their homes with solid fuel experience faster declines in their lung function, researchers have said.\nThe finding comes from a 19-year study of nearly 20,000 people aged over 50 and living i",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
+      "image": "https://i.guim.co.uk/img/media/9ef1de6e4f1974c28a31e9b0b3b0b0c805cf9bcd/1363_0_5724_4581/master/5724.jpg?width=140&quality=85&auto=format&fit=max&s=15bc4f5c6ba8c61514fa67327eedecb9",
+      "publishedAt": "2026-12-11T06:00:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "ssbfex",
+      "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
+      "summary": "Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures\nPeople who are close to gaining the right to remain in the UK permanently say they are stuck in limbo, deferring putting down roots and having children due to p",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration",
+      "image": "https://i.guim.co.uk/img/media/d233ca33b57189a568fac479f51399d78068c3c8/498_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=a3e9cd9110ac54410a9377c4380619bd",
+      "publishedAt": "2026-12-11T06:00:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "b3sy0h",
+      "title": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
+      "summary": "Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c528/live/506e68e0-f4bf-11f1-a11e-7d1d67700488.png",
+      "publishedAt": "2026-12-11T06:00:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "p7z4p3",
+      "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
+      "summary": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise\nTraditional English orchards generally contain apples and pears, but now fig trees are all the rage as the climate heats up, making it easier to grow the jammy fruit.\nGardening for night-time, with flowers whose sweet scent car",
+      "category": "environment",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+      "image": "https://i.guim.co.uk/img/media/0c6bd8e951cc274dbcbc7bbb79112981c7cb10db/0_217_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=43a2d28c313454d088e77bad0c9192df",
+      "publishedAt": "2026-12-11T05:01:47.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ysq4",
+      "title": "‘Extraordinary’ manuscript find suggests Shakespeare was being quoted even in his day",
+      "summary": "Lines from Much Ado About Nothing found among quotes compiled by law students to use in speeches soon after the play was published in 1600\nFour centuries after his death, William Shakespeare remains the most quoted author in the English language, his idioms and witticisms dominating dictionaries of quotations and shapi",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day",
+      "image": "https://i.guim.co.uk/img/media/2cf186172bf142998346ed155720ae52f7a67a36/0_0_3759_3005/master/3759.jpg?width=140&quality=85&auto=format&fit=max&s=af9f2412d058ca20271a7dbaaeef4bd1",
+      "publishedAt": "2026-12-11T05:00:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "i9uii1",
+      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+      "summary": "‘Incredible wins’ for student campaigns as survey finds most institutions have committed to divest from big oil\nA growing number of UK universities have cut ties with fossil fuel companies in the past 12 months, banning them from recruitment fairs and refusing to advertise roles in the industry, according to student ca",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "image": "https://i.guim.co.uk/img/media/7229393ae6efff85bfec6ad2bb20c56e8dcc384a/183_0_4859_3888/master/4859.jpg?width=140&quality=85&auto=format&fit=max&s=5f4d4d2ebf635ad981115c08f7e120db",
+      "publishedAt": "2026-12-11T05:00:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "ltgj0",
+      "title": "Burnham expected to be drawn into battle over new UN secretary general",
+      "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week\nAndy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week.\nThe leaders of the perman",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+      "image": "https://i.guim.co.uk/img/media/268238af3419ebf5c0badb29ccc74fd6be2b7763/764_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=ba067fbf68b04fabb12f39ec06165252",
+      "publishedAt": "2026-12-11T05:00:47.000Z",
+      "sample": false
+    },
+    {
+      "id": "5hxu2l",
+      "title": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
+      "summary": "Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-know daytime TV presenters.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e560/live/83f058c0-f4e9-11f1-8b27-0d794c29198a.png",
+      "publishedAt": "2026-12-11T04:52:26.000Z",
+      "sample": false
+    },
+    {
+      "id": "9sgtqd",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "category": "technology",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
+      "publishedAt": "2026-12-11T04:44:15.000Z",
+      "sample": false
+    },
+    {
+      "id": "yymf51",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+      "publishedAt": "2026-12-11T02:42:20.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3j2n3",
+      "title": "Chris Mason: Five big moments for PM before Christmas break",
+      "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d05/live/72b89e70-f4f6-11f1-8ada-9d5f32ac7284.jpg",
+      "publishedAt": "2026-12-11T01:53:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "h0h5hr",
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png",
+      "publishedAt": "2026-12-11T01:34:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "go5ekk",
+      "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+      "summary": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/145d/live/36175830-f4ba-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-11T01:21:52.000Z",
+      "sample": false
+    },
+    {
+      "id": "wg020o",
+      "title": "Is a white Christmas forecast for the UK this year?",
+      "summary": "With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c74f/live/86e89650-f48a-11f1-82ed-d7a9ea026b70.png",
+      "publishedAt": "2026-12-11T01:06:13.000Z",
+      "sample": false
+    },
+    {
+      "id": "ly8lv8",
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee10/live/1d96a1d0-f53c-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-11T01:04:29.000Z",
+      "sample": false
+    },
+    {
+      "id": "x31ou0",
+      "title": "Professional footballers face 'double the risk' of motor neurone disease",
+      "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd61/live/c641fc70-f52e-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-11T00:18:04.000Z",
+      "sample": false
+    },
+    {
+      "id": "z24yfr",
+      "title": "Why packaging is becoming collectable",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "category": "technology",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
+      "publishedAt": "2026-12-11T00:02:31.000Z",
+      "sample": false
+    },
+    {
+      "id": "k6ktx1",
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "summary": "National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost\nThe cost of Palantir’s controversial NHS England medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds.\nThe £570m bill was approved by HM Trea",
+      "category": "technology",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+      "image": "https://i.guim.co.uk/img/media/7ca1181a4138e0412b2c6313ada9da4dd8a1edde/780_464_3350_2681/master/3350.jpg?width=140&quality=85&auto=format&fit=max&s=a8ee72931825348640990aead8a4e017",
+      "publishedAt": "2026-12-11T00:01:41.000Z",
+      "sample": false
+    },
+    {
+      "id": "mx9rwn",
+      "title": "Should you always go to work socials?",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
+      "publishedAt": "2026-12-11T00:01:36.000Z",
+      "sample": false
+    },
+    {
+      "id": "1q3k1y",
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "summary": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments\nJohn Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices a",
+      "category": "economy",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
+      "image": "https://i.guim.co.uk/img/media/80b3a69bbf934e670997d1467e3551f89b922751/1037_1086_2878_2303/master/2878.jpg?width=140&quality=85&auto=format&fit=max&s=df190f428e83dba364a10d2e48aa680f",
+      "publishedAt": "2026-12-10T23:21:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "4at6st",
+      "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+      "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537e/live/f66b9e00-f4b2-11f1-adce-d13ac0b54061.jpg",
+      "publishedAt": "2026-12-10T21:08:33.000Z",
+      "sample": false
+    },
+    {
+      "id": "5rk8xu",
+      "title": "BBC Inside Science",
+      "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+      "category": "environment",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
+      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "i1izlp",
+      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+      "summary": "Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82fc/live/54ee0c80-f4de-11f1-b049-71404b6b1b11.jpg",
+      "publishedAt": "2026-12-10T19:57:46.000Z",
+      "sample": false
+    },
+    {
+      "id": "lzp1of",
+      "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
+      "summary": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award\n\nJonathan Jones’s view: ‘A pretentious verdict that will leave many puzzled and unengaged’\n\nAn artwork exploring masculinity, memory and the lesser-known joys of the M62 has earned Simeon Barclay the 202",
+      "category": "military",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+      "image": "https://i.guim.co.uk/img/media/5a77708a7e37dfcf49cdde11ba1bea9045c19ddf/392_0_4717_3773/master/4717.jpg?width=140&quality=85&auto=format&fit=max&s=4797b772a502e5c732bbf725d61a6778",
+      "publishedAt": "2026-12-10T19:50:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "71c7ve",
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a6/live/83ee98f0-f4c6-11f1-9328-4b2948afd13d.png",
+      "publishedAt": "2026-12-10T19:49:11.000Z",
+      "sample": false
+    },
+    {
+      "id": "t4cwuu",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "category": "technology",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
+      "publishedAt": "2026-12-10T19:28:58.000Z",
+      "sample": false
+    },
+    {
+      "id": "fnu24p",
+      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+      "summary": "Ministers agree to extend temporary skilled worker visa arrangements for prison staff to July 2028\nHundreds of overseas prison officers in England and Wales who believed they would have to leave their jobs at the end of the year have been offered an opportunity to stay by ministers amid concerns over staffing levels.\nT",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+      "image": "https://i.guim.co.uk/img/media/597b0c471f88401abced95003a2517cbbffb9ddb/186_78_1818_1455/master/1818.jpg?width=140&quality=85&auto=format&fit=max&s=5027f12747a021e3f0c0bf6a141acefd",
+      "publishedAt": "2026-12-10T19:16:18.000Z",
+      "sample": false
+    },
+    {
+      "id": "2csiu6",
+      "title": "Maternity changes 'sticking plaster over real causes'",
+      "summary": "Every woman will be offered a named midwife and team during pregnancy and after giving birth.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/videos/ckqx51zwn7r1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e424/live/e6199de0-f4c1-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-10T18:32:51.000Z",
+      "sample": false
+    },
+    {
+      "id": "scde9f",
+      "title": "UK politics: Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – as it happened",
+      "summary": "Tory candidate attacks incumbent amid news Khan plans to seek fourth term as London mayor\nSadiq Khan plans to seek fourth term as London mayor\n\nThe government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am.) A government spokesperson said:\nThere is",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
+      "image": "https://i.guim.co.uk/img/media/609f088f199b89ade0e841748c2a795bfaac4bea/376_633_1017_813/master/1017.jpg?width=140&quality=85&auto=format&fit=max&s=7c185bf42abd099d67e828f86c0d074b",
+      "publishedAt": "2026-12-10T18:05:47.000Z",
+      "sample": false
+    },
+    {
+      "id": "7etgy2",
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers\n\nTell us: are you affected by UK’s ban on entries from Eritrea?\n\n\nAll Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organ",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "image": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=140&quality=85&auto=format&fit=max&s=97eb576fbf01203e19c1f796450ce560",
+      "publishedAt": "2026-12-10T17:42:51.000Z",
+      "sample": false
+    },
+    {
+      "id": "9asfyj",
+      "title": "'Life was confusing and unpredictable before my PMDD diagnosis'",
+      "summary": "Katie Watson suffered severe mood swings and \"dark thoughts\" from the age of 16.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/videos/c8lydr794dypo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a321/live/dc48c640-f4b9-11f1-a11e-7d1d67700488.jpg",
+      "publishedAt": "2026-12-10T16:53:34.000Z",
+      "sample": false
+    },
+    {
+      "id": "7p0870",
+      "title": "Watch: A look back at Eamonn Holmes' broadcasting career",
+      "summary": "Broadcaster Eamonn Holmes, one of the UK's best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f27e/live/75c46ec0-f4bd-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-10T16:41:45.000Z",
+      "sample": false
+    },
+    {
+      "id": "k6orgg",
+      "title": "Maternity changes 'sticking plaster over real causes'",
+      "summary": "Oxford campaigners criticise government proposals to reform maternity care for not going far enough.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmr4g72gz606o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63da/live/7da0c270-755a-11f1-8dff-95caf5f6c408.jpg",
+      "publishedAt": "2026-12-10T16:37:18.000Z",
+      "sample": false
+    },
+    {
+      "id": "dx2ck7",
+      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+      "summary": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/f1fe8d70-f492-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-10T16:15:03.000Z",
+      "sample": false
+    },
+    {
+      "id": "irlbbu",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "category": "technology",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-10T16:09:02.000Z",
+      "sample": false
+    },
+    {
+      "id": "821rq4",
+      "title": "Life expectancy in UK rises to highest on record, with bigger jump for girls",
+      "summary": "Averages for babies born from 2023 to 2025 higher than pre-Covid, but gap remains between richer and poorer areas\nLife expectancy in the UK has risen to the highest level on record after dropping during the Covid pandemic.\nData from the Office for National Statistics (ONS) showed that a girl born between 2023 and 2025 ",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/10/life-expectancy-uk-highest-on-record",
+      "image": "https://i.guim.co.uk/img/media/87ce0b7d4504dc2618edc0ff759f651f1ccf8a2a/835_0_4285_3427/master/4285.jpg?width=140&quality=85&auto=format&fit=max&s=2651677d545aad04e8d2f61c532d70be",
+      "publishedAt": "2026-12-10T16:06:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "een204",
+      "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+      "summary": "Planned 265-metre-high skyscraper with triangular facade will dwarf other high-rises in Canary Wharf finance district\nJP Morgan is poised to build a giant glass pyramid by the River Thames to serve as its new London headquarters in Canary Wharf.\nThe designs, drawn up by the architecture firm Foster + Partners and seen ",
+      "category": "military",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+      "image": "https://i.guim.co.uk/img/media/16984efa3e80934b23654560c29d86eaa5d5e06e/174_0_2381_1905/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=5cb616bcb835fde2dccc914c0c479c78",
+      "publishedAt": "2026-12-10T15:50:52.000Z",
+      "sample": false
+    },
+    {
+      "id": "2g04xu",
+      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82ec/live/96afb460-f4a3-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-10T15:32:07.000Z",
+      "sample": false
+    },
+    {
+      "id": "xj3vpj",
+      "title": "‘Still fizzing with ideas’: Sadiq Khan plans to seek fourth term as London mayor",
+      "summary": "Exclusive: Insiders say Khan, who was expected to stand down, would relish going up against the Conservative candidate, James Cleverly, in May 2028\n\nSadiq Khan is planning an unprecedented fourth run as London mayor, having been widely expected to stand down at the end of his term.\nNo 10 is understood to have encourage",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor",
+      "image": "https://i.guim.co.uk/img/media/882aeb6dd67fe1a4e9a4cbdefd7230390e1d2350/498_0_6720_5376/master/6720.jpg?width=140&quality=85&auto=format&fit=max&s=7cf86a29e54ce64ce54dc3bcdb4de39e",
+      "publishedAt": "2026-12-10T15:04:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "nssjl8",
+      "title": "Gatwick announces plan to expand both terminals alongside second runway",
+      "summary": "Redevelopment now expected to cost £7bn, in project airport hopes will double passenger numbers by 2041\nLondon Gatwick airport has announced plans to expand both terminals alongside a second runway, bringing its total spending on redevelopment to £7bn.\nIt said about half of the money, or £3.6bn, would be spent on work ",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
+      "image": "https://i.guim.co.uk/img/media/0ee3d132b2b1933ec7b7acf75c6f1ff8ea7eaf8c/450_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=bd82105521705ce05d29d1199bb85105",
+      "publishedAt": "2026-12-10T15:03:34.000Z",
+      "sample": false
+    },
+    {
+      "id": "1u13z1",
+      "title": "Gatwick Airport announces £7bn investment",
+      "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc37/live/76e263e0-f4a7-11f1-8a37-6ddfb44ce7fc.jpg",
+      "publishedAt": "2026-12-10T14:54:14.000Z",
+      "sample": false
+    },
+    {
+      "id": "3g69ho",
+      "title": "Dolly Alderton rumoured to be adapting Jane Austen’s Emma after Pride and Prejudice success",
+      "summary": "Rare book dealer reportedly told by Alderton’s husband about next project after rave reviews of Netflix series\nIt is a truth universally acknowledged that a writer in possession of a blockbuster hit must be in want of another.\nThere are whispers that Dolly Alderton, the screenwriter behind the Netflix adaptation of Pri",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/10/dolly-alderton-rumour-adapting-jane-austen-emma",
+      "image": "https://i.guim.co.uk/img/media/9015d85fc4154c64cdb4af89fbe6ea86b5965bc2/0_81_2000_1599/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=d1607aa36f4943731468b7a5e6ab9ed1",
+      "publishedAt": "2026-12-10T14:51:48.000Z",
+      "sample": false
+    },
     {
       "id": "ofk7s3",
       "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -12,7 +672,40 @@
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
-      "publishedAt": "2026-12-10T13:49:52.000Z",
+      "publishedAt": "2026-12-10T14:37:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "j6stcx",
+      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+      "summary": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4228/live/bf4491c0-f4c6-11f1-a177-cdd300155b36.jpg",
+      "publishedAt": "2026-12-10T14:31:08.000Z",
+      "sample": false
+    },
+    {
+      "id": "m9xfra",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+      "publishedAt": "2026-12-10T14:17:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "5lentb",
+      "title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+      "summary": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIU\nThe UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.\nFour of the five worst harvests on record have taken place since 202",
+      "category": "environment",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+      "image": "https://i.guim.co.uk/img/media/a91b19bbcb32b3c9f0d0ea719fedd044ec1d0f7b/329_0_3288_2631/master/3288.jpg?width=140&quality=85&auto=format&fit=max&s=915db1673b952ea02afe61d040444624",
+      "publishedAt": "2026-12-10T13:53:57.000Z",
       "sample": false
     },
     {
@@ -38,17 +731,6 @@
       "sample": false
     },
     {
-      "id": "scde9f",
-      "title": "Farage welcomes Mahmood’s Eritrea visa ban – but says she should do same to Pakistan – UK politics live",
-      "summary": "Reform leader says ‘many more countries’ should be included in home secretary’s move \n\nHome Office bans all Eritreans from visiting UK in unprecedented move\n\nThe government has issued a statement saying that Stephen Kinnock, the Welsh secretary, has declared relevant interests. (See 10.35am.) A government spokesperson ",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-      "image": "https://i.guim.co.uk/img/media/b95551e78ef46344471e63c9da209763725fb22e/848_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=8e1bd197c5a2b8a1b1ad3c19cf7f1f7d",
-      "publishedAt": "2026-12-10T13:26:55.000Z",
-      "sample": false
-    },
-    {
       "id": "vsyha0",
       "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
       "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
@@ -57,39 +739,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
       "publishedAt": "2026-12-10T13:26:22.000Z",
-      "sample": false
-    },
-    {
-      "id": "v011wm",
-      "title": "Tell us: are you affected by UK’s ban on entries from Eritrea?",
-      "summary": "We would like to hear from people in the UK and abroad affected by the Home Office’s ban on visas for Eritreans\nThe Home Office has halted visas for Eritreans entering the UK on the grounds that the country is refusing to take back criminals and failed asylum seekers.\nThe unprecedented move by a UK government, to which",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/tell-us-are-you-affected-by-uks-ban-on-entries-from-eritrea",
-      "image": "https://i.guim.co.uk/img/media/b95551e78ef46344471e63c9da209763725fb22e/697_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=26ebb25428955bc87a4607a39d125286",
-      "publishedAt": "2026-12-10T13:19:11.000Z",
-      "sample": false
-    },
-    {
-      "id": "flx0oc",
-      "title": "Places of worship, clubs and charities referred to Prevent counter-terror scheme, FoI shows",
-      "summary": "Institutions referred to Prevent programme 151 times since 2021, with about half linked to suspected Islamist extremism\n\nUK politics live – latest updates\n\nPlaces of worship, clubs and charities are being referred to the government’s counter-terrorism programme and then being monitored by the police, freedom of informa",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/places-worship-clubs-charities-monitored-police-counter-terror-scheme-prevent-foi",
-      "image": "https://i.guim.co.uk/img/media/6b6c0c52c4862a95e8fac4a2060d62452579f118/427_882_2327_1861/master/2327.jpg?width=140&quality=85&auto=format&fit=max&s=f6a4bbdfabf58e74536b9d9e6587cc31",
-      "publishedAt": "2026-12-10T13:14:05.000Z",
-      "sample": false
-    },
-    {
-      "id": "jr7h2v",
-      "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-      "summary": "It marks the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government's refusal to \"take back criminals and failed asylum seekers\".",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
-      "publishedAt": "2026-12-10T13:12:27.000Z",
       "sample": false
     },
     {
@@ -138,8 +787,8 @@
     },
     {
       "id": "fitgg3",
-      "title": "Hargreaves Lansdown hack – are customers’ money and data safe?",
-      "summary": "Clients are asked to be vigilant in case of unexpected contact from someone claiming to be from UK investment firm\nThe investment platform Hargreaves Lansdown is the latest company to be hit by a cyber-attack, exposing the personal information of clients who save and invest with it.\nData including birthdates, national ",
+      "title": "Hargreaves Lansdown hack: are customers’ money and data safe?",
+      "summary": "Clients asked to be vigilant in case of unexpected contact from someone claiming to be from UK investment firm\nThe investment platform Hargreaves Lansdown is the latest company to be hit by a cyber-attack, exposing the personal information of clients who save and invest with it.\nData including birthdates, national insu",
       "category": "health",
       "source": "the-guardian",
       "url": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe",
@@ -156,17 +805,6 @@
       "url": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
       "image": "https://i.guim.co.uk/img/media/5176bc0726800f3495f1080e235173e68891e846/475_0_4529_3623/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=356a17b2b9ae6870c61ab57185777791",
       "publishedAt": "2026-12-10T12:40:10.000Z",
-      "sample": false
-    },
-    {
-      "id": "7ymjrt",
-      "title": "Royal Mail could be allowed to scrap Saturday deliveries after Ofcom warning",
-      "summary": "Watchdog chair writes to business committee saying ‘long-term future of service will require continued realism’\n\nBusiness live – latest updates\n\nRoyal Mail could be allowed to scrap Saturday letter deliveries after the new head of the postal regulator warned the government it may have to change the law to enable that t",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
-      "image": "https://i.guim.co.uk/img/media/6655ded22d6939b229394c3e0a62f3efe05a66f8/1222_153_3957_3166/master/3957.jpg?width=140&quality=85&auto=format&fit=max&s=08ca9d8ce086d822eeb57c8b10248592",
-      "publishedAt": "2026-12-10T12:39:57.000Z",
       "sample": false
     },
     {
@@ -193,57 +831,13 @@
     },
     {
       "id": "ucypyj",
-      "title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
       "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
       "category": "health",
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/151483d0-f490-11f1-8195-9b194497d3ab.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e710/live/29b93c70-f4a6-11f1-8195-9b194497d3ab.png",
       "publishedAt": "2026-12-10T12:03:26.000Z",
-      "sample": false
-    },
-    {
-      "id": "ijuysb",
-      "title": "Hospital gynaecology service problematic, board told",
-      "summary": "Concerns are raised about \"very long waits\" and a review will be done at Addenbrooke's Hospital.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn88re5gzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fc9/live/909d7580-4c48-11f0-a403-397b1d8545e6.jpg",
-      "publishedAt": "2026-12-10T12:02:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "7etgy2",
-      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-      "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers\n\nTell us: are you affected by UK’s ban on entries from Eritrea?\n\nUK politics live – latest updates\n\nAll Eritreans have been banned from visiting the UK in an unprecedented move by a UK government, prompting concern fro",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "image": "https://i.guim.co.uk/img/media/861ad3733e7b19f8be013d52c52b7a2d3eea2061/522_152_4599_3679/master/4599.jpg?width=140&quality=85&auto=format&fit=max&s=2846acfc16e45bfdbc14810775ad3184",
-      "publishedAt": "2026-12-10T11:52:03.000Z",
-      "sample": false
-    },
-    {
-      "id": "uvrwph",
-      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-      "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
-      "category": "military",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-10T11:48:21.000Z",
-      "sample": false
-    },
-    {
-      "id": "irlbbu",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "category": "technology",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-10T11:32:50.000Z",
       "sample": false
     },
     {
@@ -255,17 +849,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6rmg0j91wd1o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b717/live/aedcfc80-f482-11f1-aca7-67635249aad1.jpg",
       "publishedAt": "2026-12-10T11:31:45.000Z",
-      "sample": false
-    },
-    {
-      "id": "py6aa7",
-      "title": "Minister says wife's £2m stake in tech firm given NHS deal was declared correctly",
-      "summary": "Stephen Kinnock says he properly declared £2m in shares his wife reportedly owns.",
-      "category": "technology",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/504b/live/d253f210-f494-11f1-a11e-7d1d67700488.jpg",
-      "publishedAt": "2026-12-10T11:26:41.000Z",
       "sample": false
     },
     {
@@ -286,7 +869,7 @@
       "category": "environment",
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
       "publishedAt": "2026-12-10T11:22:42.000Z",
       "sample": false
     },
@@ -302,47 +885,14 @@
       "sample": false
     },
     {
-      "id": "j6stcx",
-      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
-      "summary": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/e6cfa2e0-f47e-11f1-8108-0b67f345a19a.png",
-      "publishedAt": "2026-12-10T11:10:25.000Z",
-      "sample": false
-    },
-    {
       "id": "mtlvn0",
       "title": "Bad cold, flu, Covid or mystery virus? Why are so many Britons getting sick?",
-      "summary": "Record England hospital flu cases and high rates of different respiratory viruses circulating at same time are creating winter health storm\n\nUK politics live – latest updates\n\nHeadaches, fever, blocked ears, a cough that won’t clear up and lots of mucus – everyone seems to be ill. Are we in the grips of a mystery virus",
+      "summary": "Record England hospital flu cases and high rates of different respiratory viruses circulating at same time are creating winter health storm\nHeadaches, fever, blocked ears, a cough that won’t clear up and lots of mucus – everyone seems to be ill. Are we in the grips of a mystery virus or is this just a particularly nast",
       "category": "health",
       "source": "the-guardian",
       "url": "https://www.theguardian.com/society/2026/dec/10/bad-cold-flu-covid-or-mystery-virus-why-are-so-many-britons-getting-sick",
       "image": "https://i.guim.co.uk/img/media/0245aa41b1a3d2fdb44f1b7a63ceeb7ea2ed44e0/972_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e6ab2f0353dd6c5607a0a8dee4ce3db4",
       "publishedAt": "2026-12-10T11:07:07.000Z",
-      "sample": false
-    },
-    {
-      "id": "z6zh0m",
-      "title": "Labour party confirms its systems were hit by ‘cyber incident’",
-      "summary": "Incident comes as UK’s National Cyber Security Centre warns organisations to take action over ‘critical vulnerability’ in a Microsoft service\nThe Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools.\nA spokesperson for the party confirmed on Wednesday that",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-      "image": "https://i.guim.co.uk/img/media/267d1653eb3db1b6889df9caeff4d4dbd268dc77/1705_0_8599_6880/master/8599.jpg?width=140&quality=85&auto=format&fit=max&s=7c0f55a85e8fd3abd94b0c7fa6936d70",
-      "publishedAt": "2026-12-10T11:01:11.000Z",
-      "sample": false
-    },
-    {
-      "id": "dx2ck7",
-      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
-      "summary": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/f1fe8d70-f492-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-10T10:28:52.000Z",
       "sample": false
     },
     {
@@ -379,17 +929,6 @@
       "sample": false
     },
     {
-      "id": "tpim1p",
-      "title": "Stephen Kinnock faces scrutiny over wife’s links to NHS cybersecurity firm",
-      "summary": "Helle Thorning-Schmidt, former PM of Denmark, is reported to have £2m worth of equity in Palo Alto Networks\n\nUK politics live – latest updates\n\nThe Welsh secretary, Stephen Kinnock, is facing scrutiny over his wife Helle Thorning-Schmidt’s shares in the US cybersecurity firm Palo Alto Networks, which was awarded public",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/stephen-kinnock-scrutiny-wife-helle-thorning-schmidt-palo-alto-networks-nhs",
-      "image": "https://i.guim.co.uk/img/media/029fc408535ed502753366aeafc42f86b01b0c71/917_0_4588_3670/master/4588.jpg?width=140&quality=85&auto=format&fit=max&s=d73de7210fe8c37028af0e3fed9b2f74",
-      "publishedAt": "2026-12-10T09:56:47.000Z",
-      "sample": false
-    },
-    {
       "id": "d6udoh",
       "title": "Elephants join search for Indian tiger on the loose for six days",
       "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
@@ -399,7 +938,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
       "publishedAt": "2026-12-10T09:53:36.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "oe1da",
       "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
@@ -467,94 +1008,6 @@
       "sample": false
     },
     {
-      "id": "myhcjy",
-      "title": "Bowel mesh scandal patients in chronic pain still waiting for treatment",
-      "summary": "Women affected by Tony Dixon's surgery say they are still waiting for treatment and justice.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407d/live/96d280e0-f3ee-11f1-b8ff-c92a45682c89.png",
-      "publishedAt": "2026-12-10T06:30:12.000Z",
-      "sample": false
-    },
-    {
-      "id": "i7gsqx",
-      "title": "Can you trim your Christmas food bill?",
-      "summary": "With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6850/live/230e9960-f401-11f1-a177-cdd300155b36.jpg",
-      "publishedAt": "2026-12-10T06:19:52.000Z",
-      "sample": false
-    },
-    {
-      "id": "cwiufg",
-      "title": "Regular gaming may help visual skills, study suggests",
-      "summary": "Researchers says there may be a positive side to gaming that is often overlooked.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r62de53po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf1/live/2a6b4840-f3ff-11f1-a443-271e54337b63.jpg",
-      "publishedAt": "2026-12-10T06:19:21.000Z",
-      "sample": false
-    },
-    {
-      "id": "ptjj48",
-      "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
-      "summary": "Ian McLatchie spent 10 minutes submerged up to his chest in effluent at a dairy plant in Lockerbie.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa38/live/d7975450-e36f-11f1-a094-5fdc692f3e33.jpg",
-      "publishedAt": "2026-12-10T06:13:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "1b6vwu",
-      "title": "'I want to be Self, not Littler' - meet darts' new teenage prodigy",
-      "summary": "Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a4/live/87aa96c0-f3da-11f1-b3ea-7d6e4c523b25.jpg",
-      "publishedAt": "2026-12-10T06:10:49.000Z",
-      "sample": false
-    },
-    {
-      "id": "w84t0k",
-      "title": "AI is helping fight crime – but should it?",
-      "summary": "The Bedfordshire force says the technology is saving it £2m a year but critics have some concerns.",
-      "category": "technology",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/crx238vk2jzvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21d8/live/86af1790-ecba-11f1-8c26-c73f200610dd.jpg",
-      "publishedAt": "2026-12-10T06:10:04.000Z",
-      "sample": false
-    },
-    {
-      "id": "81lk2u",
-      "title": "Restore councillor raised concerns about antisemitism in party while trying to defect",
-      "summary": "The Bridgend councillor made the comments in an email seeking to rejoin Reform UK.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cqe87pkxd226o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/8cdab720-f424-11f1-98bd-7b8833281694.jpg",
-      "publishedAt": "2026-12-10T06:10:03.000Z",
-      "sample": false
-    },
-    {
-      "id": "kuerf5",
-      "title": "Watch: A close up look at the four Turner Prize contenders",
-      "summary": "The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.",
-      "category": "society",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0440/live/94686d90-f260-11f1-96a0-edd3735fea89.jpg",
-      "publishedAt": "2026-12-10T04:55:22.000Z",
-      "sample": false
-    },
-    {
       "id": "kqhchl",
       "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
       "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
@@ -566,17 +1019,6 @@
       "sample": false
     },
     {
-      "id": "q7u4r0",
-      "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
-      "summary": "Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3f9/live/fd5353c0-f3db-11f1-b3ea-7d6e4c523b25.jpg",
-      "publishedAt": "2026-12-10T01:33:05.000Z",
-      "sample": false
-    },
-    {
       "id": "te7a1d",
       "title": "Is it safe for teens to lift weights? What the evidence says",
       "summary": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
@@ -585,28 +1027,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a701/live/c38020c0-f493-11f1-8195-9b194497d3ab.jpg",
       "publishedAt": "2026-12-10T01:27:35.000Z",
-      "sample": false
-    },
-    {
-      "id": "ccbe5p",
-      "title": "Labour Party investigating potential hack of members' details",
-      "summary": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg",
-      "publishedAt": "2026-12-10T01:10:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "tf5ilm",
-      "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
-      "summary": "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\".",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/126d/live/9d103f50-a84a-11f1-80f8-c33181935c5a.png",
-      "publishedAt": "2026-12-10T00:54:07.000Z",
       "sample": false
     },
     {
@@ -632,17 +1052,6 @@
       "sample": false
     },
     {
-      "id": "6qwr2a",
-      "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
-      "summary": "Global temperatures expected to average 1.7C above preindustrial levels, with El Niño adding to warming caused by greenhouse gases\nNext year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said.\nProf Adam Scaife, who leads the team",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
-      "image": "https://i.guim.co.uk/img/media/397f3fbd9a5eafda5dc75ddd47da2b28e750f7f0/540_0_5419_4335/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=bbfb30db5d184bb2f88127d62ca306a7",
-      "publishedAt": "2026-12-10T00:01:12.000Z",
-      "sample": false
-    },
-    {
       "id": "x2dt0r",
       "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
       "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
@@ -654,17 +1063,6 @@
       "sample": false
     },
     {
-      "id": "30abr8",
-      "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
-      "summary": "Report is expected to disclose meetings and events the PM attended while mayor of Greater Manchester\nAndy Burnham is expected to publish a dossier of his links to Manchester City, including meetings, dinners and free tickets.\nThe prime minister will publish a report on Thursday of meetings and events he attended while ",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
-      "image": "https://i.guim.co.uk/img/media/c278668a9e0a3804d04677a7b01dec0fd838ca4b/394_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=16fa6418733f5efeae70156efb22ddad",
-      "publishedAt": "2026-12-09T23:41:22.000Z",
-      "sample": false
-    },
-    {
       "id": "939oht",
       "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
       "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
@@ -673,28 +1071,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg",
       "publishedAt": "2026-12-09T23:05:22.000Z",
-      "sample": false
-    },
-    {
-      "id": "2e6ci2",
-      "title": "Health secretary pledges £70m to help end maternity care inequalities within 10 years",
-      "summary": "Yvette Cooper’s plan for England includes named midwives, faster assessments and improved bereavement support\nAll inequalities within maternity and neonatal care across England should be ended within 10 years, with the help of a £70m package aimed at making these services safer, the government has announced.\nThe plan, ",
-      "category": "health",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk",
-      "image": "https://i.guim.co.uk/img/media/7a005aa775f1dc9671450fec82c2ea1612353099/503_0_4234_3387/master/4234.jpg?width=140&quality=85&auto=format&fit=max&s=3097cef5629feb040065e26fd4de5f8e",
-      "publishedAt": "2026-12-09T22:30:10.000Z",
-      "sample": false
-    },
-    {
-      "id": "5svw23",
-      "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
-      "summary": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ce/live/eabe59f0-f415-11f1-90a5-01f102bdb52c.jpg",
-      "publishedAt": "2026-12-09T21:52:36.000Z",
       "sample": false
     },
     {
@@ -717,17 +1093,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
       "publishedAt": "2026-12-09T21:02:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "v2dsh3",
-      "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
-      "summary": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and Wales\nWomen and girls are being increasingly “targeted, controlled and abused” by AI and tech devices, the attorney general has said.\nEllie Reeves has promised victims they will be supported by specially trained prosecut",
-      "category": "technology",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
-      "image": "https://i.guim.co.uk/img/media/dadc0404a012f1337ee5302923a7bcae58f0cfcf/1120_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=403ed4d5fc536ffce4337af865601f47",
-      "publishedAt": "2026-12-09T19:30:06.000Z",
       "sample": false
     },
     {
@@ -786,28 +1151,6 @@
       "sample": false
     },
     {
-      "id": "279fcq",
-      "title": "Boy, 4, found dead in pond named by police",
-      "summary": "A man and a woman arrested on suspicion of neglect are to be held for longer by police.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006c/live/2c61d300-f3fd-11f1-a443-271e54337b63.jpg",
-      "publishedAt": "2026-12-09T18:28:27.000Z",
-      "sample": false
-    },
-    {
-      "id": "z0flvc",
-      "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
-      "summary": "Balance information and NI numbers of customers visible during security breach for online investment platform\nThe investment company Hargreaves Lansdown has been hit by a cyber-attack in which hackers accessed balance information and national insurance numbers of potentially millions of customers.\nThe online investment",
-      "category": "technology",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-      "image": "https://i.guim.co.uk/img/media/56265a41ffa90e714267d10eb307b7a1fa469892/332_0_3394_2715/master/3394.jpg?width=140&quality=85&auto=format&fit=max&s=c736b912b891715a7fcdc2864da283ec",
-      "publishedAt": "2026-12-09T17:48:31.000Z",
-      "sample": false
-    },
-    {
       "id": "8dy5pi",
       "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
       "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
@@ -827,17 +1170,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg",
       "publishedAt": "2026-12-09T17:18:29.000Z",
-      "sample": false
-    },
-    {
-      "id": "qdtjec",
-      "title": "Bristol student's plea to get meningitis vaccine",
-      "summary": "Zelah Bradley was left deaf in one year after contracting meningitis at university.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/videos/cvglrp707p0jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/cd21fa60-f3f1-11f1-a177-cdd300155b36.jpg",
-      "publishedAt": "2026-12-09T17:17:11.000Z",
       "sample": false
     },
     {
@@ -874,28 +1206,6 @@
       "sample": false
     },
     {
-      "id": "z2t0ph",
-      "title": "Living wage campaign sets higher rate for 2027",
-      "summary": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee8/live/90665f80-f31f-11f1-b94d-ad6c8e568ee6.jpg",
-      "publishedAt": "2026-12-09T15:40:05.000Z",
-      "sample": false
-    },
-    {
-      "id": "3mm1w8",
-      "title": "UK construction workers: share your views on the industry’s ageing workforce",
-      "summary": "With more than a third of workers over 50 and not enough apprentices, we want to hear from those in the industry\nBritain’s builders are getting older: more than 35% of the construction workforce are over 50, and many are approaching retirement. Not enough apprentices are coming through to replace them, with around 40% ",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/09/uk-construction-workers-ageing-workforce",
-      "image": "https://i.guim.co.uk/img/media/3dee07d8d6129a1eb48e7bbab21de15c34a8e3eb/304_0_3225_2581/master/3225.jpg?width=140&quality=85&auto=format&fit=max&s=03c0273c9736358602032b44398b79a8",
-      "publishedAt": "2026-12-09T15:02:42.000Z",
-      "sample": false
-    },
-    {
       "id": "f30mwz",
       "title": "Are you eligible for a £10 Christmas bonus?",
       "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
@@ -916,30 +1226,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg",
       "publishedAt": "2026-12-09T14:44:10.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
-    {
-      "id": "6oq6vm",
-      "title": "UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid",
-      "summary": "Advent and Bain make proposed offer for company behind GKN Aerospace that could lead to another loss for FTSE 100\nAn industrial takeover specialist once accused of “robber baron capitalism” during a hostile takeover of a British engineering stalwart has itself received a near-£9bn possible takeover bid.\nMelrose Industr",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-      "image": "https://i.guim.co.uk/img/media/cda109379310ea513413fb4bc77a29491bf1fe5d/667_238_2969_2376/master/2969.jpg?width=140&quality=85&auto=format&fit=max&s=34bc4db3e20dfeca43a2c2a2753f8180",
-      "publishedAt": "2026-12-09T13:50:44.000Z",
-      "sample": false
-    },
-    {
-      "id": "4a5u6z",
-      "title": "JCB boss faces questioning by MPs over Russian war equipment claims",
-      "summary": "Chief executive called to give evidence after allegations Moscow distributor continued to receive products\nJCB’s chief executive has been called to parliament to answer questions about the alleged shipping of its diggers to Russia to help Moscow’s war effort against Ukraine.\nLiam Byrne, the MP who chairs the business c",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-      "image": "https://i.guim.co.uk/img/media/527cfc7867acd69dfd1a1dd9ab0f4e43c2f64956/543_0_2681_2144/master/2681.jpg?width=140&quality=85&auto=format&fit=max&s=f9d1cdaefa5a249b9be9a7eecdc8dceb",
-      "publishedAt": "2026-12-09T13:39:06.000Z",
-      "sample": false
     },
     {
       "id": "slmri2",
@@ -956,7 +1242,7 @@
       "id": "c7spxm",
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "category": "technology",
+      "category": "economy",
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
@@ -986,72 +1272,6 @@
       "sample": false
     },
     {
-      "id": "ag1fr1",
-      "title": "L&G confirms it will lose more than 300 staff",
-      "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ed5/live/e6f62bd0-f3bc-11f1-aa6d-cfaee771ca81.jpg",
-      "publishedAt": "2026-12-09T11:17:27.000Z",
-      "sample": false
-    },
-    {
-      "id": "iqbyku",
-      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "category": "technology",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/959c/live/923c4d30-f3bd-11f1-a094-5fdc692f3e33.jpg",
-      "publishedAt": "2026-12-09T10:44:41.000Z",
-      "sample": false
-    },
-    {
-      "id": "6fo941",
-      "title": "Mum blames son's accidental overdose death on ChatGPT",
-      "summary": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/videos/cq7725mrj0d5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e402/live/c86bee30-f3b6-11f1-a20d-45780e565f8f.png",
-      "publishedAt": "2026-12-09T10:00:42.000Z",
-      "sample": false
-    },
-    {
-      "id": "ihn6ws",
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d750/live/61a08e50-f388-11f1-b1cc-9feef72b348a.jpg",
-      "publishedAt": "2026-12-09T09:57:07.000Z",
-      "sample": false
-    },
-    {
-      "id": "a71jha",
-      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
-      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-      "category": "technology",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
-      "publishedAt": "2026-12-09T06:25:30.000Z",
-      "sample": false
-    },
-    {
-      "id": "mkblbj",
-      "title": "Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids",
-      "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf36/live/a225ad80-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "publishedAt": "2026-12-09T06:10:37.000Z",
-      "sample": false
-    },
-    {
       "id": "3rpsti",
       "title": "Scotland's climate risk outpacing preparedness, advisors warn",
       "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
@@ -1060,17 +1280,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3070/live/6204a190-f32b-11f1-99a1-253766e7ad8b.jpg",
       "publishedAt": "2026-12-09T06:04:41.000Z",
-      "sample": false
-    },
-    {
-      "id": "td5vbq",
-      "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
-      "summary": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather\n​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies.\nJulia King, t",
-      "category": "environment",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
-      "image": "https://i.guim.co.uk/img/media/d9541bab98a8bbdd9dfe5c0a6388c6af8e6fb8f0/41_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=0db21d1197d9d08a4290ca243dd027b3",
-      "publishedAt": "2026-12-09T05:00:04.000Z",
       "sample": false
     },
     {
@@ -1140,17 +1349,6 @@
       "sample": false
     },
     {
-      "id": "8jhaur",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png",
-      "publishedAt": "2026-12-08T18:58:15.000Z",
-      "sample": false
-    },
-    {
       "id": "v47ch2",
       "title": "Why are data centres such a big deal in Scotland?",
       "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
@@ -1159,17 +1357,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f963/live/d2ae1e10-c0a1-11f1-b72b-c3e328aa18ed.jpg",
       "publishedAt": "2026-12-08T18:33:33.000Z",
-      "sample": false
-    },
-    {
-      "id": "gxsmk6",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-08T17:47:05.000Z",
       "sample": false
     },
     {
@@ -1184,17 +1371,6 @@
       "sample": false
     },
     {
-      "id": "r4qwbx",
-      "title": "Scotland’s biggest music festival axed, TRNSMT organisers announce",
-      "summary": "More comes after Doof in the Park festival in Dundee and Womad in Glasgow were also cancelled over low ticket sales\nScotland’s biggest music festival, TRNSMT, has been axed, its organisers have announced.\nThe annual event was a fixture in Scotland’s music calendar, since it was first held on Glasgow Green in 2017 with ",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/08/scotland-biggest-music-festival-trnsmt-axed-organisers-announce",
-      "image": "https://i.guim.co.uk/img/media/85491f06d70f8665b939aba7a7603bec69261751/194_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=1e2158e0073f2c2bd7d0fb25993186d5",
-      "publishedAt": "2026-12-08T16:34:41.000Z",
-      "sample": false
-    },
-    {
       "id": "on9gw4",
       "title": "Huge clouds of river foam 'occurred naturally'",
       "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
@@ -1203,17 +1379,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88e/live/9fa977f0-f321-11f1-b94d-ad6c8e568ee6.jpg",
       "publishedAt": "2026-12-08T16:16:32.000Z",
-      "sample": false
-    },
-    {
-      "id": "ngjfhs",
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg",
-      "publishedAt": "2026-12-08T15:47:05.000Z",
       "sample": false
     },
     {
@@ -1239,83 +1404,6 @@
       "sample": false
     },
     {
-      "id": "tvyhv3",
-      "title": "‘My 40s have taught me so much’: Lauren Laverne quits Desert Island Discs",
-      "summary": "The presenter’s last show, after eight years as host, will broadcast at Christmas and feature Sigourney Weaver\nLauren Laverne has announced she is to step down as the presenter of Desert Island Discs after eight years on the popular BBC Radio 4 show.\nAnnouncing her decision on Instagram, she said her last show would be",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/lauren-laverne-steps-down-desert-island-discs",
-      "image": "https://i.guim.co.uk/img/media/dc45d6cbf237abb811277bd285f9982b451d1b7d/1151_0_5755_4604/master/5755.jpg?width=140&quality=85&auto=format&fit=max&s=dc5cf69763f7fc324cec4c557ef7ef90",
-      "publishedAt": "2026-12-08T15:03:58.000Z",
-      "sample": false
-    },
-    {
-      "id": "xt6pgn",
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
-      "publishedAt": "2026-12-08T13:37:16.000Z",
-      "sample": false
-    },
-    {
-      "id": "28ct7d",
-      "title": "Trump given NBA championship ring",
-      "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e7/live/dbb515e0-f305-11f1-a094-5fdc692f3e33.jpg",
-      "publishedAt": "2026-12-08T12:59:47.000Z",
-      "sample": false
-    },
-    {
-      "id": "qn5oop",
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
-      "publishedAt": "2026-12-08T12:40:14.000Z",
-      "sample": false
-    },
-    {
-      "id": "3y7c2o",
-      "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
-      "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight\nGreat Britain faced an electricity squeeze for the second day in a row on Tuesday, the grid operator warned, calling on generators to make more capacity available.\nThe National Energy System Operator (Neso) s",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-      "image": "https://i.guim.co.uk/img/media/913ed042f239516bf1ac4a9b68ee2abaa8d381a4/936_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=fd24307ec47d63fa87a8c6195905d316",
-      "publishedAt": "2026-12-08T12:05:12.000Z",
-      "sample": false
-    },
-    {
-      "id": "cpx1sn",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-      "publishedAt": "2026-12-08T11:35:44.000Z",
-      "sample": false
-    },
-    {
-      "id": "6atent",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
-      "publishedAt": "2026-12-08T11:13:22.000Z",
-      "sample": false
-    },
-    {
       "id": "hfk2kt",
       "title": "'Serious concerns' over drone factory expansion plans",
       "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
@@ -1324,28 +1412,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0840/live/60810de0-f272-11f1-bd79-bb64d71299ee.jpg",
       "publishedAt": "2026-12-08T11:07:32.000Z",
-      "sample": false
-    },
-    {
-      "id": "chjuth",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-      "publishedAt": "2026-12-08T10:17:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "hodh42",
-      "title": "Pink Floyd’s The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart",
-      "summary": "Prog rockers’ 1973 classic passes milestone ahead of nearest competitors Bob Marley and Journey\nPink Floyd’s 1973 opus The Dark Side of the Moon has become the first album in history to notch up 1,000 weeks on the US album chart.\nIt was already the longest-running entry on the 200-strong chart, a record it has held sin",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
-      "image": "https://i.guim.co.uk/img/media/cbfb6b7f6eab23f3733bb6acb6e8293c3783fe42/0_123_2940_2351/master/2940.jpg?width=140&quality=85&auto=format&fit=max&s=37314aec05c5112de4778c6b5e688a78",
-      "publishedAt": "2026-12-08T08:51:27.000Z",
       "sample": false
     },
     {
@@ -1437,28 +1503,6 @@
       "sample": false
     },
     {
-      "id": "8ieres",
-      "title": "Hospitals given two years to eradicate corridor care",
-      "summary": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da4f/live/ffc6d670-f207-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-07T09:20:26.000Z",
-      "sample": false
-    },
-    {
-      "id": "166uxj",
-      "title": "Growing health inequalities in England cost £100bn a year, Marmot review finds",
-      "summary": "Latest in-depth report reveals gap in healthy years between the richest and poorest continues to grow\n\nAnalysis: ‘Hugely troubling’ decline in England’s health sadly comes as no surprise\n\nHealth inequalities across England are costing the government at least £100bn each year, while the gap in healthy years between the ",
-      "category": "health",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review",
-      "image": "https://i.guim.co.uk/img/media/6043b7d7ad2f3edaadd5af0fffaadd2e26d4fade/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=330d2552be2a7e72cb79f865adbe387c",
-      "publishedAt": "2026-12-07T05:00:16.000Z",
-      "sample": false
-    },
-    {
       "id": "n9f12s",
       "title": "French out, AI in? What to teach kids in 2026 – podcast",
       "summary": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England\nRarely can proposed changes to a school curriculum have prompted so much rage. “I choose my words very, very carefully,” said the opposition leader, Kemi Badenoch, at prime minister’s questions on Wednesd",
@@ -1481,17 +1525,6 @@
       "sample": false
     },
     {
-      "id": "zd9bmh",
-      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
-      "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack\nHospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more t",
-      "category": "health",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
-      "image": "https://i.guim.co.uk/img/media/aa67ad45f8088689e8ab11244e3a47d7bce7e5a0/778_274_4457_3566/master/4457.jpg?width=140&quality=85&auto=format&fit=max&s=5b9e606eb42d0c945f9a3c0a7db94516",
-      "publishedAt": "2026-12-06T22:30:06.000Z",
-      "sample": false
-    },
-    {
       "id": "1igv4c",
       "title": "'Cutting contact with my family was devastating, but I found peace'",
       "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
@@ -1500,28 +1533,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg",
       "publishedAt": "2026-12-06T08:58:29.000Z",
-      "sample": false
-    },
-    {
-      "id": "33u84",
-      "title": "Christmas with chronic illnesses - how we enjoy the festive period",
-      "summary": "Three people with long-term health conditions tell us how they cope with the demands of the festive period.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cj752vkykpexo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87f0/live/45315fc0-ee64-11f1-aca5-a54ec43fd11f.png",
-      "publishedAt": "2026-12-06T07:22:43.000Z",
-      "sample": false
-    },
-    {
-      "id": "2su2sc",
-      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
-      "publishedAt": "2026-12-05T08:53:14.000Z",
       "sample": false
     },
     {
@@ -1555,61 +1566,6 @@
       "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba29/live/315c4880-efd5-11f1-a094-5fdc692f3e33.jpg",
       "publishedAt": "2026-12-04T11:36:23.000Z",
-      "sample": false
-    },
-    {
-      "id": "ay5720",
-      "title": "The UK’s divided working class: the legacy of transatlantic slavery? – podcast",
-      "summary": "Cotton Capital: The Long Shadow is a six-part podcast series that explores whether we can trace some of today’s major crises back to transatlantic enslavement. Courtney Yusuf travels around the Atlantic to answer that question. In episode one, he examines racialised division in the British working class\nGuardian report",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/04/uk-divided-working-class-legacy-transatlantic-slavery-podcast",
-      "image": "https://i.guim.co.uk/img/media/7e643982340ef55e256a828674f896f87720a418/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=147778518d2c99e84ca48e1e994a5f6a",
-      "publishedAt": "2026-12-04T05:00:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "btjwfc",
-      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
-      "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
-      "category": "environment",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b09f/live/7f31cda0-efb7-11f1-99b6-a35a62fa4264.jpg",
-      "publishedAt": "2026-12-04T01:41:14.000Z",
-      "sample": false
-    },
-    {
-      "id": "z36hm4",
-      "title": "Why people see totally different social media comments",
-      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
-      "publishedAt": "2026-12-04T00:14:54.000Z",
-      "sample": false
-    },
-    {
-      "id": "bkf3wj",
-      "title": "BBC Inside Science",
-      "summary": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
-      "category": "environment",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
-      "publishedAt": "2026-12-03T21:00:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "86neje",
-      "title": "Flu in five charts: How bad could it get this winter?",
-      "summary": "Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cwyvd5epv77vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa15/live/9f63de30-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
-      "publishedAt": "2026-12-03T17:04:54.000Z",
       "sample": false
     }
   ],

@@ -2,8 +2,43 @@
   "id": "BRA",
   "name": "Brazil",
   "sample": false,
-  "updatedAt": "2026-12-10T13:54:05.639Z",
+  "updatedAt": "2026-12-11T09:01:39.757Z",
   "daily": [
+    {
+      "id": "lqo9an",
+      "title": "Rio City Council Approves Tourist Fee of Up to $3.46 per Day in First Vote",
+      "summary": "Rio de Janeiro's City Council approved a bill on Wednesday (9), by 32 votes to 10, in a first-round vote, proposing a fee of up to R$20 ($3.46) per day for tourists staying in the city. Introduced by council member Marcio Ribeiro (PSD), the municipal government's leader on the council, the proposal still requires a sec",
+      "category": "society",
+      "source": "folha",
+      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/business/2026/12/rio-city-council-approves-tourist-fee-of-up-to-346-per-day-in-first-vote.shtml",
+      "image": null,
+      "publishedAt": "2026-12-10T21:56:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "6gpkyq",
+      "title": "Brazilian Researchers Identify One Way Physical Exercise Benefits Memory",
+      "summary": "Brazilian researchers have identified particles in the blood that help explain why physical exercise benefits memory. With regular exercise, these structures, called extracellular vesicles, begin carrying more irisin, a hormone produced mainly by muscles and associated with brain protection. The study was published on ",
+      "category": "politics",
+      "source": "folha",
+      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/brazilian-researchers-identify-one-way-physical-exercise-benefits-memory.shtml",
+      "image": null,
+      "publishedAt": "2026-12-10T16:09:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "xybqlq",
+      "title": "Brazilian Indigenous Groups Organize Protests Against Amazon Wildfires",
+      "summary": "Brazil's Indigenous movement organized protests in 15 states on Thursday (9). The demonstrations aim to draw attention to the wildfires in the Amazon rainforest, which have been occurring since September and have worsened over the months.\nLeia mais (12/10/2026 - 13h06)",
+      "category": "environment",
+      "source": "folha",
+      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/brazilian-indigenous-groups-organize-protests-against-amazon-wildfires.shtml",
+      "image": null,
+      "publishedAt": "2026-12-10T16:06:00.000Z",
+      "sample": false
+    }
+  ],
+  "weekly": [
     {
       "id": "c3fz4f",
       "title": "Amazon Lakes Dry Up Completely Despite Rivers Avoiding Critically Low Levels, as El Ni�o Delays Flood Season",
@@ -36,9 +71,7 @@
       "image": null,
       "publishedAt": "2026-12-09T16:12:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "c5rfes",
       "title": "Gold Mining in Northern Brazil's Volta Grande do Xingu Suspended as Prosecutors Warn of 'Serious Risk'",
@@ -125,28 +158,6 @@
       "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/world/2026/12/rubio-and-vieira-speak-by-phone-as-brazil-demands-us-gestures-to-overcome-political-crisis.shtml",
       "image": null,
       "publishedAt": "2026-12-04T15:07:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "sd4vun",
-      "title": "Criminal Groups Reach More Than Half of Municipalities in Brazil's Legal Amazon",
-      "summary": "Brazilian criminal groups are present in 423 of the 773 municipalities in the Legal Amazon, and the number of territories with a confirmed presence has more than doubled in three years. It is the first time these groups have operated in more than half of the municipalities in the region, which is home to nearly 25 mill",
-      "category": "politics",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/criminal-groups-reach-more-than-half-of-municipalities-in-brazils-legal-amazon.shtml",
-      "image": null,
-      "publishedAt": "2026-12-03T21:58:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "cqw8o4",
-      "title": "El Ni�o Shrinks Amazon Lake by 70%",
-      "summary": "Lake Grande, one of the largest lakes in the central Amazon, in Par� state in northern Brazil, has shrunk by 70% due to another year of climate crisis and could have just 16% of its water surface remaining by December 21, according to projections from a project coordinated by the Mamirau� Institute for Sustainable Deve",
-      "category": "environment",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/el-nino-shrinks-amazon-lake-by-70.shtml",
-      "image": null,
-      "publishedAt": "2026-12-03T21:49:00.000Z",
       "sample": false
     }
   ],
