@@ -2,8 +2,30 @@
   "id": "BRA",
   "name": "Brazil",
   "sample": false,
-  "updatedAt": "2026-12-16T16:54:36.070Z",
+  "updatedAt": "2026-12-16T23:53:08.960Z",
   "daily": [
+    {
+      "id": "c07bl5",
+      "title": "How to Avoid the Card Reader Scam That Cost Tourists $99,000 in 13 Days in Rio de Janeiro",
+      "summary": "A card reader scam targeted 42 foreign tourists in Rio de Janeiro between November 28 and December 10, resulting in total losses of R$572,600 ($99,000), according to Civil Police data obtained by Folha. According to police records, the \"person collecting payment\" uses a cellphone as a payment terminal, tilts the screen",
+      "category": "politics",
+      "source": "folha",
+      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/how-to-avoid-the-card-reader-scam-that-cost-tourists-99000-in-13-days-in-rio-de-janeiro.shtml",
+      "image": null,
+      "publishedAt": "2026-12-16T21:53:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "tkml3d",
+      "title": "In Brazil, 27% of Medical Graduates Lack the Knowledge Expected to Practice Medicine, National Assessment Finds",
+      "summary": "The percentage of medical students in Brazil graduating with adequate performance rose from 66.9% to 73% in one year, according to the National Medical Education Assessment Exam, administered by the Ministry of Education to evaluate undergraduate medical programs in the country.\nLeia mais (12/16/2026 - 18h46)",
+      "category": "politics",
+      "source": "folha",
+      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/in-brazil-27-of-medical-graduates-lack-the-knowledge-expected-to-practice-medicine-national-assessment-finds.shtml",
+      "image": null,
+      "publishedAt": "2026-12-16T21:46:00.000Z",
+      "sample": false
+    },
     {
       "id": "uz6h01",
       "title": "Brazil Negotiates with Russia to Expel Jailed Athlete in Exchange for Accused Spy",
@@ -25,7 +47,9 @@
       "image": null,
       "publishedAt": "2026-12-16T15:39:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "2g0jx6",
       "title": "Brazil Wants to Classify Gold and Other Mineral Extraction as an Environmental Protection Activity",
@@ -36,9 +60,7 @@
       "image": null,
       "publishedAt": "2026-12-15T21:23:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "ssjbq9",
       "title": "Raoni, Indigenous Leader and Amazon Defender, Dies; His People Bid Farewell with Chants and Traditional Rituals",
@@ -147,28 +169,6 @@
       "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/brazilian-researchers-identify-one-way-physical-exercise-benefits-memory.shtml",
       "image": null,
       "publishedAt": "2026-12-10T16:09:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "xybqlq",
-      "title": "Brazilian Indigenous Groups Organize Protests Against Amazon Wildfires",
-      "summary": "Brazil's Indigenous movement organized protests in 15 states on Thursday (9). The demonstrations aim to draw attention to the wildfires in the Amazon rainforest, which have been occurring since September and have worsened over the months.\nLeia mais (12/10/2026 - 13h06)",
-      "category": "environment",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/brazil/2026/12/brazilian-indigenous-groups-organize-protests-against-amazon-wildfires.shtml",
-      "image": null,
-      "publishedAt": "2026-12-10T16:06:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "c3fz4f",
-      "title": "Amazon Lakes Dry Up Completely Despite Rivers Avoiding Critically Low Levels, as El Ni�o Delays Flood Season",
-      "summary": "Two rivers in Brazil's Amazon region, the Solim�es and the Amazon, have maintained water levels this year that are less critical than those recorded during the extreme drought that struck the area in 2023 and 2024. However, lakes in the lower Amazon have dried up almost completely or entirely, affecting thousands of lo",
-      "category": "environment",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/scienceandhealth/2026/12/amazon-lakes-dry-up-completely-despite-rivers-avoiding-critically-low-levels-as-el-nino-delays-flood-season.shtml",
-      "image": null,
-      "publishedAt": "2026-12-09T18:19:00.000Z",
       "sample": false
     }
   ],
