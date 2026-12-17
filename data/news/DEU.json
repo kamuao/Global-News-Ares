@@ -2,8 +2,41 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-16T23:53:06.022Z",
+  "updatedAt": "2026-12-17T05:17:55.997Z",
   "daily": [
+    {
+      "id": "a2c6uh",
+      "title": "$200 million of Nvidia chips found in stolen trucks in California",
+      "summary": "Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.",
+      "category": "technology",
+      "source": "dw",
+      "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-17T04:07:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "2m2sr2",
+      "title": "Security Council continues to be in deadlock over next UN chief",
+      "summary": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-17T03:41:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "gqzdzb",
+      "title": "EU appoints de Cos new head of European Central Bank",
+      "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
+      "category": "economy",
+      "source": "dw",
+      "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-17T00:38:00.000Z",
+      "sample": false
+    },
     {
       "id": "ahcrsp",
       "title": "France's top court rejects Marine Le Pen appeal in embezzlement case",
@@ -128,7 +161,7 @@
     {
       "id": "7780y2",
       "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
-      "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.",
+      "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace.",
       "category": "military",
       "source": "dw",
       "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-xml-mrss",
@@ -192,17 +225,6 @@
       "sample": false
     },
     {
-      "id": "6zr7jk",
-      "title": "Germany news: Saxony-Anhalt votes to scrap public broadcast deal",
-      "summary": "The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029. DW has more.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-16T07:45:00.000Z",
-      "sample": false
-    },
-    {
       "id": "tx8pdb",
       "title": "Cocaine consumption on the rise in Europe, US, Australia",
       "summary": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
@@ -211,17 +233,6 @@
       "url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-16T07:08:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "s6hsz",
-      "title": "US: ICE agent who killed Alex Pretti charged with murder",
-      "summary": "Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's \"Operation Metro Surge.\"",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-16T05:47:00.000Z",
       "sample": false
     }
   ],
