@@ -2,8 +2,30 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-12-17T12:41:15.342Z",
+  "updatedAt": "2026-12-17T21:54:42.574Z",
   "daily": [
+    {
+      "id": "y8wiyr",
+      "title": "Disney’s new ‘Avengers’ film battles critical reviews",
+      "summary": "Marvel's latest superhero blockbuster is drawing harsh reviews, putting its enormous box office expectations to the test.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/18/entertainment-news/avengers-doomsday-reviews-audiences/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579843.jpg",
+      "publishedAt": "2026-12-17T21:22:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "5yfn5l",
+      "title": "Three crew members confirmed dead in plane crash off Ehime",
+      "summary": "The plane took off from Oita Airport on Dec. 11, carrying two instructors and one trainee in their 20s to 60s from the company.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579820.jpg",
+      "publishedAt": "2026-12-17T12:45:00.000Z",
+      "sample": false
+    },
     {
       "id": "j6rnxv",
       "title": "Italy bans social media for under-13s",
@@ -17,7 +39,7 @@
     },
     {
       "id": "lijc0m",
-      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
+      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition; Riyadh holds firm",
       "summary": "Withholding a nuclear deal may backfire, exposing the limits of U.S. leverage over a kingdom increasingly disillusioned with Washington's commitments.",
       "category": "politics",
       "source": "japan-times",
@@ -310,28 +332,6 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/potential-tokyo-snowfall/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579636.jpg",
       "publishedAt": "2026-12-17T03:43:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "2jc3y5",
-      "title": "NBA moving toward adding expansion teams in Las Vegas and Seattle",
-      "summary": "NBA owners will vote next week to approve the Las Vegas team with the league working to finalize the Seattle deal early next year, according to the report.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/17/basketball/nba/nba-expansion-seattle-vegas/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579637.jpg",
-      "publishedAt": "2026-12-17T03:35:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "jwzjol",
-      "title": "Buccaneers excuse Bucky Irving from practice amid questions about future",
-      "summary": "Irving posted via social media that he is \"closing a chapter\" and briefly took to Instagram around the same time head coach Todd Bowles issued a statement about his status.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/17/more-sports/bucky-irving-social-media-posts/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579640.jpg",
-      "publishedAt": "2026-12-17T03:31:00.000Z",
       "sample": false
     }
   ],
