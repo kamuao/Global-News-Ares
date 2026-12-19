@@ -2,15 +2,48 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-18T21:44:20.804Z",
+  "updatedAt": "2026-12-19T04:36:44.068Z",
   "daily": [
     {
-      "id": "oixih4",
-      "title": "Luigi Mangione gets 35 years in prison over healthcare CEO killing",
+      "id": "3d0ugx",
+      "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+      "summary": "Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
+      "category": "health",
+      "source": "dw",
+      "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-19T03:22:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "6qbttw",
+      "title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+      "summary": "A US soldier was accused of using his knowledge of plans to capture former Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-19T01:54:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "r6sykp",
+      "title": "Trump calls Taiwan-made chips 'made in China'",
+      "summary": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
+      "category": "technology",
+      "source": "dw",
+      "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-19T00:08:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "9920qg",
+      "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
       "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US healthcare system.",
       "category": "health",
       "source": "dw",
-      "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-18T21:30:00.000Z",
       "sample": false
@@ -117,7 +150,7 @@
     {
       "id": "ahtluq",
       "title": "Germany news: Coalition divided over approach to AfD ban",
-      "summary": "Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it. Follow DW for the latest.",
+      "summary": "Germany's governing coalition showed signs of division over a possible ban on the far-right AfD. The party itself accused its political opponents of trying to sideline it.",
       "category": "politics",
       "source": "dw",
       "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-xml-mrss",
@@ -190,40 +223,9 @@
       "image": null,
       "publishedAt": "2026-12-18T08:47:00.000Z",
       "sample": false
-    },
-    {
-      "id": "hjhcss",
-      "title": "US Congress votes overwhelmingly to ban Chinese cars",
-      "summary": "The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs President Donald Trump's assent.",
-      "category": "economy",
-      "source": "dw",
-      "url": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-18T08:31:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "3gq62z",
-      "title": "Why UN's search for a new leader has proven to be so difficult",
-      "summary": "UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a year to decide, the Security Council still hasn't agreed on a successor. How did we get here, and what happens next?",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-18T08:29:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "wbjw7r",
-      "title": "India news: West Bengal coal mine blast toll rises to 42",
-      "summary": "Three people have been arrested, and the rescue chief says hope of finding survivors is fading. Meanwhile, PM Modi and Ukrainian President Zelenskyy discussed peace efforts. DW has the latest.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-18T08:20:00.000Z",
-      "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "1pr0ig",
       "title": "How much power does Germany's first AfD state premier have?",
@@ -234,9 +236,7 @@
       "image": null,
       "publishedAt": "2026-12-17T22:15:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "jbehf1",
       "title": "Germany: Former transport minister sentenced for deceiving parliament",

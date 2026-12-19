@@ -2,8 +2,206 @@
   "id": "RUS",
   "name": "Russia",
   "sample": false,
-  "updatedAt": "2026-12-18T21:44:21.658Z",
+  "updatedAt": "2026-12-19T04:36:44.897Z",
   "daily": [
+    {
+      "id": "m36047",
+      "title": "Zaluzhny resigns as ambassador to return to political arena — portal",
+      "summary": "Valery Zaluzhny’s support team is already announcing his active public engagement",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238229",
+      "image": null,
+      "publishedAt": "2026-12-19T04:32:08.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpneoy",
+      "title": "Russia won’t allow any ‘games’ around Kaliningrad Region — diplomat",
+      "summary": "Russian Deputy Foreign Minister Mikhail Galuzin stressed that Moscow is closely monitoring Lithuania’s actions aimed at obstructing essential supplies to the Kaliningrad Region",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238225",
+      "image": null,
+      "publishedAt": "2026-12-19T03:47:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "m36041",
+      "title": "Guyanese diplomat Catherine Pollard may become acting UN head — source",
+      "summary": "UN Security Council members intend to formally approve Catherine Pollard’s candidacy by the end of the year, the source said",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238223",
+      "image": null,
+      "publishedAt": "2026-12-19T03:23:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3603z",
+      "title": "US military prepares for possible military operation in Cuba — CNN",
+      "summary": "According to the TV channel, the discussions are being held in under conditions of strict secrecy",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238221",
+      "image": null,
+      "publishedAt": "2026-12-19T02:57:16.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3603c",
+      "title": "Donor countries prioritize military aid to Ukraine over humanitarian — UN",
+      "summary": "Ukraine’s humanitarian needs are estimated at $2.3 billion, compared to more than $90 billion requested for defense, Director General of the UN's International Organization for Migration Amy Pope said",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238219",
+      "image": null,
+      "publishedAt": "2026-12-19T02:37:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3603a",
+      "title": "Trump says he expects serious changes in Cuba within two years",
+      "summary": "The US leader noted that they will be favorable for Washington",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238217",
+      "image": null,
+      "publishedAt": "2026-12-19T02:15:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "tc0e5c",
+      "title": "Canada imposes extra 25% duty on products containing Russian steel, aluminum",
+      "summary": "Earlier, Canada prohibited direct imports of Russian steel and aluminum",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/economy/2238215",
+      "image": null,
+      "publishedAt": "2026-12-19T01:57:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpneo1",
+      "title": "UK government rushes to send Zelensky’s replacement to Ukraine — Dmitriev",
+      "summary": "Russian Direct Investment Fund CEO Kirill Dmitriev linked this to the resignation of the Ukrainian ambassador to the UK Valery Zaluzhny",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238213",
+      "image": null,
+      "publishedAt": "2026-12-19T01:34:58.000Z",
+      "sample": false
+    },
+    {
+      "id": "m36034",
+      "title": "Lebanese lawmakers blame waste crisis in Beirut on Hezbollah",
+      "summary": "The actions of Shiite activists have caused more than 5,000 metric tons of garbage to accumulate in the city over five days,\" lawmaker Ghassan Hasbani said",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238211",
+      "image": null,
+      "publishedAt": "2026-12-19T01:22:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3602f",
+      "title": "Three vessels attacked by drones in Romania’s territorial waters — interior ministry",
+      "summary": "Romanian Deputy Interior Minister Raed Arafat also reported that another drone crashed into the sea and exploded during the search-and-rescue operation",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238207",
+      "image": null,
+      "publishedAt": "2026-12-19T00:35:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3602d",
+      "title": "German politician says Zelensky not inclined to engage in peace talks",
+      "summary": "Alice Weidel opined that Vladimir Zelenksy lacks legitimacy after his presidential term expired in 2024",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238205",
+      "image": null,
+      "publishedAt": "2026-12-19T00:08:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpnen6",
+      "title": "One person hospitalized after drone attack on south Russia’s Rostov-on-Don",
+      "summary": "Also, three residential buildings were damaged by falling drone fragments, but no fire erupted",
+      "category": "health",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238203",
+      "image": null,
+      "publishedAt": "2026-12-18T23:41:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "m36029",
+      "title": "Estonia spends 167 million euro to upgrade infrastructure of border with Russia — portal",
+      "summary": "Despite budget cuts, the government found additional funding to complete work on strengthening the border, Interior Minister Igor Taro said",
+      "category": "economy",
+      "source": "tass",
+      "url": "https://tass.com/world/2238201",
+      "image": null,
+      "publishedAt": "2026-12-18T23:24:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "m35zjj",
+      "title": "Zelensky not yet received Zaluzhny’s resignation letter",
+      "summary": "Vladimir Zelensky’s office learned of Valery Zaluzhny’s resignation from the media",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238199",
+      "image": null,
+      "publishedAt": "2026-12-18T23:05:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "m35zjf",
+      "title": "Ukrainian foreign ministry admits resignation of Zaluzhny caught it off guard — FT",
+      "summary": "Both the ministry and Vladimir Zelensky’s administration learned about the resignation from the post of Ukraine’s ambassador to the United Kingdom from the media",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238195",
+      "image": null,
+      "publishedAt": "2026-12-18T22:31:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "608hom",
+      "title": "Luigi Mangione sentenced to over 35 years over UnitedHealthcare CEO’s killing",
+      "summary": "Luigi Mangione will be placed under supervised release for five years following his release from prison",
+      "category": "health",
+      "source": "tass",
+      "url": "https://tass.com/emergencies/2238193",
+      "image": null,
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "m35zjb",
+      "title": "Trump expects to meet with Kim Jong Un next year",
+      "summary": "The US leader added that he had no idea where such a meeting may take place",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238191",
+      "image": null,
+      "publishedAt": "2026-12-18T21:51:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "m35zio",
+      "title": "Syrian analysts believe Israeli deliberately attacked UN peacekeepers — newspaper",
+      "summary": "In particular, Syrian politician and lawyer Mohammad Sabra believes that the strike was an attempt by Israel to influence UN Security Council discussions on extending the mandate of the UN Disengagement Observer Force",
+      "category": "health",
+      "source": "tass",
+      "url": "https://tass.com/world/2238189",
+      "image": null,
+      "publishedAt": "2026-12-18T21:39:00.000Z",
+      "sample": false
+    },
     {
       "id": "m35zik",
       "title": "Houthis strike power distribution station in southwestern Saudi Arabia",
@@ -962,17 +1160,6 @@
       "sample": false
     },
     {
-      "id": "rpmvhl",
-      "title": "Specialists inspect all parts of Crimea Bridge after Ukrainian attack — regional official",
-      "summary": "Dispatchers are now doing everything possible to get trains back on schedule as soon as possible, Yury Gotsanyuk said",
-      "category": "society",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237759",
-      "image": null,
-      "publishedAt": "2026-12-18T11:56:28.000Z",
-      "sample": false
-    },
-    {
       "id": "ybv51o",
       "title": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
       "summary": "The impact of drone attacks has caused renewed disruptions to fuel supplies at filling stations and restrictions on retail sales.",
@@ -984,50 +1171,6 @@
       "sample": false
     },
     {
-      "id": "tbzuyq",
-      "title": "IN BRIEF: What is known about Bank of Russia’s decision to keep key rate at 14%",
-      "summary": "The Bank of Russia will consider raising the key rate at its next meetings",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237755",
-      "image": null,
-      "publishedAt": "2026-12-18T11:50:58.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmvhf",
-      "title": "Torture of Russian prisoners of war in Ukraine is systemic, says Foreign Ministry envoy",
-      "summary": "Rodion Miroshnik said Kiev’s Western sponsors were aware of the alleged crimes against prisoners of war",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237753",
-      "image": null,
-      "publishedAt": "2026-12-18T11:47:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmvhd",
-      "title": "Russian troops deliver 14 precision strikes on Ukrainian military sites over week",
-      "summary": "Russian troops struck 15 ships involved in the delivery of weapons and military hardware to the Ukrainian army over the week",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237751",
-      "image": null,
-      "publishedAt": "2026-12-18T11:36:21.000Z",
-      "sample": false
-    },
-    {
-      "id": "j2zbmf",
-      "title": "Russia's Uralvagonzavod delivers batch of Spiridon tank support combat vehicles to troops",
-      "summary": "The manufacturer noted that the vehicles had been sent to the troops along with special gifts",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/defense/2237749",
-      "image": null,
-      "publishedAt": "2026-12-18T11:33:10.000Z",
-      "sample": false
-    },
-    {
       "id": "ejsgwy",
       "title": "Russian Central Bank Holds Key Rate at 14%, Warns of Possible Hikes",
       "summary": "Economists described the Central Bank’s signal as either “moderately hawkish” or “very hawkish.”",
@@ -1036,61 +1179,6 @@
       "url": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565",
       "image": "https://static.themoscowtimes.com/image/og/b4/2026-12-08t070031z-644677341-rc2vyoa7tggy-rtrmadp-3-russia-c.jpg",
       "publishedAt": "2026-12-18T11:29:05.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzuxt",
-      "title": "Huawei plans to double AI chip shipments in 2027 — Reuters",
-      "summary": "Huawei intends to capture market share from its US rival Nvidia in China",
-      "category": "technology",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237743",
-      "image": null,
-      "publishedAt": "2026-12-18T11:27:49.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35gv0",
-      "title": "Sweden to provide additional $67.85 mln to Ukrainian army for munitions purchases",
-      "summary": "Since February 2022, Sweden has provided $15.31 billion in aid to Ukraine, including $2.92 billion in assistance to its civilians",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/world/2237739",
-      "image": null,
-      "publishedAt": "2026-12-18T11:21:11.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmvf0",
-      "title": "Europe undermines claims of seeking peace by supporting Kiev — Russian MFA",
-      "summary": "The European countries are mobilizing their remaining resources to benefit the Kiev regime, Maria Zakharova stressed",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237729",
-      "image": null,
-      "publishedAt": "2026-12-18T11:12:28.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzuw7",
-      "title": "Malicious AI use could threaten Russia’s cybersecurity, officials warn",
-      "summary": "Officials at the meeting \"prepared a set of practical measures aimed at addressing pressing cybersecurity threats in Russia in 2027\"",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237727",
-      "image": null,
-      "publishedAt": "2026-12-18T11:11:14.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzuve",
-      "title": "Europe sets new all-time daily record for LNG imports",
-      "summary": "LNG flows from European terminals into the EU gas transmission grid totaled approximately 533 million cubic meters on December 16",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237719",
-      "image": null,
-      "publishedAt": "2026-12-18T11:05:59.000Z",
       "sample": false
     },
     {
@@ -1113,94 +1201,6 @@
       "url": "https://www.themoscowtimes.com/2026/12/18/russian-regions-slash-benefits-for-war-veterans-and-families-of-fallen-soldiers-a812563",
       "image": "https://static.themoscowtimes.com/image/og/1f/1031032.jpg",
       "publishedAt": "2026-12-18T11:01:06.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzuud",
-      "title": "MOEX Index resumes gains after decline following Bank of Russia’s key rate decision",
-      "summary": "By 1:43 p.m. Moscow time, the MOEX and RTS indices rose by 0.22%",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237703",
-      "image": null,
-      "publishedAt": "2026-12-18T10:59:22.000Z",
-      "sample": false
-    },
-    {
-      "id": "j2zc8x",
-      "title": "Spiridon tank support combat vehicle gets additional protection against FPV drones",
-      "summary": "As part of the upgrades, measures have been taken to strengthen protection of the rear section and the driver’s compartment",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/defense/2237695",
-      "image": null,
-      "publishedAt": "2026-12-18T10:54:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmutf",
-      "title": "Diplomat warns of catastrophic consequences of direct clash between Russia, NATO",
-      "summary": "Despite its pseudo-peacekeeping statements, the French side is actually not seeking a sustainable solution to the Ukraine crisis, Maria Zakharova stated",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237687",
-      "image": null,
-      "publishedAt": "2026-12-18T10:52:24.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzu83",
-      "title": "Bank of Russia keeps key rate at 14% per annum",
-      "summary": "The regulator noted that it will assess the need for a key rate hike at upcoming meetings, depending on inflation dynamics and inflation expectations",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237657",
-      "image": null,
-      "publishedAt": "2026-12-18T10:44:16.000Z",
-      "sample": false
-    },
-    {
-      "id": "j2zce3",
-      "title": "UAC delivers Su-30SM2 multirole fighter jets to Russian Defense Ministry",
-      "summary": "The state corporation emphasized that the upgraded aircraft received positive evaluations from pilots and demonstrated their effectiveness in real combat conditions",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/defense/2237635",
-      "image": null,
-      "publishedAt": "2026-12-18T10:34:02.000Z",
-      "sample": false
-    },
-    {
-      "id": "9csyzb",
-      "title": "International Cycling Union grants neutral status to five additional Russians",
-      "summary": "The athletes who received neutral status are Lyudmila Levdanskaya, Kirill Maslikov, Alina Punina, Ivan Romanov and Darya Tislenko",
-      "category": "health",
-      "source": "tass",
-      "url": "https://tass.com/sports/2237629",
-      "image": null,
-      "publishedAt": "2026-12-18T10:26:18.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzu5c",
-      "title": "Fesco’s revenue rises by 18% in first ten months of 2026",
-      "summary": "Fesco Transportation Group is one of Russia’s largest transportation and logistics companies",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237621",
-      "image": null,
-      "publishedAt": "2026-12-18T10:20:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35g1i",
-      "title": "Japan maintains its three non-nuclear principles unchanged",
-      "summary": "The Kyodo news agency has made public the full text of the National Security Strategy",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/world/2237601",
-      "image": null,
-      "publishedAt": "2026-12-18T10:10:02.000Z",
       "sample": false
     },
     {
