@@ -2,83 +2,281 @@
   "id": "FRA",
   "name": "France",
   "sample": false,
-  "updatedAt": "2026-12-19T04:36:43.923Z",
+  "updatedAt": "2026-12-19T11:43:34.098Z",
   "daily": [
     {
+      "id": "vps0fm",
+      "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+      "summary": "Dans la nuit de vendredi à samedi, la Russie a attaqué l’Ukraine avec trois missiles balistiques ainsi que 155 drones, a rapporté samedi matin l’armée de l’air ukrainienne dans son point quotidien.",
+      "category": "military",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html",
+      "image": "https://img.lemde.fr/2026/12/19/389/0/3627/1813/644/322/60/0/105defc_ftp-1-dir9xi54cgb7-2026-12-19t090851z-365170397-rc2mapatgk4b-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+      "publishedAt": "2026-12-19T11:29:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "omz0tp",
+      "title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes",
+      "summary": "Une cérémonie commémorative avec le maire de Berlin et le président allemand est prévue samedi dans la soirée à l’emplacement de l’attaque à la voiture-bélier qui avait fait 12 morts et des dizaines de blessés, au centre de la capitale.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
+      "image": "https://img.lemde.fr/2026/12/19/374/0/4528/2264/644/322/60/0/437d116_upload-1-42ogpnce0zz6-afp-20211219-9uy6xd-v1-highres-germanyhistorypoliticsanniversarychristmasmarket.jpg",
+      "publishedAt": "2026-12-19T11:28:54.000Z",
+      "sample": false
+    },
+    {
+      "id": "uebzhe",
+      "title": "EN DIRECT, mobilisations du 19 décembre : suivez cette journée de manifestations, classée à « haut risque » par les autorités ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
+      "summary": "La coordination des « gilets jaunes », des organisations de jeunesse ou encore Solidaires et la CGT Paris appellent à manifester, notamment contre la vie chère. Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a fait savoi",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html",
+      "image": "https://img.lemde.fr/2026/12/19/424/0/5087/2543/644/322/60/0/be70a0b_ftp-1-5qvqg0pc865k-2026-12-19t110518z-253036727-rc2yapaerliq-rtrmadp-3-france-protest.JPG",
+      "publishedAt": "2026-12-19T11:12:51.000Z",
+      "sample": false
+    },
+    {
+      "id": "fclqxj",
+      "title": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim",
+      "summary": "Le feu a été « maîtrisé », a fait savoir le maire de Molsheim, tandis que la préfecture assure que les mesures pratiquées sur place ne montrent « aucun risque de toxicité dans les fumées liées à cet événement ». Quatre personnes ont été légèrement blessées.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html",
+      "image": "https://img.lemde.fr/2024/10/24/115/0/2250/1125/644/322/60/0/198b376_1729771573618-frame-121.jpg",
+      "publishedAt": "2026-12-19T10:31:38.000Z",
+      "sample": false
+    },
+    {
+      "id": "3o47cn",
+      "title": "French cities ramp up as students urge better school conditions",
+      "summary": "Alice de Brito, UNEF Vice President, is our guest.",
+      "category": "society",
+      "source": "france24",
+      "url": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+      "image": null,
+      "publishedAt": "2026-12-19T10:28:38.000Z",
+      "sample": false
+    },
+    {
+      "id": "v84039",
+      "title": "France faces a new day of protests amid Christmas shopping rush",
+      "summary": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+      "category": "society",
+      "source": "france24",
+      "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+      "image": "https://s.france24.com/media/display/3321b980-fb91-11f1-84f0-b345180e84f4/w:1024/p:16x9/EN-20261219-080141-080327-CS.jpg",
+      "publishedAt": "2026-12-19T10:18:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "owm24l",
+      "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+      "summary": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s seizure. His sentence is expected to be announced in June.",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+      "image": "https://s.france24.com/media/display/e756165a-fb8f-11f1-9167-c96e65c7c051/w:1024/p:16x9/AP26118593147333.jpg",
+      "publishedAt": "2026-12-19T09:56:18.000Z",
+      "sample": false
+    },
+    {
+      "id": "nbbvu8",
+      "title": "'Yes, we Cannes': French right finds a new free market star",
+      "summary": "French right-winger David Lisnard, who pushes for free markets and social conservatism, has caused a stir by surging into third place in the country's presidential election race.",
+      "category": "health",
+      "source": "france24",
+      "url": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+      "image": "https://s.france24.com/media/display/a91b7154-fb90-11f1-bf9c-216aed18483f/w:1024/p:16x9/8d81d9ace7397f09b430e16d1b26865d95c24dc2.jpg",
+      "publishedAt": "2026-12-19T09:43:36.000Z",
+      "sample": false
+    },
+    {
+      "id": "qp0l8z",
+      "title": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
+      "summary": "France are through to the final! The French women's handball team pulled off a major upset by eliminating the reigning Olympic, World and European champions in the semi-finals of the European Championship. The French secured victory after extra time and will face Germany in Sunday's final.",
+      "category": "politics",
+      "source": "france24",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+      "image": "https://s.france24.com/media/display/40508b2c-fb4b-11f1-a318-b345180e84f4/w:1024/p:16x9/AFP-20261218-E2YN9GH-v2-MidRes-TopshotHandballEuroWomenNorFra.jpg",
+      "publishedAt": "2026-12-19T09:43:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "tqzs0u",
+      "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+      "summary": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+      "image": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
+      "publishedAt": "2026-12-19T09:10:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "pab2ov",
+      "title": "« Marshall Rosenberg, le père de la communication non violente, disait que, “dans la vie, on a le choix entre être heureux et avoir raison”. Faut y penser quand on est à table ! »",
+      "summary": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, la fascination de notre société pour les méthodes pacifistes de résolution des conflits.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/marshall-rosenberg-le-pere-de-la-communication-non-violente-disait-que-dans-la-vie-on-a-le-choix-entre-etre-heureux-et-avoir-raison-faut-y-penser-quand-on-est-a-table_6823399_4500055.html",
+      "image": "https://img.lemde.fr/2026/12/17/32/0/3374/1687/644/322/60/0/5b40a16_upload-1-4hoflkrknbtr-lmy26t04-2e8ypdx.jpg",
+      "publishedAt": "2026-12-19T09:00:07.000Z",
+      "sample": false
+    },
+    {
+      "id": "avpvj3",
+      "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+      "summary": "Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d’entente avec les syndicats de SFR sur le volet social de la vente de l’opérateur, le trio d’acheteurs, composé de Bouygues, Orange et Free, a signé le contrat définitif d’acquisition du numéro deux français des télécoms.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+      "image": "https://img.lemde.fr/2026/06/06/236/0/3376/1688/644/322/60/0/948c44c_ftp-1-ctlvdsz3sftz-2026-06-06t225552z-1492747554-rc2dchatext6-rtrmadp-3-france-telcos-m-a.JPG",
+      "publishedAt": "2026-12-19T08:54:10.000Z",
+      "sample": false
+    },
+    {
+      "id": "efhcjh",
+      "title": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+      "summary": "« En faisant entrer l’Etat fédéral au capital de KNDS, nous assurons les capacités de défense de l’Allemagne sur le plan stratégique », a salué la ministre de l’économie, Katherina Reiche.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+      "image": "https://img.lemde.fr/2026/12/18/684/0/8192/4096/644/322/60/0/f7e86c9_ftp-1-reb4veu43ogq-afp-e2xz9g7.jpg",
+      "publishedAt": "2026-12-19T08:40:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "fherx1",
+      "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+      "summary": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war that seems to be dr",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+      "image": "https://s.france24.com/media/display/2cbfdb62-f286-11f1-a9c8-bb901a9e300d/w:1024/p:16x9/IMG-3426.jpg",
+      "publishedAt": "2026-12-19T08:33:13.000Z",
+      "sample": false
+    },
+    {
+      "id": "xfsgmi",
+      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+      "summary": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
+      "category": "society",
+      "source": "france24",
+      "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+      "image": "https://s.france24.com/media/display/ac6ffafc-faf3-11f1-bf01-c96e65c7c051/w:1024/p:16x9/AFP-20261108-HL-EBRONCARD-3380938-v1-HighRes-FranceTheOrchestreManifIqueInPlace.jpg",
+      "publishedAt": "2026-12-19T08:32:07.000Z",
+      "sample": false
+    },
+    {
+      "id": "jkotha",
+      "title": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+      "summary": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien. Un « projet fou » pour l’ONG Transport & Environnement.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+      "image": "https://img.lemde.fr/2026/12/15/23/0/5760/2880/644/322/60/0/969738b_ftp-1-gnbuakyoqgsi-afp-e2le4j6.jpg",
+      "publishedAt": "2026-12-19T07:34:46.000Z",
+      "sample": false
+    },
+    {
+      "id": "8go3qd",
+      "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+      "summary": "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
+      "category": "society",
+      "source": "france24",
+      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+      "image": "https://s.france24.com/media/display/8cbe4a00-fb76-11f1-9384-216aed18483f/w:1024/p:16x9/AP26318505031789.jpg",
+      "publishedAt": "2026-12-19T07:29:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "x44sez",
+      "title": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
+      "summary": "La résolution adoptée, vendredi, par le Conseil de sécurité des Nations unies réduit les prérogatives de la Force intérimaire déployée au Liban depuis 2006. Mais elle ne règle pas la question cruciale de son remplacement, alors que les Etats-Unis ont récemment proposé, en dehors du cadre onusien, une « Initiative pour ",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html",
+      "image": "https://img.lemde.fr/2026/11/24/639/0/7667/3833/644/322/60/0/92b4803_ftp-1-o1pn4zqqto81-be0529adff704c4ab8878738e18d9f51-0-6df1279db642411190e89239f7b7031c.jpg",
+      "publishedAt": "2026-12-19T07:27:44.000Z",
+      "sample": false
+    },
+    {
+      "id": "magy8y",
+      "title": "Several dead and many missing after floods in Ecuador",
+      "summary": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare a national state of emergency.",
+      "category": "environment",
+      "source": "france24",
+      "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+      "image": "https://s.france24.com/media/display/57a9c192-fb70-11f1-9a99-93f4f5b28d02/w:1024/p:16x9/AP26353032830893.jpg",
+      "publishedAt": "2026-12-19T05:58:46.000Z",
+      "sample": false
+    },
+    {
+      "id": "7tran0",
+      "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+      "summary": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+      "image": "https://img.lemde.fr/2026/12/16/188/0/3374/1687/644/322/60/0/ccb08c8_ftp-1-4bfytq5d2lfu-afp-e2qv4ck.jpg",
+      "publishedAt": "2026-12-19T05:30:20.000Z",
+      "sample": false
+    },
+    {
+      "id": "yjjdu2",
+      "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+      "summary": "« La France sous dépendances » (3/8). Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+      "image": "https://img.lemde.fr/2026/12/18/412/0/4928/2464/644/322/60/0/fccd313_upload-1-zlt3e03043d5-2017-06-13t091507z-409845495-rc13d0f5b840-rtrmadp-3-microsoft-facebook-cable.JPG",
+      "publishedAt": "2026-12-19T05:00:08.000Z",
+      "sample": false
+    },
+    {
+      "id": "9alhbg",
+      "title": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
+      "summary": "Vendredi, deux hommes ont été condamnés par la cour d’assises des mineurs du Val-de-Marne à dix ans et trois ans de prison ferme pour les violences commises sur la jeune femme en 2020. En tout, cinq hommes ont désormais été jugés coupables dans cette affaire.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/19/a-creteil-un-troisieme-proces-en-un-an-et-la-fin-d-un-calvaire-pour-milly-victime-d-un-viol-en-reunion_6823316_3224.html",
+      "image": "https://img.lemde.fr/2026/12/18/443/0/2953/1476/644/322/60/0/2f322fb_upload-1-mvjj0ea2059n-img9448.jpg",
+      "publishedAt": "2026-12-19T04:45:02.000Z",
+      "sample": false
+    },
+    {
+      "id": "1org60",
+      "title": "Budget 2027 : la grande « désertion » des députés macronistes pendant les débats à l’Assemblée",
+      "summary": "Les députés du groupe Ensemble pour la République ont été très peu présents lors de l’examen du budget cet automne. Faute de cap commun, et avec une candidature de Gabriel Attal à la peine, de nombreux parlementaires du parti Renaissance se replient sur leur circonscription.",
+      "category": "economy",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-la-grande-desertion-des-deputes-macronistes-pendant-les-debats-a-l-assemblee_6823283_823448.html",
+      "image": "https://img.lemde.fr/2026/12/16/1352/0/8116/4058/644/322/60/0/624b9f0_ftp-1-q6rw8imcwrpg-afp-e2n29f8.jpg",
+      "publishedAt": "2026-12-19T04:30:10.000Z",
+      "sample": false
+    },
+    {
       "id": "ynb8ra",
-      "title": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
+      "title": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
       "summary": "Devenu pour la droite le candidat crédible pour la qualification au second tour, le président de Nouvelle Energie prône les vertus de la concurrence pour l’école ou la Sécurité sociale. Mais ce détracteur de « l’Etat bureaucratique » présente un visage bien moins libéral politiquement lorsqu’il dit vouloir « reprendre ",
       "category": "politics",
       "source": "le-monde",
       "url": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
       "image": "https://img.lemde.fr/2026/12/14/199/0/8256/4128/644/322/60/0/4cae9a7_upload-1-4bske5e0wdjv-dsc-7300.jpg",
-      "publishedAt": "2026-12-19T04:30:08.000Z",
+      "publishedAt": "2026-12-19T04:30:06.000Z",
       "sample": false
     },
     {
-      "id": "sbbc30",
-      "title": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
-      "summary": "Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir. L’Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant les fêtes de fin d’année, une première depuis 2024.",
-      "category": "economy",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
-      "image": "https://img.lemde.fr/2026/12/17/429/0/8000/4000/644/322/60/0/8c9aa1d_upload-1-ehelqmidakbc-jmug261216079.jpg",
-      "publishedAt": "2026-12-19T04:00:20.000Z",
-      "sample": false
-    },
-    {
-      "id": "5qr8ex",
-      "title": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
-      "summary": "L’administration de Donald Trump, qui cible régulièrement les Somaliens vivant sur le sol américain, accuse notamment les réfugiés de ce pays d’avoir « recours de manière disproportionnée aux prestations sociales fédérales », selon un communiqué du département d’Etat.",
+      "id": "9ntsln",
+      "title": "« Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »",
+      "summary": "Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enquêtes judiciaires ont été ouvertes, dont 39 pour « des blessures avec infirmité permanente, mutilantes",
       "category": "politics",
       "source": "le-monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
-      "image": "https://img.lemde.fr/2026/01/13/458/0/5500/2750/644/322/60/0/3eca6b8_ftp-1-oi8ucaizhzqm-2026-01-13t160918z-1565852241-rc2ncia1rez7-rtrmadp-3-usa-trump-migration-somalia.JPG",
-      "publishedAt": "2026-12-19T02:40:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "29s1z",
-      "title": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
-      "summary": "La capture du président vénézuélien et de son épouse par des militaires américains, le 3 janvier, dans la capitale du pays, avait permis à ce gradé de l’armée de terre de réaliser des gains considérables sur la plateforme de prédictions Polymarket.",
-      "category": "economy",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
-      "image": "https://img.lemde.fr/2026/12/15/583/0/3500/1750/644/322/60/0/707b7ce_ftp-1-6b5fqn6hysod-2026-12-15t172302z-1796687972-rc2fukas0krg-rtrmadp-3-usa-venezuela-gambling.JPG",
-      "publishedAt": "2026-12-19T00:57:12.000Z",
-      "sample": false
-    },
-    {
-      "id": "fq86f",
-      "title": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
-      "summary": "Les joueuses françaises ont su livrer un combat de chaque instant, vendredi soir, en Pologne, pour venir à bout (33-32) des championnes en titre, au terme d’un match époustouflant.",
-      "category": "military",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
-      "image": "https://img.lemde.fr/2026/12/18/435/0/5225/2612/644/322/60/0/2d1df04_ftp-1-2dqymn8orzcb-afp-e2ym6zj.jpg",
-      "publishedAt": "2026-12-19T00:47:14.000Z",
-      "sample": false
-    },
-    {
-      "id": "s6fecr",
-      "title": "Un homme condamné à perpétuité pour les viols et le meurtre de Vanesa, 14 ans, en 2022 dans le Lot-et-Garonne",
-      "summary": "L’adolescente, enlevée à la sortie de son collège à Tonneins, avait été violée puis étranglée avec une ceinture de sécurité. La défense a pointé des dysfonctionnements dans la prise en charge de son meurtrier trentenaire, Romain Chevrel, victime d’abus durant son enfance.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/19/un-homme-condamne-a-perpetuite-pour-les-viols-et-le-meurtre-de-vanesa-14-ans-en-2022-dans-le-lot-et-garonne_6822952_3224.html",
-      "image": "https://img.lemde.fr/2026/12/13/93/0/4364/2182/644/322/60/0/8a1a135_ftp-1-nbbala8wb7ze-afp-e2dm2ke.jpg",
-      "publishedAt": "2026-12-19T00:06:20.000Z",
-      "sample": false
-    },
-    {
-      "id": "fjguem",
-      "title": "Présidentielle 2027 : Bruno Retailleau, invité surprise d’une famille d’origine algérienne dans une émission de David Pujadas",
-      "summary": "Dans un programme baptisé « Devine qui vient dîner », le journaliste propose à des particuliers de recevoir chez eux un candidat à la présidentielle dont ils ignorent l’identité jusqu’au dernier moment, à l’instar de Valéry Giscard d’Estaing, qui s’invitait chez les Français.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/19/presidentielle-2027-bruno-retailleau-invite-surprise-d-une-famille-d-origine-algerienne-dans-une-emission-de-david-pujadas_6822919_823448.html",
-      "image": "https://img.lemde.fr/2026/12/18/46/0/1548/774/644/322/60/0/174ccef_upload-1-ehr65kkfs4wi-screen-shot-2026-12-18-at-3-38-45-pm.png",
-      "publishedAt": "2026-12-18T23:48:55.000Z",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html",
+      "image": "https://img.lemde.fr/2026/12/18/203/0/7803/3901/644/322/60/0/7fdd279_upload-1-mmxa61syluvq-divergence-afa2036006.JPG",
+      "publishedAt": "2026-12-19T04:00:01.000Z",
       "sample": false
     },
     {
@@ -90,17 +288,6 @@
       "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
       "image": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg",
       "publishedAt": "2026-12-18T23:00:36.000Z",
-      "sample": false
-    },
-    {
-      "id": "6ph9ss",
-      "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
-      "summary": "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson.",
-      "category": "health",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
-      "image": "https://img.lemde.fr/2026/12/18/434/0/5201/2600/644/322/60/0/39af920_ftp-1-fresokthlwuf-afp-e2xt4we.jpg",
-      "publishedAt": "2026-12-18T21:55:26.000Z",
       "sample": false
     },
     {
@@ -126,17 +313,6 @@
       "sample": false
     },
     {
-      "id": "wgem4t",
-      "title": "CNews lit à l’antenne un communiqué de l’Arcom évoquant des « propos à caractère discriminatoire » tenus sur la chaîne",
-      "summary": "Dans sa décision rendue publique, l’Autorité de régulation de l’audiovisuel et du numérique obligeait la lecture à l’antenne sous huit jours de ce communiqué à portée pédagogique.",
-      "category": "military",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/cnews-lit-a-l-antenne-un-communique-de-l-arcom-evoquant-des-propos-a-caractere-discriminatoire-tenus-sur-la-chaine_6822895_3236.html",
-      "image": "https://img.lemde.fr/2026/12/14/750/0/6000/3000/644/322/60/0/cc8c7aa_ftp-1-hq76iizg5m8z-2026-12-14t175103z-1089459953-rc22zoafzpur-rtrmadp-3-france-media.JPG",
-      "publishedAt": "2026-12-18T20:57:10.000Z",
-      "sample": false
-    },
-    {
       "id": "i1gtbk",
       "title": "French government passes 2027 budget after surviving all no-confidence votes",
       "summary": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
@@ -145,17 +321,6 @@
       "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
       "image": "https://s.france24.com/media/display/e3a2aa00-fb21-11f1-8bd1-c96e65c7c051/w:1024/p:16x9/AFP-20261218-HL-XBOUZAS-3425147-v1-HighRes-FrancePoliticsNationalAssemblyNoConf.jpg",
       "publishedAt": "2026-12-18T20:50:07.000Z",
-      "sample": false
-    },
-    {
-      "id": "13lwtq",
-      "title": "Emmanuel Macron a-t-il promis un stage à Hamza « la douane » ? L’Elysée répond à la polémique et assure que l’adolescent, connu des réseaux sociaux, n’a « aucun passe-droit »",
-      "summary": "Invité jeudi soir sur BFM-TV, le collégien a raconté avoir obtenu un rendez-vous à l’Elysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées, aux abords du marché de Noël.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/18/emmanuel-macron-a-t-il-promis-un-stage-a-hamza-la-douane-l-elysee-repond-a-la-polemique-et-assure-que-l-adolescent-connu-des-reseaux-sociaux-n-a-aucun-passe-droit_6822894_823448.html",
-      "image": "https://img.lemde.fr/2026/12/17/547/0/5354/2677/644/322/60/0/63d3909_ftp-1-maffop8hrwg6-afp-e2tj6zr.jpg",
-      "publishedAt": "2026-12-18T20:48:24.000Z",
       "sample": false
     },
     {
@@ -170,39 +335,6 @@
       "sample": false
     },
     {
-      "id": "4mvai8",
-      "title": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
-      "summary": "Valeri Zaloujny, devenu une icône de la résistance ukrainienne face à l’invasion russe, avait été limogé par le président sur fond de rumeurs de rivalités. En mai 2024, il avait été nommé ambassadeur au Royaume-Uni, un des principaux alliés de l’Ukraine.",
-      "category": "military",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html",
-      "image": "https://img.lemde.fr/2026/12/18/139/0/5308/2654/644/322/60/0/801782f_upload-1-vo1xxmr914t5-2026-03-17t162633z-1084182216-rc2f6kaf2u0c-rtrmadp-3-ukraine-crisis-britain-zelenskiy.JPG",
-      "publishedAt": "2026-12-18T20:01:36.000Z",
-      "sample": false
-    },
-    {
-      "id": "x2g9b3",
-      "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
-      "summary": "La préfecture de police avait interdit jeudi le parcours déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
-      "image": "https://img.lemde.fr/2026/12/15/354/0/5792/2896/644/322/60/0/91bcd94_ftp-1-ry4xlkfntsjs-2026-12-15t070019z-2058791873-rc205oaq9rzp-rtrmadp-3-france-protest-tear-gas-women.JPG",
-      "publishedAt": "2026-12-18T19:53:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "jjgu19",
-      "title": "L’auteur de l’attentat de la basilique de Nice, qui a fait trois morts, condamné en appel à la perpétuité réelle",
-      "summary": "Les débats ont porté sur la perpétuité incompressible qui a, depuis 2016, été étendue à la législation antiterroriste. Elle était auparavant réservée aux meurtres et assassinats aggravés de mineurs.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/18/l-auteur-de-l-attentat-de-la-basilique-de-nice-qui-a-fait-trois-morts-condamne-en-appel-a-la-perpetuite-reelle_6822885_3224.html",
-      "image": "https://img.lemde.fr/2026/12/18/678/0/4958/2479/644/322/60/0/e181e4e_upload-1-iimfck2yp7hl-afp-20201029-8u46be-v1-highres-francepoliceinvestigationattack.jpg",
-      "publishedAt": "2026-12-18T19:39:41.000Z",
-      "sample": false
-    },
-    {
       "id": "etwpf7",
       "title": "The human cost of India’s growing coal industry",
       "summary": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
@@ -211,28 +343,6 @@
       "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
       "image": "https://s.france24.com/media/display/6b8600c0-fb0e-11f1-82bf-dda51d11c6f2/w:1024/p:16x9/AP26349155553270.jpg",
       "publishedAt": "2026-12-18T19:27:44.000Z",
-      "sample": false
-    },
-    {
-      "id": "q0ip0a",
-      "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
-      "summary": "Le tribunal des activités économiques de Paris, qui tenait vendredi une audience à huis clos, n’a retenu aucune des offres de reprise du grand magasin parisien. La liquidation judiciaire sera officiellement annoncée le 11 janvier 2027, selon l’avocat des salariés.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
-      "image": "https://img.lemde.fr/2026/12/18/1197/0/7490/3745/644/322/60/0/8dd6c8c_upload-1-fk3t02symce9-afp-20251006-77uy8g4-v1-highres-franceeconomy.jpg",
-      "publishedAt": "2026-12-18T18:52:15.000Z",
-      "sample": false
-    },
-    {
-      "id": "7lmngi",
-      "title": "« Frontières », un média militant et « obsessionnel » en croisade pour l’extrême droite : « C’est un Etat dans l’Etat Bolloré »",
-      "summary": "« La machine “Frontières” » (1/2). Promotions d’élus politiques, échanges de bons procédés et mélanges des genres entre journalisme et propagande sous l’égide de Vincent Bolloré : Erik Tegnér a façonné un modèle qui accélère la trumpisation de la droite française, en n’hésitant pas à utiliser des méthodes controversées",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/frontieres-un-media-militant-et-obsessionnel-en-croisade-pour-l-extreme-droite-c-est-un-etat-dans-l-etat-bollore_6822880_3236.html",
-      "image": "https://img.lemde.fr/2026/12/17/393/0/4724/2362/644/322/60/0/63e62aa_upload-1-pogjwkustpvk-hanslucas-hl-acornu-2678485.jpg",
-      "publishedAt": "2026-12-18T18:30:06.000Z",
       "sample": false
     },
     {
@@ -255,17 +365,6 @@
       "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
       "image": "https://s.france24.com/media/display/e577ea34-facc-11f1-aaaa-dda51d11c6f2/w:1024/p:16x9/image-10-1.png",
       "publishedAt": "2026-12-18T16:09:43.000Z",
-      "sample": false
-    },
-    {
-      "id": "ogyzm9",
-      "title": "En Espagne, la droite et l’extrême droite rattrapées par les scandales avant même d’avoir formé un gouvernement",
-      "summary": "Le parti d’extrême droite Vox a été perquisitionné, jeudi, dans le cadre d’une enquête pour détournement de fonds publics au Parlement européen. Mardi, le Parti populaire a vu l’ancien ministre de l’intérieur du gouvernement Rajoy condamné pour financement illégal du parti conservateur.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/18/en-espagne-la-droite-et-l-extreme-droite-rattrapees-par-les-scandales-avant-meme-d-avoir-forme-un-gouvernement_6822853_3210.html",
-      "image": "https://img.lemde.fr/2026/12/17/821/0/9034/4517/644/322/60/0/642292b_ftp-1-0dustn9euuz9-afp-e2tc3tr.jpg",
-      "publishedAt": "2026-12-18T16:00:04.000Z",
       "sample": false
     },
     {
@@ -343,105 +442,6 @@
       "url": "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026",
       "image": "https://s.france24.com/media/display/abcf08c4-faec-11f1-9a74-93f4f5b28d02/w:1024/p:16x9/capture-85830c87.jpg",
       "publishedAt": "2026-12-18T15:42:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "3gfvxz",
-      "title": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
-      "summary": "US lawmakers on Thursday overrode President Donald Trump’s veto of a bill seeking the release of more records relating to disgraced financier Jeffrey Epstein in an overwhelming rebuke of the White House. The administration is now considering a legal challenge to the law.",
-      "category": "politics",
-      "source": "france24",
-      "url": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
-      "image": "https://s.france24.com/media/display/caf4bb38-faef-11f1-981f-93f4f5b28d02/w:1024/p:16x9/AFP-20261217-E2UQ7YU-v1-HighRes-776608724.jpg",
-      "publishedAt": "2026-12-18T15:00:51.000Z",
-      "sample": false
-    },
-    {
-      "id": "dy4hmf",
-      "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
-      "summary": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members of the European Parliament sent a clear message to the Trump administration: the EU stands by the ICC's mission, and applauds the court's re",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
-      "image": "https://s.france24.com/media/display/7221437a-fa2f-11f1-a495-b345180e84f4/w:1024/p:16x9/GUILLOU-PLAN-GUILLOU2.png",
-      "publishedAt": "2026-12-18T14:54:18.000Z",
-      "sample": false
-    },
-    {
-      "id": "zif117",
-      "title": "Click smart, stay safe! How the EU is protecting consumers",
-      "summary": "The holiday season is upon us, and many of us are scrambling to satisfy weird and wonderful gift requests for our loved ones. It is a time to be especially vigilant about scams. Indeed, online fraud schemes represent the fastest-growing area of organised crime, according to Europol.",
-      "category": "society",
-      "source": "france24",
-      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-click-smart-stay-safe-how-the-eu-is-protecting-consumers",
-      "image": "https://s.france24.com/media/display/f43098be-f883-11f1-b4fc-dda51d11c6f2/w:1024/p:16x9/TALKING-EUROPE-3.png",
-      "publishedAt": "2026-12-18T14:19:57.000Z",
-      "sample": false
-    },
-    {
-      "id": "tt86p2",
-      "title": "\"Music heals, explosions kill\": Raving in a warzone",
-      "summary": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE 24's Mélina Huet and Assiya Hamza met with these young people for whom techno is a way to stay strong",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
-      "image": "https://s.france24.com/media/display/46429b9c-faec-11f1-9e56-c96e65c7c051/w:1024/p:16x9/EN-Ukraine-techno-thumbnail.jpg",
-      "publishedAt": "2026-12-18T14:16:54.000Z",
-      "sample": false
-    },
-    {
-      "id": "udnfqf",
-      "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-      "summary": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc. The move brings Kyiv closer to its goal despite delays linked to Hungary and wartime challenges.",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-      "image": "https://s.france24.com/media/display/88851c00-fae7-11f1-be3e-b345180e84f4/w:1024/p:16x9/AP26351339128750.jpg",
-      "publishedAt": "2026-12-18T13:58:32.000Z",
-      "sample": false
-    },
-    {
-      "id": "dru301",
-      "title": "UN races to replace Guterres as deadline to appoint new leader looms",
-      "summary": "The deadline to replace Antonio Guterres as head of the United Nations is fast approaching. But council members are yet to appoint one of seven candidates in the running. Unless they find a replacement by December 31, the UN could start the new year without a leader.",
-      "category": "politics",
-      "source": "france24",
-      "url": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
-      "image": "https://s.france24.com/media/display/49bec9fe-fac3-11f1-b6ae-93f4f5b28d02/w:1024/p:16x9/AP26348600163155.jpg",
-      "publishedAt": "2026-12-18T13:31:18.000Z",
-      "sample": false
-    },
-    {
-      "id": "tjbmvy",
-      "title": "FRANCE 24 speaks to Prajakta Koli on the end of 'Emily in Paris'",
-      "summary": "Ahead of the release of the final season of \"Emily in Paris\", actress, YouTuber and writer Prajakta Koli represented India in a farewell fashion show for the series. FRANCE 24 spoke to Koli about the experience and her thoughts on the show's end.",
-      "category": "politics",
-      "source": "france24",
-      "url": "https://www.france24.com/en/video/20261218-france-24-speaks-to-prajakta-koli-on-the-end-of-emily-in-paris",
-      "image": "https://s.france24.com/media/display/0c4d548c-fae6-11f1-aa22-93f4f5b28d02/w:1024/p:16x9/Prajakta-title.jpeg",
-      "publishedAt": "2026-12-18T13:29:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "6p1z2d",
-      "title": "A very cultural Christmas",
-      "summary": "As the end of the year approaches, a rich selection of performances, exhibitions and outings are bringing magic and light to the holiday season. France's Château de Chantilly has put horses and riders centre stage in an enchanting show that transports the audience to the mysterious land of \"The Forgotten Christmas\". FR",
-      "category": "politics",
-      "source": "france24",
-      "url": "https://www.france24.com/en/tv-shows/arts24/20261218-a-very-cultural-christmas",
-      "image": "https://s.france24.com/media/display/524e000c-fad8-11f1-b842-dda51d11c6f2/w:1024/p:16x9/capture-3aac4a03.jpg",
-      "publishedAt": "2026-12-18T13:27:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "nfdoep",
-      "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
-      "summary": "The Houthis have besieged Taiz since 2015, but supplies have long been entered Yemen’s third-biggest city via backroads in the mountains. Since September however, the Houthis have shut down these remaining routes, triggering severe shortages of food, water, fuel and medicine.",
-      "category": "politics",
-      "source": "france24",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
-      "image": "https://s.france24.com/media/display/9deb1c7c-f54f-11f1-92e0-f11af202405b/w:1024/p:16x9/taez1-1-2.png",
-      "publishedAt": "2026-12-18T12:30:26.000Z",
       "sample": false
     }
   ],

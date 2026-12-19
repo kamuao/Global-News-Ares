@@ -2,8 +2,41 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-12-19T04:36:49.669Z",
+  "updatedAt": "2026-12-19T11:43:36.991Z",
   "daily": [
+    {
+      "id": "q0q1lr",
+      "title": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future",
+      "summary": "The Whitecaps are just the second Canadian side to lift the trophy after Toronto FC won in 2017.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580052.jpg",
+      "publishedAt": "2026-12-19T05:48:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "o6hsfz",
+      "title": "BYU knocks off defending champion Indiana to open College Football Playoff",
+      "summary": "BYU (11-2) advances to face top-seeded Georgia in a Peach Bowl quarterfinal on Jan. 1 in Atlanta.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/19/more-sports/byu-beats-indiana-cfp/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580051.jpg",
+      "publishedAt": "2026-12-19T05:39:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "epjbf6",
+      "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
+      "summary": "The U.S. president said \"I don't know\" where the meeting with Kim Jong Un would be held.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580049.jpg",
+      "publishedAt": "2026-12-19T04:55:00.000Z",
+      "sample": false
+    },
     {
       "id": "6xob0z",
       "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
@@ -135,7 +168,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579281.jpg",
       "publishedAt": "2026-12-18T23:00:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "8pd6ry",
       "title": "‘Prostitute politics’: When Japanese rumors return as foreign news",
@@ -267,9 +302,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579915.jpg",
       "publishedAt": "2026-12-18T04:38:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "8bvf69",
       "title": "‘Kidults’ make their mark on toy market",
@@ -301,39 +334,6 @@
       "url": "https://www.japantimes.co.jp/commentary/2026/12/18/world/asias-soft-power-battle/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579229.jpg",
       "publishedAt": "2026-12-18T03:58:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "94ud22",
-      "title": "Bank of Japan increases rates, with two Takaichi picks dissenting",
-      "summary": "Gov. Kazuo Ueda has not signaled the pace of rate increases going forward, saying only that the bank will continue to watch the statistics.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579919.jpg",
-      "publishedAt": "2026-12-18T03:25:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "7t3uuc",
-      "title": "Stray dogs a growing menace in Egypt as human and canine populations rise",
-      "summary": "Egypt now has around 110 million people and, according to the Agriculture Ministry, 12 million to 14 million stray dogs.",
-      "category": "society",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579897.jpg",
-      "publishedAt": "2026-12-18T03:19:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "8iq2yh",
-      "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-      "summary": "The killings stirred widespread anger over the failure to shield Jewish Australians from harm.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579910.jpg",
-      "publishedAt": "2026-12-18T03:14:00.000Z",
       "sample": false
     }
   ],
