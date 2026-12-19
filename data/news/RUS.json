@@ -2,8 +2,173 @@
   "id": "RUS",
   "name": "Russia",
   "sample": false,
-  "updatedAt": "2026-12-19T11:43:35.822Z",
+  "updatedAt": "2026-12-19T16:47:25.957Z",
   "daily": [
+    {
+      "id": "m360vr",
+      "title": "Zelensky tried to dissuade Zaluzhny from running for Ukraine’s president — Bloomberg",
+      "summary": "A source said that Zelensky made this attempt after Zaluzhny briefed him about his political plans",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238339",
+      "image": null,
+      "publishedAt": "2026-12-19T16:30:35.000Z",
+      "sample": false
+    },
+    {
+      "id": "m360vp",
+      "title": "Houthis say struck military facilities and power plants in Saudi Arabia",
+      "summary": "According to him, the attack caused significant material damage and widespread power outages in the region",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238337",
+      "image": null,
+      "publishedAt": "2026-12-19T16:30:08.000Z",
+      "sample": false
+    },
+    {
+      "id": "j2yrmn",
+      "title": "Russia strikes cable-stayed, arch bridges, overpass of Dnepr Hydroelectric Power Station",
+      "summary": "As a result of the strike, the following were damaged: the cable-stayed and arch bridges, as well as the overpass of the Dnepr Hydroelectric Power Station in the city of Zaporozhye, which are used for the transit transportation of military equipment, the delivery of military cargo, and dual-use cargo intended to suppor",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/defense/2238335",
+      "image": null,
+      "publishedAt": "2026-12-19T16:29:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "j2yrmp",
+      "title": "Russia hits dry cargo ship delivering military cargo to Odessa — Defense Ministry",
+      "summary": "During the sea transit, a sea vessel of the dry cargo type, which was delivering military cargo to the port of Odessa, was struck",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/defense/2238333",
+      "image": null,
+      "publishedAt": "2026-12-19T16:29:17.000Z",
+      "sample": false
+    },
+    {
+      "id": "j2yrmr",
+      "title": "Russia strikes electrical substation in Budyatichi in Volyn Region",
+      "summary": "As a result of the strike, the following was damaged: a PS·150 electrical substation in the settlement of Budyatichi, Volyn Region, which ensures operation of enterprises engaged in the production of unmanned aerial vehicles",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/defense/2238331",
+      "image": null,
+      "publishedAt": "2026-12-19T16:28:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "suz4kf",
+      "title": "At Least 9 Injured in Fire at Moscow Restaurant During Christmas Brunch",
+      "summary": "The fire at the Butler restaurant near Patriarch’s Ponds reportedly started when a children’s entertainer performed a magic trick that went wrong.",
+      "category": "politics",
+      "source": "moscow-times",
+      "url": "https://www.themoscowtimes.com/2026/12/19/at-least-9-injured-in-fire-at-moscow-restaurant-during-christmas-brunch-a812576",
+      "image": "https://static.themoscowtimes.com/image/og/5d/pbrmh4apxkzhfwy1qbd8pp0twvffcgizetsag6cx.jpg",
+      "publishedAt": "2026-12-19T16:07:27.000Z",
+      "sample": false
+    },
+    {
+      "id": "j2yrne",
+      "title": "Russia strikes power substation in Krivoi Rog, Dnepropetrovsk Region — Defense Ministry",
+      "summary": "As a result of the strike, the following was hit: a PS·150 electrical substation in the city of Krivoi Rog, Dnepropetrovsk Region, which ensures operation of military industry enterprises",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/defense/2238329",
+      "image": null,
+      "publishedAt": "2026-12-19T15:05:57.000Z",
+      "sample": false
+    },
+    {
+      "id": "j2yro9",
+      "title": "Russia returned 5,158 people over 18 months through exchanges with Ukraine — envoy",
+      "summary": "The diplomat emphasized the significance of another exchange",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/defense/2238319",
+      "image": null,
+      "publishedAt": "2026-12-19T14:43:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "608iz8",
+      "title": "Fire at Moscow restaurant extinguished",
+      "summary": "There were 138 people in the building, including 66 children, when the fire started. Nine people, including a child, were hospitalized",
+      "category": "health",
+      "source": "tass",
+      "url": "https://tass.com/emergencies/2238317",
+      "image": null,
+      "publishedAt": "2026-12-19T14:04:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "ltom7s",
+      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
+      "summary": "The facility is part of the Defense Ministry’s 413th Military Hospital, which has served as one of Russia’s key treatment and rehabilitation centers for wounded and ill soldiers since the full-scale invasion of Ukraine.",
+      "category": "military",
+      "source": "moscow-times",
+      "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+      "image": "https://static.themoscowtimes.com/image/og/bc/839655.jpg",
+      "publishedAt": "2026-12-19T13:54:15.000Z",
+      "sample": false
+    },
+    {
+      "id": "m360tx",
+      "title": "Russia-US-Germany business forum to focus on cooperation — AfD deputy",
+      "summary": "According to the deputy, the forum is being organized to \"contrast a positive outlook for the future with what German and European leaders are currently painting\" talking exclusively \"about war and how to allocate even more money from the countries’ budgets to Ukraine\"",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238315",
+      "image": null,
+      "publishedAt": "2026-12-19T13:47:07.000Z",
+      "sample": false
+    },
+    {
+      "id": "m360tt",
+      "title": "AfD calls Dmitriev one of key proponents of peace in Ukraine",
+      "summary": "On December 6, Dmitriev said he had met with Frohnmaier to discuss preparation of a Russian·German·US business forum, which may take place in the second quarter of 2027",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238311",
+      "image": null,
+      "publishedAt": "2026-12-19T13:34:43.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpnfeq",
+      "title": "Deputy foreign ministers of Russia and Iran discuss countering US blockade",
+      "summary": "Ryabkov and Gharibabadi also discussed Washington’s Iron Gate plan aimed at expanding restrictions on Iran’s land and sea transport routes and trade relations",
+      "category": "economy",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238313",
+      "image": null,
+      "publishedAt": "2026-12-19T13:34:22.000Z",
+      "sample": false
+    },
+    {
+      "id": "m360t6",
+      "title": "Two oil tankers hit mines in Strait of Hormuz — Iranian military",
+      "summary": "One of the tankers was struck by an explosion north of Ghannam Island and the other in the eastern part of the Strait of Hormuz",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238309",
+      "image": null,
+      "publishedAt": "2026-12-19T13:14:20.000Z",
+      "sample": false
+    },
+    {
+      "id": "608iy7",
+      "title": "Roof of restaurant swept by fire in downtown Moscow partially collapses",
+      "summary": "The fire in the Butler Italian restaurant in downtown Moscow that was located in the wing of Shekhtel’s mansion broke out on Saturday afternoon",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/emergencies/2238301",
+      "image": null,
+      "publishedAt": "2026-12-19T12:55:20.000Z",
+      "sample": false
+    },
     {
       "id": "j2ys9s",
       "title": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
@@ -707,7 +872,9 @@
       "image": "https://static.themoscowtimes.com/image/og/90/1e89c1650f3cba4e783c59236c60fea66b25355754d49218509792.jpg",
       "publishedAt": "2026-12-18T16:50:16.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "tc0del",
       "title": "Coal mining in Russia can reach 444-449 mln tons next year",
@@ -717,17 +884,6 @@
       "url": "https://tass.com/economy/2238113",
       "image": null,
       "publishedAt": "2026-12-18T16:33:46.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpndxa",
-      "title": "EAEU leaders to discuss Armenia’s future in organization — Russian diplomat",
-      "summary": "Russian Deputy Foreign Minister Mikhail Galuzin underscored that a final decision would not depend not on Russia alone",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238111",
-      "image": null,
-      "publishedAt": "2026-12-18T16:30:30.000Z",
       "sample": false
     },
     {
@@ -742,94 +898,6 @@
       "sample": false
     },
     {
-      "id": "tc0ddw",
-      "title": "Russian Energy Ministry suggests keeping current transport tariff for coal companies",
-      "summary": "The ministry is working on solutions to support coal exports in the south and northwest of Russia in cooperation with Russian Railways and coal businesses",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2238109",
-      "image": null,
-      "publishedAt": "2026-12-18T16:17:47.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpndwj",
-      "title": "Russia’s unemployment rate at low of 2.2%, youth unemployment at around 5% — Putin",
-      "summary": "According to the head of state, Russia has already drawn up a forward-looking forecast of workforce needs, which must be \"constantly updated\" in cooperation with the regions, industry associations and public associations",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238105",
-      "image": null,
-      "publishedAt": "2026-12-18T16:17:12.000Z",
-      "sample": false
-    },
-    {
-      "id": "tc0ddq",
-      "title": "Russian coal industry to sustain $3.1-3.6 bln losses as of year-end — Energy Ministry",
-      "summary": "The coal industry has been in crisis for a third straight year, the ministry said",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2238103",
-      "image": null,
-      "publishedAt": "2026-12-18T16:15:47.000Z",
-      "sample": false
-    },
-    {
-      "id": "tc0cuy",
-      "title": "Key macroeconomic parameters in Russia remain stable — Novak",
-      "summary": "Russia's economy becomes less resource-dependent and more technological, the official said",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2238099",
-      "image": null,
-      "publishedAt": "2026-12-18T16:11:14.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpndcq",
-      "title": "Russian MFA comments on sending Merz evidence of Kiev's Nazism, threat in Baltic",
-      "summary": "Foreign Ministry Spokeswoman Maria Zakharova said that Russia is currently working on translating the materials into German",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238085",
-      "image": null,
-      "publishedAt": "2026-12-18T15:58:05.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpndco",
-      "title": "Crimean Bridge restoration after Ukrainian attack proceeding on schedule — Deputy PM",
-      "summary": "The railway section of the Crimean Bridge sustained no damage following today’s attack by the Ukrainian Armed Forces",
-      "category": "society",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238083",
-      "image": null,
-      "publishedAt": "2026-12-18T15:55:11.000Z",
-      "sample": false
-    },
-    {
-      "id": "tc0ctv",
-      "title": "AI could affect over 60% of jobs — Russian deputy PM",
-      "summary": "Preliminary estimates suggest that 20% involve significant changes to the nature of work - up to full automation - while 40% involve a notable increase in labor productivity, Tatyana Golikova said",
-      "category": "technology",
-      "source": "tass",
-      "url": "https://tass.com/economy/2238081",
-      "image": null,
-      "publishedAt": "2026-12-18T15:54:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpndbt",
-      "title": "Thailand interested in importing Russian LNG, companies in talks — Russian ambassador",
-      "summary": "According to Yevgeny Tomikhin, the kingdom previously purchased most of its energy resources, including oil and gas, from the Middle East",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238073",
-      "image": null,
-      "publishedAt": "2026-12-18T15:48:45.000Z",
-      "sample": false
-    },
-    {
       "id": "knvdhl",
       "title": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
       "summary": "Analysts warned that tighter online rules could slow digital sales growth, raise customer acquisition costs and hit virtual mobile operators hard.",
@@ -838,17 +906,6 @@
       "url": "https://www.themoscowtimes.com/2026/12/18/russia-to-tighten-rules-for-online-sim-purchases-kommersant-a812569",
       "image": "https://static.themoscowtimes.com/image/og/57/telefon-internet-avilov320946.jpg",
       "publishedAt": "2026-12-18T15:39:31.000Z",
-      "sample": false
-    },
-    {
-      "id": "j2ytsy",
-      "title": "Ever more countries see reasons, goals of Russia’s special operation — General Staff",
-      "summary": "The Chief of Russia’s General Staff, Valery Gerasimov, pointed to the growth in the number and scale of international exercises involving Russia",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/defense/2238057",
-      "image": null,
-      "publishedAt": "2026-12-18T15:34:47.000Z",
       "sample": false
     },
     {
@@ -863,138 +920,6 @@
       "sample": false
     },
     {
-      "id": "m35ynk",
-      "title": "Baltic states demand European Commission halt Russian grain transit via EU — Latvian PM",
-      "summary": "The Baltic leaders claim that Russia is obstructing the export of Ukrainian grain to the global market",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/world/2238035",
-      "image": null,
-      "publishedAt": "2026-12-18T15:09:24.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35ymt",
-      "title": "CSTO forces take lessons from special op to boost combat capabilities in 2026",
-      "summary": "The Chief of the CSTO Joint Staff emphasized that during joint training in 2027, special attention must be paid to \"improving the quality of exercises related to the deployment and operation of command-and-control system elements\"",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/world/2238029",
-      "image": null,
-      "publishedAt": "2026-12-18T15:07:35.000Z",
-      "sample": false
-    },
-    {
-      "id": "j2ytvp",
-      "title": "NATO engages in anti-Russian activities near Russian borders — General Staff",
-      "summary": "Chief of the General Staff Valery Gerasimov said that at least 50 large-scale NATO exercises are held annually near Russia’s borders",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/defense/2238021",
-      "image": null,
-      "publishedAt": "2026-12-18T15:01:02.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmx0l",
-      "title": "Four civilians killed, 28 wounded this week in Ukrainian attacks on Kherson Region",
-      "summary": "According to the region's governor Vladimir Saldo, two children were among the 28 injured",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237975",
-      "image": null,
-      "publishedAt": "2026-12-18T14:33:48.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmwy2",
-      "title": "EU wants seat at talks on Ukraine 'at neighbor’s expense' — expert",
-      "summary": "Alexey Martynov cited demands the European Council presented to Russia on December 16, after the G20 summit in Miami",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237947",
-      "image": null,
-      "publishedAt": "2026-12-18T14:23:22.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmwx9",
-      "title": "Financing of national projects in Russia proceeding as scheduled — Putin",
-      "summary": "Russia is currently implementing 20 national projects",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237939",
-      "image": null,
-      "publishedAt": "2026-12-18T14:20:31.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzwbr",
-      "title": "Putin calls for more investment in sectors strengthening Russia’s economic potential",
-      "summary": "The Russian president emphasized that the first phase of the high-speed railway project was yet to be completed",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237903",
-      "image": null,
-      "publishedAt": "2026-12-18T14:16:04.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35hnf",
-      "title": "IAEA probing incident where drone crashed into Zaporozhye NPP training center",
-      "summary": "On December 16, the Ukrainian armed forces attacked the Zaporozhye NPP training center, which houses a one-of-a-kind reactor equipment simulator",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/world/2237859",
-      "image": null,
-      "publishedAt": "2026-12-18T14:07:15.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmw8z",
-      "title": "Putin orders assessment of overall import structure",
-      "summary": "The president emphasized that labor productivity growth should underpin the new investment cycle to be launched in 2027",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237863",
-      "image": null,
-      "publishedAt": "2026-12-18T14:04:42.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmw7f",
-      "title": "Europe's ceasefire demands on Russia meant to buy time for Kiev again — diplomat",
-      "summary": "Such a position \"does not serve the interests of peace and cannot be accepted either by Russia or any other reasonably-minded partners,\" Maria Zakharova stressed",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237849",
-      "image": null,
-      "publishedAt": "2026-12-18T14:02:09.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmw4u",
-      "title": "Foreign Ministry reiterates what Russian doctrine says about using nuclear weapons",
-      "summary": "This document comprehensively defines the circumstances under which Russia reserves the right to respond with nuclear means in response to aggression of a critical nature, Maria Zakharova said",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237819",
-      "image": null,
-      "publishedAt": "2026-12-18T13:49:49.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzvnn",
-      "title": "Bitcoin price falls by a quarter since beginning of December",
-      "summary": "Since the beginning of November, the cryptocurrency has lost 42.61% of its value",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237833",
-      "image": null,
-      "publishedAt": "2026-12-18T13:49:24.000Z",
-      "sample": false
-    },
-    {
       "id": "ujn31c",
       "title": "Countries Barring Russian Athletes Should Lose Hosting Rights, Says Sports Minister",
       "summary": "Degtyarev said the war “has no impact whatsoever…,” and that “the special military operation is merely a pretext for those seeking an opportunity to eliminate a formidable sporting rival.”",
@@ -1003,171 +928,6 @@
       "url": "https://www.themoscowtimes.com/2026/12/18/countries-barring-russian-athletes-should-lose-hosting-rights-says-sports-a812567",
       "image": "https://static.themoscowtimes.com/image/og/c9/1571408.jpg",
       "publishedAt": "2026-12-18T13:48:11.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmw5j",
-      "title": "Over 40,000 people attend Russian Seasons events in Thailand — ambassador",
-      "summary": "Yevgeny Tomikhin pointed out that the warm public reception in Thailand had once again demonstrated that culture was the most effective way to boost ties between the peoples of the two countries",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237823",
-      "image": null,
-      "publishedAt": "2026-12-18T13:46:42.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35hks",
-      "title": "Germany's AfD party says Ukraine doesn't belong in EU",
-      "summary": "Markus Frohnmaier drew attention to \"a constant stream\" of new corruption investigations in Ukraine",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/world/2237827",
-      "image": null,
-      "publishedAt": "2026-12-18T13:44:53.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmw5l",
-      "title": "Europe betting on escalation, not seeking genuine settlement in Ukraine — Russian MFA",
-      "summary": "Maria Zakharova stressed that Russia sought a comprehensive, just and lasting settlement of the Ukrainian crisis by addressing its root causes",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237825",
-      "image": null,
-      "publishedAt": "2026-12-18T13:42:31.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzvmy",
-      "title": "Quantum magnetometer to be tested on Orkan unmanned cutter in coming year",
-      "summary": "The quantum magnetometer is based on sensors - diamond plates with NV centers",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237829",
-      "image": null,
-      "publishedAt": "2026-12-18T13:40:58.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzvmq",
-      "title": "Scientific center, environmental organization agree to restore Arctic ecosystems",
-      "summary": "Special attention will be paid to identifying regulatory, financial, technological and organizational barriers that hinder the achievement of environmental protection results",
-      "category": "environment",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237821",
-      "image": null,
-      "publishedAt": "2026-12-18T13:39:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35hjx",
-      "title": "Japan remains committed to its three non-nuclear principles — government source",
-      "summary": "The newly developed national security strategy clearly sets forth Japan's commitment to an exclusively defensive policy as a peaceful state, the source said",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/world/2237817",
-      "image": null,
-      "publishedAt": "2026-12-18T13:35:51.000Z",
-      "sample": false
-    },
-    {
-      "id": "j2zayf",
-      "title": "Gus-7 interceptor drone with nearly 100% target hit rate unveiled in Moscow",
-      "summary": "At speeds of up to 220 km/h, the interceptor drone is capable of engaging targets at altitudes of up to 2.5 km and moving at speeds of up to 180 km/h",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/defense/2237815",
-      "image": null,
-      "publishedAt": "2026-12-18T13:33:15.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35hjt",
-      "title": "Military activity raises risk of nuclear accident at Zaporozhye plant — IAEA chief",
-      "summary": "According to the statement, the IAEA team observed a drone flying over the plant's protected area during an inspection walkdown and quickly took cover while security personnel attempted to shoot it down",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/world/2237813",
-      "image": null,
-      "publishedAt": "2026-12-18T13:17:28.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmw4m",
-      "title": "Report details horrific torture methods used by Ukraine on Russian POWs",
-      "summary": "Maxim Grigoryev cited testimonies from POWs released from Ukrainian captivity",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237811",
-      "image": null,
-      "publishedAt": "2026-12-18T13:15:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "m35hj4",
-      "title": "China developing 'smart' rifle that uses AI aiming — newspaper",
-      "summary": "As long as a target can be seen through the gun’s sight, the gun will detect, identify and lock on to the target, and fire automatically, the newspaper noted",
-      "category": "technology",
-      "source": "tass",
-      "url": "https://tass.com/world/2237809",
-      "image": null,
-      "publishedAt": "2026-12-18T13:07:42.000Z",
-      "sample": false
-    },
-    {
-      "id": "9csxjr",
-      "title": "Remaining Water Polo World Cup matches cancelled due to EU sanctions against Russians",
-      "summary": "The games were scheduled to take place in Portugal",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/sports/2237805",
-      "image": null,
-      "publishedAt": "2026-12-18T12:55:20.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpmvkx",
-      "title": "Russia sees Latvia’s hostility, prepares potential countermeasures — diplomat",
-      "summary": "According to Maria Zakharova, Russia is following the situation and making relevant decisions",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2237795",
-      "image": null,
-      "publishedAt": "2026-12-18T12:54:51.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzvl2",
-      "title": "China’s Hainan accelerates its growth one year after transition to new customs regime",
-      "summary": "The customs clearance time for imported goods has been reduced by an average of 20%",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237803",
-      "image": null,
-      "publishedAt": "2026-12-18T12:53:39.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbzv2a",
-      "title": "Russian economy needs to be adjusted to modern technological revolution — Putin",
-      "summary": "It is essential, first and foremost, to maintain economic stability and ensure the economy’s progressive development, the Russian president stressed",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2237799",
-      "image": null,
-      "publishedAt": "2026-12-18T12:52:16.000Z",
-      "sample": false
-    },
-    {
-      "id": "9csxjv",
-      "title": "World Tennis nixes Finland event due to visa restrictions for Russian athletes",
-      "summary": "\"World Tennis requires that every eligible player has an equal chance to take part in its events,\" journalist Lorenzo Ercoli said",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/sports/2237801",
-      "image": null,
-      "publishedAt": "2026-12-18T12:50:52.000Z",
       "sample": false
     },
     {
@@ -1180,9 +940,7 @@
       "image": "https://static.themoscowtimes.com/image/og/66/2026-09-20T183019Z_1848722710_RC26NNA8PNJY_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-REFINERY.jpg",
       "publishedAt": "2026-12-18T11:53:07.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "ejsgwy",
       "title": "Russian Central Bank Holds Key Rate at 14%, Warns of Possible Hikes",
@@ -1633,42 +1391,9 @@
       "image": "https://static.themoscowtimes.com/image/og/fc/66374498-png-copy.jpg",
       "publishedAt": "2026-12-14T11:58:26.000Z",
       "sample": false
-    },
-    {
-      "id": "kevwmz",
-      "title": "Russian Antitrust Service to Enforce Advertising Ban on Telegram and YouTube Starting in January",
-      "summary": "Officials say the ban is linked to restrictions against online platforms over accusations of “extremism” and failing to protect user data and moderate criminal activity.",
-      "category": "politics",
-      "source": "moscow-times",
-      "url": "https://www.themoscowtimes.com/2026/12/14/russian-antitrust-service-to-enforce-advertising-ban-on-telegram-and-youtube-a812518",
-      "image": "https://static.themoscowtimes.com/image/og/4d/telegram1210978.jpg",
-      "publishedAt": "2026-12-14T10:57:14.000Z",
-      "sample": false
-    },
-    {
-      "id": "el8f6x",
-      "title": "Britain Blames FSB for June Cyberattack on Energy Sector",
-      "summary": "The British government claimed that the FSB unit responsible for the June attack had also targeted Poland’s power grid last December.",
-      "category": "technology",
-      "source": "moscow-times",
-      "url": "https://www.themoscowtimes.com/2026/12/14/britain-blames-fsb-for-june-cyberattack-on-energy-sector-a812517",
-      "image": "https://static.themoscowtimes.com/image/og/9d/2026-11-15t220014z-645483176-rc20hoaf50sa-rtrmadp-3-britain.jpg",
-      "publishedAt": "2026-12-14T09:45:27.000Z",
-      "sample": false
     }
   ],
   "developing": [
-    {
-      "id": "tbv9ky",
-      "title": "Russia is developing Arctic region now — Putin",
-      "summary": "Earlier, the head of state gave the command to launch the icebreaker Leningrad",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/economy/2230143",
-      "image": null,
-      "publishedAt": "2026-12-05T15:46:53.000Z",
-      "sample": false
-    },
     {
       "id": "vsdgcr",
       "title": "IN BRIEF: What we know about detention of six suspects plotting terrorist attack in Moscow",
@@ -1744,6 +1469,17 @@
       "url": "https://tass.com/world/2237809",
       "image": null,
       "publishedAt": "2026-12-18T13:07:42.000Z",
+      "sample": false
+    },
+    {
+      "id": "tc0e8u",
+      "title": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+      "summary": "Energy remans a key component of Russia-China trade and economic relations, Russian Ambassador to China Igor Morgulov stressed",
+      "category": "economy",
+      "source": "tass",
+      "url": "https://tass.com/economy/2238257",
+      "image": null,
+      "publishedAt": "2026-12-19T07:27:10.000Z",
       "sample": false
     }
   ]
