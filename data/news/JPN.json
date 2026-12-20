@@ -2,11 +2,33 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-12-20T11:51:30.126Z",
+  "updatedAt": "2026-12-20T17:03:27.255Z",
   "daily": [
     {
+      "id": "wnfdzb",
+      "title": "Japan needs a stronger voice in a fractured world",
+      "summary": "Japan's economic and strategic importance warrants a more assertive diplomatic presence.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japan-needs-stronger-voice/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580020.jpg",
+      "publishedAt": "2026-12-20T11:36:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "dw8k9q",
+      "title": "Japan, China, South Korea agree to enhance climate cooperation",
+      "summary": "China did not send a minister-level official to the annual trilateral meeting for the first time since it was launched in 1999.",
+      "category": "environment",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/20/asian-games/japan-china-south-korea-climate-cooperation/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580154.jpg",
+      "publishedAt": "2026-12-20T11:27:00.000Z",
+      "sample": false
+    },
+    {
       "id": "jhsw9w",
-      "title": "Central Tokyo observes first snow of season",
+      "title": "Central Tokyo observes snow 14 days earlier than average",
       "summary": "This years first snow in central Tokyo came 13 days earlier than last winter and 14 days earlier than in the average year, according to the agency.",
       "category": "politics",
       "source": "japan-times",
@@ -27,6 +49,28 @@
       "sample": false
     },
     {
+      "id": "jke6fe",
+      "title": "U.S. believes Russia was behind Serbia explosives factory blast: NYT",
+      "summary": "The Dec. 12 blast at the Prva Iskra factory devastated the small town of Baric killing at least 16 people and injuring more than 1,800 others.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580151.jpg",
+      "publishedAt": "2026-12-20T09:21:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "yykbcb",
+      "title": "Power struggle: Germany’s aging grid feels the strain",
+      "summary": "Germany's grids are fragmented and outdated, often lacking capacity to offer new connections to major projects quickly.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580146.jpg",
+      "publishedAt": "2026-12-20T09:14:00.000Z",
+      "sample": false
+    },
+    {
       "id": "gmh1vx",
       "title": "Iceland ready to take on world in cricket with ambition and humor",
       "summary": "Iceland celebrated its first unofficial international victory, over Switzerland in 2018, by crushing a Swiss chocolate bar beneath a car and posting the video on X to the sound of Led Zeppelin's \"Immigrant Song.\"",
@@ -35,6 +79,17 @@
       "url": "https://www.japantimes.co.jp/sports/2026/12/20/more-sports/iceland-cricket-global-ambitions/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/578962.jpg",
       "publishedAt": "2026-12-20T07:19:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "9gq05j",
+      "title": "Japan’s drone wingmen can’t wait until 2035",
+      "summary": "Events in Iran showed that new technologies assumed to be years away from relevance, in particular AI-enabled drones, are already shaping combat.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580007.jpg",
+      "publishedAt": "2026-12-20T06:16:00.000Z",
       "sample": false
     },
     {
@@ -79,6 +134,17 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580120.jpg",
       "publishedAt": "2026-12-20T04:58:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "twkdzg",
+      "title": "Why China’s stock market can’t keep up with India’s",
+      "summary": "Beijing may be better at building industrial champions, but Mumbai has proved far superior at rewarding shareholders.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/chinas-stock-market-behind-india/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/578362.jpg",
+      "publishedAt": "2026-12-20T04:17:00.000Z",
       "sample": false
     },
     {
@@ -266,72 +332,6 @@
       "url": "https://www.japantimes.co.jp/business/2026/12/20/tech/young-ai-jobs/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580059.jpg",
       "publishedAt": "2026-12-19T23:07:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "r90h2f",
-      "title": "China pulls ‘Dune’ screenings in reported Dalai Lama furor",
-      "summary": "Beijing views the exiled Tibetan spiritual leader and Buddhist monk as a separatist, condemning any interactions by foreign governments with him.",
-      "category": "technology",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580057.jpg",
-      "publishedAt": "2026-12-19T23:06:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "wi9fco",
-      "title": "U.S. Senate will probe how Trump took Washington to war in Iran",
-      "summary": "The senator said every family he spoke to brought up the rising costs of gas and groceries, which they blamed on the war.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580058.jpg",
-      "publishedAt": "2026-12-19T23:06:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "nlas9i",
-      "title": "How the adzuki bean saved Christmas",
-      "summary": "Pining for a properly dense Christmas cake instead of an airy Japanese shortcake? Make one with the help of the humble red bean.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/579444.jpg",
-      "publishedAt": "2026-12-19T23:00:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "mk2bo0",
-      "title": "Trump administration moves to send Israel nearly $7 billion in arms",
-      "summary": "A State Department spokesperson said that the 13 arms sales cases also included the United Arab Emirates, El Salvador and Georgia.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580083.jpg",
-      "publishedAt": "2026-12-19T22:57:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "gjfcv2",
-      "title": "Twenty-nine police officers wounded as protests against new Israeli government turns violent",
-      "summary": "Netanyahu had said he would fight against his rival's new government, taking aim at Eisenkot's reliance on lawmakers from Israel's Arab minority.",
-      "category": "society",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580094.jpg",
-      "publishedAt": "2026-12-19T22:57:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "22g6y3",
-      "title": "Erling Haaland strikes twice to lift Manchester City to win over Hull City",
-      "summary": "Haaland netted a first-half header and slid in to bag a second in the 76th minute to take his tally to 15 league goals this season.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/20/soccer/erling-haaland-man-city-win/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580054.jpg",
-      "publishedAt": "2026-12-19T22:27:00.000Z",
       "sample": false
     }
   ],
