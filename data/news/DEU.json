@@ -2,12 +2,34 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-20T17:03:24.402Z",
+  "updatedAt": "2026-12-20T21:18:38.639Z",
   "daily": [
+    {
+      "id": "lm9j9f",
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "summary": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T19:05:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "8dg45",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "summary": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+      "category": "society",
+      "source": "dw",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T19:04:00.000Z",
+      "sample": false
+    },
     {
       "id": "cxsmo5",
       "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
-      "summary": "The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.",
+      "summary": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
       "category": "society",
       "source": "dw",
       "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-xml-mrss",
@@ -84,7 +106,7 @@
     {
       "id": "z6fszi",
       "title": "India news: Army divers join rescue efforts at coal mine",
-      "summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+      "summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week.",
       "category": "military",
       "source": "dw",
       "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
@@ -113,7 +135,9 @@
       "image": null,
       "publishedAt": "2026-12-19T21:30:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "xfpxwo",
       "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
@@ -146,9 +170,7 @@
       "image": null,
       "publishedAt": "2026-12-19T18:44:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "49gbr2",
       "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
@@ -202,28 +224,6 @@
       "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-19T15:37:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "af4eud",
-      "title": "FDA clears cancer blood test, but does it save lives?",
-      "summary": "The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers that aren't routinely screened for, but it misses about two in three. Do experts consider it a breakthrough?",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T15:36:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "7ksm94",
-      "title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
-      "summary": "Germany's Thomas Müller won the 36th trophy of his career as the Vancouver Whitecaps beat the New England Revolution 1-0 to claim their first MLS Cup. It was also a first for Müller, who lost out last year.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/thomas-müller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T15:14:00.000Z",
       "sample": false
     },
     {
@@ -587,17 +587,6 @@
       "url": "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-14T05:25:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "101w8w",
-      "title": "Serbian prosecutors probe deadly blast at explosives factory",
-      "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-13T19:29:00.000Z",
       "sample": false
     }
   ],

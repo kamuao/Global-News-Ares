@@ -2,8 +2,52 @@
   "id": "CHN",
   "name": "China",
   "sample": false,
-  "updatedAt": "2026-12-20T17:03:26.532Z",
+  "updatedAt": "2026-12-20T21:18:40.318Z",
   "daily": [
+    {
+      "id": "t4zviu",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+      "summary": "Russian attacks killed several people in Ukraine’s southeast, officials said on Sunday, as Kyiv struck Russia’s landmark Kerch Bridge to occupied Crimea for the second time in three days.\nWith the front line at a virtual stalemate, both Russia and Ukraine have bombarded each other with long-range strikes despite some t",
+      "category": "military",
+      "source": "scmp",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/98595a25-f4b9-4785-a706-3f005346463f_c3c0fba7.jpg?itok=55sC1al3&v=1797798907",
+      "publishedAt": "2026-12-20T20:36:16.000Z",
+      "sample": false
+    },
+    {
+      "id": "kmtpsv",
+      "title": "French police detain 2 teenagers over ‘terror’ plot targeting Melenchon’s far-left party",
+      "summary": "Two teenagers have ⁠been detained in ⁠France over an ⁠alleged terror plot that included plans to send poison to the headquarters of Jean-Luc Melenchon’s far-left France Unbowed party (LFI), Le Monde newspaper reported on Sunday.\nAnti-terrorism ‌prosecutors confirmed the case but did not specify the intended targets.\nTh",
+      "category": "politics",
+      "source": "scmp",
+      "url": "https://www.scmp.com/news/world/europe/article/3378778/french-police-detain-2-teenagers-over-terror-plot-targeting-melenchons-far-left-party",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/b57c6947-36c3-4cd9-bd72-24a91ed4ad4c_a8cdf953.jpg?itok=3Pfr_k8W&v=1797795470",
+      "publishedAt": "2026-12-20T19:39:55.000Z",
+      "sample": false
+    },
+    {
+      "id": "lbokjr",
+      "title": "UK PM Burnham says briefings against King Charles over House of Lords abolition must stop",
+      "summary": "UK Prime Minister Andy Burnham’s office has said that “unauthorised briefings” against King Charles must “stop immediately” amid fallout over plans to abolish the House of Lords.\nLabour leader Burnham announced on Thursday that he wanted to replace parliament’s centuries-old, unelected upper chamber with a “senate of t",
+      "category": "politics",
+      "source": "scmp",
+      "url": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/881271ef-9dc5-4f57-92ba-6c0ea8a8f943_6f60aa63.jpg?itok=VHRxhIf6&v=1797790958",
+      "publishedAt": "2026-12-20T18:23:43.000Z",
+      "sample": false
+    },
+    {
+      "id": "1tpcpw",
+      "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+      "summary": "US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers.\nThe legislation has also raised concerns among Washington’s allies, some of which would be affected by th",
+      "category": "military",
+      "source": "scmp",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=JqPZr4Gq&v=1797787790",
+      "publishedAt": "2026-12-20T17:31:13.000Z",
+      "sample": false
+    },
     {
       "id": "x8faqf",
       "title": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
@@ -50,8 +94,8 @@
     },
     {
       "id": "cpchs5",
-      "title": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-      "summary": "Two people were killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, soon after a major anti-government rally organised by armed group Hezbollah began breaking up, two security officials said.\nThe deadly incident has driven home fears of an outbreak of sectarian violence, as Hezb",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+      "summary": "One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, soon after a major anti-government rally organised by armed group Hezbollah began breaking up, health ministry officials said.\nThe deadly incident has driven home fears of an outbreak of sectarian violence, as He",
       "category": "health",
       "source": "scmp",
       "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
@@ -476,7 +520,9 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/426f3a3e-a831-41c1-8871-4a440e87b66f_1213f4c9.jpg?itok=btau4tCn&v=1797499264",
       "publishedAt": "2026-12-19T21:30:05.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "39o245",
       "title": "US believes Russia was behind Serbia explosives factory blast, report says",
@@ -487,9 +533,7 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6c77f42b-93d3-4a05-86a6-abcce20d3234_b24f7853.jpg?itok=bCQE4jpn&v=1797711536",
       "publishedAt": "2026-12-19T20:19:05.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "9qkxk",
       "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
@@ -510,50 +554,6 @@
       "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0c81037f-f44c-4057-adea-043676146eac_960acbec.jpg?itok=F5-LLSDT&v=1797692751",
       "publishedAt": "2026-12-19T15:06:01.000Z",
-      "sample": false
-    },
-    {
-      "id": "86zdp7",
-      "title": "WHO boss again visits Ebola-hit DRC as violence hinders response",
-      "summary": "The head of the World Health Organization arrived in the eastern Congolese city of Bunia on Saturday to push for a truce, as worsening insecurity hampers efforts to contain the country’s Ebola outbreak.\nTedros Adhanom Ghebreyesus had urged the UN Security Council last week to secure truces lasting at least six months s",
-      "category": "health",
-      "source": "scmp",
-      "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/c8c40f6b-aa9a-430f-a244-ae3f24641d43_8aebe4cb.jpg?itok=0EXuZxLO&v=1797690516",
-      "publishedAt": "2026-12-19T14:28:39.000Z",
-      "sample": false
-    },
-    {
-      "id": "1wl36f",
-      "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
-      "summary": "China appears to have begun arming its carrier-based fighters with a new supersonic anti-ship missile, marking another step in the expansion of its naval aviation strike capabilities.\nThe move could boost the ability of the PLA Navy’s carrier-based fighters to hold adversary warships at risk further from China’s shores",
-      "category": "military",
-      "source": "scmp",
-      "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/3824fc25-8e69-4dcd-bf9d-34299f69217f_af2e60d7.jpg?itok=42oYnb8a&v=1797498860",
-      "publishedAt": "2026-12-19T14:00:10.000Z",
-      "sample": false
-    },
-    {
-      "id": "s78qno",
-      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
-      "summary": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial Intelligence Cooperation Organisation (Waico) held its inaugural council meeting in Shanghai on Saturday.\nThe Beijing-led body established in July is widely seen as a rival to America’s Pax Silica init",
-      "category": "technology",
-      "source": "scmp",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/84cfb995-f229-4fcf-8f72-8f96ede8bb96_e04e0fd3.jpg?itok=qjr8FY1Q&v=1797687740",
-      "publishedAt": "2026-12-19T13:49:50.000Z",
-      "sample": false
-    },
-    {
-      "id": "yif46o",
-      "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-      "summary": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro’s downfall.\nA Manhattan federal court jury returned the guilty verdict on Friday against US Special ",
-      "category": "military",
-      "source": "scmp",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/520aa017-4cfd-45be-9729-b995cb72d117_668f99b3.jpg?itok=F3EcpcC5&v=1797687055",
-      "publishedAt": "2026-12-19T13:31:03.000Z",
       "sample": false
     }
   ],
