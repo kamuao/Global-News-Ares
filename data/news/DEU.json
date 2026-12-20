@@ -2,8 +2,85 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-19T21:01:32.905Z",
+  "updatedAt": "2026-12-20T11:51:27.724Z",
   "daily": [
+    {
+      "id": "lxp3gi",
+      "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
+      "category": "economy",
+      "source": "dw",
+      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T10:16:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "ufk1xd",
+      "title": "Austrian aid group supports Romania's poorest children",
+      "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T08:07:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "ypah96",
+      "title": "Australia's Home Affairs Department hit in latest cyberattack",
+      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+      "category": "technology",
+      "source": "dw",
+      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T07:13:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "z6fszi",
+      "title": "India news: Army divers join rescue efforts at coal mine",
+      "summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T06:45:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "cixdyd",
+      "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+      "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+      "category": "society",
+      "source": "dw",
+      "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T03:30:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "gwsr8z",
+      "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+      "summary": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T00:26:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "9h7yyj",
+      "title": "Chile suspends Anglo American copper mine after pollution spill",
+      "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-19T21:30:00.000Z",
+      "sample": false
+    },
     {
       "id": "xfpxwo",
       "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
@@ -124,18 +201,9 @@
       "image": null,
       "publishedAt": "2026-12-19T12:34:00.000Z",
       "sample": false
-    },
-    {
-      "id": "dzrknf",
-      "title": "Germany news: Berlin marks 10 years since Christmas market attack",
-      "summary": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
-      "category": "economy",
-      "source": "dw",
-      "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T10:48:00.000Z",
-      "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "8jsyp7",
       "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
@@ -159,17 +227,6 @@
       "sample": false
     },
     {
-      "id": "gjxjew",
-      "title": "India news: Watchdog proposes social media curbs for children",
-      "summary": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T08:44:00.000Z",
-      "sample": false
-    },
-    {
       "id": "rv65bk",
       "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
       "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
@@ -180,52 +237,6 @@
       "publishedAt": "2026-12-19T07:24:00.000Z",
       "sample": false
     },
-    {
-      "id": "n3gcfm",
-      "title": "Trump administration moves to deport 4,400 Somali refugees",
-      "summary": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T07:00:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "3d0ugx",
-      "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-      "summary": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T03:22:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "b52qbd",
-      "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
-      "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T01:54:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "r6sykp",
-      "title": "Trump calls Taiwan-made chips 'made in China'",
-      "summary": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
-      "category": "technology",
-      "source": "dw",
-      "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T00:08:00.000Z",
-      "sample": false
-    }
-  ],
-  "weekly": [
     {
       "id": "21pjwi",
       "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
@@ -587,61 +598,6 @@
       "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-13T19:29:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "x71bl1",
-      "title": "Germany news: Anti-AfD protests take place nationwide",
-      "summary": "Mass nationwide protests have taken place in response to the Saxony-Anhalt legislature's election of a far-right state premier on Tuesday. The number of mpox infections in Germany is on the rise again.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-13T08:27:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "fp8ydj",
-      "title": "Friedrich Merz has low expectations for Trump's G20 summit in Miami",
-      "summary": "The G20 summit's agenda, Donald Trump's invitation to Vladimir Putin and his renewed support for Germany's far-right AfD concern Chancellor Friedrich Merz.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-13T07:25:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "4xwco5",
-      "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
-      "summary": "Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian regime.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-13T07:24:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "icbiwt",
-      "title": "Eastern Europe can teach Germany to adapt in times of crisis",
-      "summary": "Germany's once-powerful economy has lost some of its edge. It should look to Poland, Bulgaria and Romania for inspiration, says economist Stefan Kolev.",
-      "category": "economy",
-      "source": "dw",
-      "url": "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-13T07:24:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "2ufiiz",
-      "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-      "summary": "Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-13T06:48:00.000Z",
       "sample": false
     }
   ],
