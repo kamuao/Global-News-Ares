@@ -2,8 +2,195 @@
   "id": "RUS",
   "name": "Russia",
   "sample": false,
-  "updatedAt": "2026-12-20T21:18:39.444Z",
+  "updatedAt": "2026-12-21T04:51:30.822Z",
   "daily": [
+    {
+      "id": "m362he",
+      "title": "Trump says US midterm elections results were rigged",
+      "summary": "The US president commented on a post by the National Intelligence Directorate on X, in which the authority reported that it had completed an assessment of the election on December 18 and was in the process of transmitting the classified report to the president",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238587",
+      "image": null,
+      "publishedAt": "2026-12-21T04:26:22.000Z",
+      "sample": false
+    },
+    {
+      "id": "h4crha",
+      "title": "China successfully launches 32nd group of SatNet communications satellites",
+      "summary": "The CZ-8A launch vehicle with the satellites blasted off from the Wenchang Space Launch Site at 12:46 a.m. GMT",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/science/2238585",
+      "image": null,
+      "publishedAt": "2026-12-21T03:49:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "j2yq10",
+      "title": "Ukrainian forces shell DPR eight times over past 24 hours — authorities",
+      "summary": "No reports of civilian casualties have been received",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/defense/2238583",
+      "image": null,
+      "publishedAt": "2026-12-21T03:11:20.000Z",
+      "sample": false
+    },
+    {
+      "id": "608kmh",
+      "title": "Over 2,200 houses damaged in explosion at Serbia’s defense plant — Interior Ministry",
+      "summary": "As a result of the incident on December 12, 198 houses were completely destroyed, Spokesman Luka Causic reported",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/emergencies/2238581",
+      "image": null,
+      "publishedAt": "2026-12-21T02:45:23.000Z",
+      "sample": false
+    },
+    {
+      "id": "m362gl",
+      "title": "Poll reveals over half of Japan’s residents support increasing defense spending",
+      "summary": "About half of the respondents in a Nikkei poll supported raising the corporate tax rate to partially fund the spending",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238579",
+      "image": null,
+      "publishedAt": "2026-12-21T02:15:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpnh1e",
+      "title": "Polish carriers' position won’t influence EU leadership's actions — DPR head",
+      "summary": "Polish road transport carriers previously appealed to the country’s government to block negotiations within the transport cluster on Ukraine’s accession to the EU, Jan Buczek, president of the Polish Association of International Road Transport Carriers, said then",
+      "category": "health",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238577",
+      "image": null,
+      "publishedAt": "2026-12-21T01:40:03.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpnh1c",
+      "title": "Ukrainian attack on Crimean Bridge sought to worsen Crimeans' quality of life — DPR head",
+      "summary": "Denis Pushilin added that a number of Ukrainian politicians had previously publicly stated that they were not interested in the fate of the residents",
+      "category": "society",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238575",
+      "image": null,
+      "publishedAt": "2026-12-21T01:15:32.000Z",
+      "sample": false
+    },
+    {
+      "id": "608klo",
+      "title": "Over 20 earthquakes rock Russia’s Kamchatka over past week",
+      "summary": "Three of them reached a magnitude of four",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/emergencies/2238573",
+      "image": null,
+      "publishedAt": "2026-12-21T01:01:55.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpnh18",
+      "title": "Rosatom CEO to discuss safety measures at Zaporozhye NPP with IAEA chief",
+      "summary": "The Russian negotiating team will include representatives from Rosatom, the Foreign Ministry, the Defense Ministry, the Russian National Guard, and the nuclear and environmental watchdog",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238571",
+      "image": null,
+      "publishedAt": "2026-12-21T00:46:05.000Z",
+      "sample": false
+    },
+    {
+      "id": "m362fq",
+      "title": "Dry cargo ship catches fire after being shelled in Strait of Hormuz — UKMTO",
+      "summary": "There is no information on casualties. The name of the vessel and its port of registry have not been specified",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2238569",
+      "image": null,
+      "publishedAt": "2026-12-21T00:15:40.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpnh0j",
+      "title": "West helped Kiev attack Crimean Bridge to prolong conflict — DPR head",
+      "summary": "Denis Pushilin said that Russia’s opponents \"set aside the option of a diplomatic settlement\"",
+      "category": "society",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238567",
+      "image": null,
+      "publishedAt": "2026-12-21T00:04:08.000Z",
+      "sample": false
+    },
+    {
+      "id": "m362fm",
+      "title": "Houthis attack pier in port of Saudi city of Jazan",
+      "summary": "Riyadh-led Arab coalition Spokesman Turki al-Maliki emphasized that the military will respond decisively to any rebel attacks on civilians and civilian infrastructure",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238565",
+      "image": null,
+      "publishedAt": "2026-12-20T23:44:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "m362fk",
+      "title": "Lebanese PM proposes referendum on disarming Hezbollah",
+      "summary": "Nawaf Salam expressed skepticism regarding claims by the leadership of the group that half of the country’s population supports its fighters retaining their weapons",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238563",
+      "image": null,
+      "publishedAt": "2026-12-20T23:26:10.000Z",
+      "sample": false
+    },
+    {
+      "id": "m362fi",
+      "title": "Colombian rebels learning how to operate drones in Ukrainian army — newspaper",
+      "summary": "According to a report by The Times, about 7,000 Colombian mercenaries are currently fighting in Ukraine",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2238561",
+      "image": null,
+      "publishedAt": "2026-12-20T23:02:38.000Z",
+      "sample": false
+    },
+    {
+      "id": "h4crjr",
+      "title": "SpaceX postpones Starship launch for one day due to weather, malfunction — Elon Musk",
+      "summary": "The company’s founder reported that some ships were positioned too close to the flight path and mentioned launchpad glitches",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/science/2238559",
+      "image": null,
+      "publishedAt": "2026-12-20T22:33:31.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpngzo",
+      "title": "Putin to gather CIS leaders for informal pre-New Year’s summit",
+      "summary": "The Russian president described the event as an \"informal, friendly meeting\" where participants can discuss \"all current and future issues\"",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238557",
+      "image": null,
+      "publishedAt": "2026-12-20T22:15:44.000Z",
+      "sample": false
+    },
+    {
+      "id": "rpngzm",
+      "title": "Diplomat slams attempts to deny authenticity of Macron-Burnham conversation as ‘nonsense’",
+      "summary": "The main problem lies in the substance of the conversation, not the form, given that both leaders had also discussed escalation publicly, Foreign Ministry Spokeswoman Maria Zakharova said",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/politics/2238555",
+      "image": null,
+      "publishedAt": "2026-12-20T21:44:49.000Z",
+      "sample": false
+    },
     {
       "id": "m362ep",
       "title": "Eisenkot’s team discovers empty files, formatted hard disk drivers in PM’s office — TV",
@@ -520,7 +707,9 @@
       "image": null,
       "publishedAt": "2026-12-20T05:25:31.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "tc0fmo",
       "title": "Russia remains major global economy, says US Secretary of State Rubio",
@@ -532,74 +721,6 @@
       "publishedAt": "2026-12-20T04:50:00.000Z",
       "sample": false
     },
-    {
-      "id": "rpng4q",
-      "title": "West’s attempts to block Kaliningrad may end up with war against nuclear power — Pushilin",
-      "summary": "Head of the Donetsk People’s Republic Denis Pushilin slammed as nonsense Western politicians’ repeated statements regarding a possible blockade of Russia’s Kaliningrad",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238409",
-      "image": null,
-      "publishedAt": "2026-12-20T03:40:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpng4o",
-      "title": "Russia’s Special Presidential envoy Dmitriev arrives in Vatican",
-      "summary": "Earlier, Vatican Secretary for Relations with States Archbishop Paul Richard Gallagher visited Moscow",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238407",
-      "image": null,
-      "publishedAt": "2026-12-20T02:51:01.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpng4m",
-      "title": "Russian president extends congratulations on Security Agency Worker’s Day",
-      "summary": "Russian President Vladimir Putin thanked the employees of the Russian security agencies for their faithful service, responsibility and personal courage",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238405",
-      "image": null,
-      "publishedAt": "2026-12-20T01:33:01.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpng4k",
-      "title": "Adequate response to follow no matter who tries testing 'Russia’s limits' — Putin",
-      "summary": "The guarantee of this is the unity of the people, the strength of civil society, political system and the great potential of Russian domestic special services, Vladimir Putin said",
-      "category": "health",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238403",
-      "image": null,
-      "publishedAt": "2026-12-20T00:42:01.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpng4i",
-      "title": "Foreign intel services resort to all means to undermine Russia’s sovereignty — Putin",
-      "summary": "The Russian President noted that they also practice economic and information pressure",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238401",
-      "image": null,
-      "publishedAt": "2026-12-20T00:09:58.000Z",
-      "sample": false
-    },
-    {
-      "id": "rpnflm",
-      "title": "Kiev troops bombard Donetsk People’s Republic 11 times over past day",
-      "summary": "Two residential buildings, a diesel locomotive, a truck and three other motor vehicles motor vehicles were damaged",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2238393",
-      "image": null,
-      "publishedAt": "2026-12-19T22:51:01.000Z",
-      "sample": false
-    }
-  ],
-  "weekly": [
     {
       "id": "suz4kf",
       "title": "At Least 9 Injured in Fire at Moscow Restaurant During Christmas Brunch",

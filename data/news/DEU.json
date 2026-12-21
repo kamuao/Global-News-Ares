@@ -2,8 +2,30 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-20T21:18:38.639Z",
+  "updatedAt": "2026-12-21T04:51:29.909Z",
   "daily": [
+    {
+      "id": "llh774",
+      "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+      "summary": "Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-21T00:21:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "y0nn32",
+      "title": "Serbia to seek international help over arms factory blast",
+      "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-20T21:28:00.000Z",
+      "sample": false
+    },
     {
       "id": "lm9j9f",
       "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
@@ -73,7 +95,7 @@
     {
       "id": "lxp3gi",
       "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.",
+      "summary": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg.",
       "category": "economy",
       "source": "dw",
       "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-xml-mrss",
@@ -113,7 +135,9 @@
       "image": null,
       "publishedAt": "2026-12-20T06:45:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "gwsr8z",
       "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
@@ -135,9 +159,7 @@
       "image": null,
       "publishedAt": "2026-12-19T21:30:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "xfpxwo",
       "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
@@ -202,28 +224,6 @@
       "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-19T16:48:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "winzhj",
-      "title": "US retailers pull sex-talking AI toys before Christmas",
-      "summary": "Amazon, Macy's and Walmart have pulled toys from the shelves this holiday season over safety concerns. The AI-chatbot-equipped toys are said to have engaged in sexually explicit talk and given kids harmful advice.",
-      "category": "technology",
-      "source": "dw",
-      "url": "https://www.dw.com/en/us-retailers-pull-sex-talking-ai-toys-before-christmas/a-80266736?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T16:43:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "jgxjtk",
-      "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
-      "summary": "Local authorities said boxes of cigarettes carried by balloons that came from Belarus hit a parked plane at Kaunas airport. Ryanair said the plane was not damaged.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-19T15:37:00.000Z",
       "sample": false
     },
     {
