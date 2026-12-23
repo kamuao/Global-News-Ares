@@ -2,8 +2,305 @@
   "id": "GBR",
   "name": "United Kingdom",
   "sample": false,
-  "updatedAt": "2026-12-23T13:25:38.892Z",
+  "updatedAt": "2026-12-23T22:42:48.068Z",
   "daily": [
+    {
+      "id": "w16xk",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "category": "environment",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+      "publishedAt": "2026-12-23T22:16:20.000Z",
+      "sample": false
+    },
+    {
+      "id": "fnmg35",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "category": "environment",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-23T21:48:33.000Z",
+      "sample": false
+    },
+    {
+      "id": "f6tzd4",
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+      "category": "military",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
+      "publishedAt": "2026-12-23T20:17:22.000Z",
+      "sample": false
+    },
+    {
+      "id": "o7h52k",
+      "title": "Student denies charge over World Cup horn honking",
+      "summary": "The student said he was not \"deliberately trying to cause a disturbance\" during the celebrations.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c6reezd5rw4jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86dd/live/555e9d70-fef6-11f1-b2da-2b3f653cd9b4.jpg",
+      "publishedAt": "2026-12-23T20:09:19.000Z",
+      "sample": false
+    },
+    {
+      "id": "cjnizv",
+      "title": "Lord offers £50k for ex-minister's stolen medals",
+      "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+      "category": "military",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
+      "publishedAt": "2026-12-23T20:04:41.000Z",
+      "sample": false
+    },
+    {
+      "id": "kj781k",
+      "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
+      "summary": "Exclusive: Reform UK leader’s comments to US podcast are first time he has revealed existence of inquiries from tax officials\nNigel Farage has complained that tax authorities are “all over” him in comments to a US podcast that have renewed speculation about a possible investigation by HM Revenue and Customs.\nThe Reform",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+      "image": "https://i.guim.co.uk/img/media/6546d8fcca76f6d283a52b83329cffda70d4ba7f/903_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=75b9a2d9232831cd9c63063a8ba87893",
+      "publishedAt": "2026-12-23T20:00:41.000Z",
+      "sample": false
+    },
+    {
+      "id": "p7q2e9",
+      "title": "Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
+      "summary": "Carns, who served with Royal Marines commandos, urges thieves to return military memorabilia from decades in service\nThieves have stolen all the military medals and commemorative watches from Al Carns’s 24 years in the armed forces during a burglary at his partner’s house in Dorset, the Labour MP has said.\nCarns, a vet",
+      "category": "military",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "image": "https://i.guim.co.uk/img/media/fabad740b465768cfbe11c0c6f31620356c832fb/553_0_4878_3903/master/4878.jpg?width=140&quality=85&auto=format&fit=max&s=8c9efe36f635cd5b0c9a71771c10c590",
+      "publishedAt": "2026-12-23T19:08:16.000Z",
+      "sample": false
+    },
+    {
+      "id": "oye1xh",
+      "title": "Former Labour aide sentenced for expenses fraud",
+      "summary": "Matthew Torbitt admitted two counts of fraud by false representation \nA former Labour aide has been sentenced after admitting fraud in relation to his parliamentary expenses when he was a Labour aide.\nMatthew Torbitt, a prominent political commentator who regularly appears on GB News and once described himself as “Brit",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+      "image": "https://i.guim.co.uk/img/media/be82781b655496d431261381fbc8242d8ccaffb5/156_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=240ba0941dee5610aad425a3b35fd059",
+      "publishedAt": "2026-12-23T19:04:54.000Z",
+      "sample": false
+    },
+    {
+      "id": "ta0bug",
+      "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
+      "summary": "Campaigners push for curbs on outside income as senior Tories shown to be among big earners\nMore than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, with some of Kemi Badenoch’s senior team making money from lobbying, financial services and AI firms.\nMore than two years aft",
+      "category": "technology",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+      "image": "https://i.guim.co.uk/img/media/e179a035af1a19722e674235f9f3f4a037652f76/324_0_3228_2582/master/3228.jpg?width=140&quality=85&auto=format&fit=max&s=514ef4f3b9edd3302a159a588f12fa21",
+      "publishedAt": "2026-12-23T18:00:38.000Z",
+      "sample": false
+    },
+    {
+      "id": "eeqhfl",
+      "title": "Cambridge academics to file formal complaints over alleged governance and oversight failures",
+      "summary": "Complainants allege university’s institutional failings in handling staff grievances may ‘result in psychological or physical harm’\nA group of Cambridge academics are preparing to make formal complaints against the university’s management to national regulators, over allegations of repeated governance and oversight fai",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
+      "image": "https://i.guim.co.uk/img/media/40a5cde0ae738ad57a7fbd356ed657672039b221/352_0_2795_2236/master/2795.jpg?width=140&quality=85&auto=format&fit=max&s=65f58a3c3fe8b69abb9914deaa3f6fc4",
+      "publishedAt": "2026-12-23T17:56:45.000Z",
+      "sample": false
+    },
+    {
+      "id": "qrphwz",
+      "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+      "summary": "Exclusive: Low attendance by some peers may bolster Burnham’s plans to replace upper chamber with elected senate\nMore than 80 members of the House of Lords attended fewer than 10% of possible sittings in 2026, and eight did not turn up at all, official statistics from the upper house have shown.\nWhile the Lords operate",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+      "image": "https://i.guim.co.uk/img/media/6957ccfd982f66187100c9af35ab70bf68a71e3f/75_0_5216_4175/master/5216.jpg?width=140&quality=85&auto=format&fit=max&s=5f18552798d9cde28c4862a92f36849a",
+      "publishedAt": "2026-12-23T17:41:28.000Z",
+      "sample": false
+    },
+    {
+      "id": "ocup8n",
+      "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
+      "summary": "Guardian readers have their chance to ask about Westminster\nChris Philp, the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am).\nBut Neil O’Brien, the shadow minister for policy renewal",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+      "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=e908341e613ce90fe67a03c9e69bdb54",
+      "publishedAt": "2026-12-23T17:38:36.000Z",
+      "sample": false
+    },
+    {
+      "id": "dgwm07",
+      "title": "Christmas hamper scheme marks 15th anniversary",
+      "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e181/live/ac57ec20-fef2-11f1-9d10-b1d652b84ce0.jpg",
+      "publishedAt": "2026-12-23T17:15:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "77ycgp",
+      "title": "Farage to receive state-funded armed security after increase in threats",
+      "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
+      "publishedAt": "2026-12-23T16:53:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "st5vh2",
+      "title": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+      "summary": "Author, known for works on Lytton Strachey, Augustus John and George Bernard Shaw, showed biography ‘could be alive, funny, penetrating’\nThe influential biographer Michael Holroyd, best known for his portraits of Lytton Strachey, Augustus John and George Bernard Shaw, has died aged 91, his agent has confirmed.\nOne of t",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+      "image": "https://i.guim.co.uk/img/media/9b9b74cc169e5adde3b5ea73248d5aa0b4205c92/782_43_3586_2869/master/3586.jpg?width=140&quality=85&auto=format&fit=max&s=ee55f87b596c4e20c2328600ba4f0f74",
+      "publishedAt": "2026-12-23T16:49:11.000Z",
+      "sample": false
+    },
+    {
+      "id": "cwkky6",
+      "title": "Burnham says government did not buckle in Stormont budget talks",
+      "summary": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra £1.5bn in funding across three years.",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8afb/live/90b29b70-feeb-11f1-857b-116d6e26972c.png",
+      "publishedAt": "2026-12-23T16:34:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "sueleo",
+      "title": "Man jailed after abuse victim signalled stranger",
+      "summary": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6ac/live/40b5b760-fee6-11f1-9f6b-0f12987c0a22.jpg",
+      "publishedAt": "2026-12-23T16:06:58.000Z",
+      "sample": false
+    },
+    {
+      "id": "hzqxgr",
+      "title": "Train prison officers in England and Wales to tag offenders on release, watchdog says",
+      "summary": "Probation chief says public wants reassurance after victims complain about delays and mistakes in fitting tags\nPrison officers should be trained to activate and fit electronic tags before offenders are freed from jail on licence, the probation watchdog has said.\nMartin Jones, the HM chief inspector of probation, said t",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
+      "image": "https://i.guim.co.uk/img/media/3b3663adb66085df6b1a79e455b39ec4798879e2/309_0_5623_4501/master/5623.jpg?width=140&quality=85&auto=format&fit=max&s=98fb303ce3912805a3846d854f48017d",
+      "publishedAt": "2026-12-23T16:06:33.000Z",
+      "sample": false
+    },
+    {
+      "id": "x6rrz6",
+      "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+      "summary": "The party’s ‘unapologetically Christian’ festive ad invites viewers to welcome strangers in need. We have questions …\nIf you’re wondering where Reform UK’s crypto-millions went, look no further. After labouring for months under the weight of not one but two £36m donations from cryptocurrency billionaires, the party has",
+      "category": "politics",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+      "image": "https://i.guim.co.uk/img/media/70de0a4d097b54563e2ad65b680920380f9fa142/796_380_1793_1434/master/1793.jpg?width=140&quality=85&auto=format&fit=max&s=b58848a78244a28cea5e959e3565be49",
+      "publishedAt": "2026-12-23T16:04:24.000Z",
+      "sample": false
+    },
+    {
+      "id": "4f2yjp",
+      "title": "Woman, 32, charged with murder after death of 60-year-old",
+      "summary": "Police were called to The Esplanade, Penmaenmawr, where a woman was taken to hospital but later died.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cvp88ex08gl5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac9e/live/5cbfd6a0-fee8-11f1-83aa-1be806eb3ef7.jpg",
+      "publishedAt": "2026-12-23T15:42:07.000Z",
+      "sample": false
+    },
+    {
+      "id": "cqc95g",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "category": "economy",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+      "publishedAt": "2026-12-23T15:14:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "vnw3cr",
+      "title": "Coroner raises concerns over NHS trust after death of diabetic man left without help",
+      "summary": "Communication failings after vulnerable man’s discharge from Oldham hospital meant he was not given insulin\nA coroner has raised concerns about an NHS trust after a vulnerable 70-year-old diabetic man died at home without the help he needed days after he was discharged.\nHenryk Ostrowski, who lived alone with no close r",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death",
+      "image": "https://i.guim.co.uk/img/media/a5ef1a7e539d590c1547f601a52ad852a4b4aaf2/299_128_2340_1872/master/2340.jpg?width=140&quality=85&auto=format&fit=max&s=ec6247ce57e8ad3637744b766b27b431",
+      "publishedAt": "2026-12-23T14:42:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "3x29lf",
+      "title": "NHS waiting list is wrecking my life - I may have to go abroad for treatment again",
+      "summary": "The health minister has expressed \"frustration\" that the NHS waiting list has increased again.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cx30g18d7p49o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78a8/live/8d8bd340-fedb-11f1-b462-6bbda1ac84cb.jpg",
+      "publishedAt": "2026-12-23T14:23:11.000Z",
+      "sample": false
+    },
+    {
+      "id": "y4zfg0",
+      "title": "Teenager found with fatal stab wounds after crash",
+      "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45ae/live/e1eec700-fed4-11f1-839e-310ed0f73c2d.jpg",
+      "publishedAt": "2026-12-23T13:59:43.000Z",
+      "sample": false
+    },
+    {
+      "id": "ph9wrq",
+      "title": "Love for those who died in house fire 'cannot be destroyed'",
+      "summary": "Patrick Maguire, his partner Torrie Canning and brother-in-law Matt Thomas died in a fire in Derry on Saturday.",
+      "category": "health",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c331/live/97f68cb0-fded-11f1-83aa-1be806eb3ef7.png",
+      "publishedAt": "2026-12-23T13:55:29.000Z",
+      "sample": false
+    },
+    {
+      "id": "1t54oi",
+      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+      "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "category": "politics",
+      "source": "bbc-news",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg",
+      "publishedAt": "2026-12-23T13:38:37.000Z",
+      "sample": false
+    },
+    {
+      "id": "854ra3",
+      "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
+      "summary": "Majority of £58m went to billionaire founder Tom Morris, who set up first store in Liverpool in 1976\nOne of Britain’s richest families has received a near £60m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled.\nThe vast majority of the payment fr",
+      "category": "health",
+      "source": "the-guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+      "image": "https://i.guim.co.uk/img/media/dba08bc7fda0610bade1565cbd1135b27cbba1cf/359_0_4799_3840/master/4799.jpg?width=140&quality=85&auto=format&fit=max&s=bc9ea112fdfd09e9be4f743b1760c75c",
+      "publishedAt": "2026-12-23T13:28:20.000Z",
+      "sample": false
+    },
     {
       "id": "are9oj",
       "title": "Mistletoe claims world record for largest genome ever assembled",
@@ -11,19 +308,8 @@
       "category": "politics",
       "source": "the-guardian",
       "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-      "image": "https://i.guim.co.uk/img/media/0f57fa9ee1778f8bfa87066f7074e7f674abc92c/292_0_2917_2334/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=df32c5cad6f2bd3bf0de95ab903bf666",
-      "publishedAt": "2026-12-23T13:19:43.000Z",
-      "sample": false
-    },
-    {
-      "id": "ocup8n",
-      "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
-      "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders\nChris Philp, the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
-      "image": "https://i.guim.co.uk/img/media/fb3a48200c9bfdc28c8f86d0a99739405bf387af/23_0_4556_3647/master/4556.jpg?width=140&quality=85&auto=format&fit=max&s=8436d7e5fd4b6a339254425dc675d006",
-      "publishedAt": "2026-12-23T13:19:24.000Z",
+      "image": "https://i.guim.co.uk/img/media/0f57fa9ee1778f8bfa87066f7074e7f674abc92c/743_647_2108_1687/master/2108.jpg?width=140&quality=85&auto=format&fit=max&s=d52345a8911e303cceb2f2efdb277515",
+      "publishedAt": "2026-12-23T13:20:10.000Z",
       "sample": false
     },
     {
@@ -38,24 +324,13 @@
       "sample": false
     },
     {
-      "id": "1t54oi",
-      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
-      "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg",
-      "publishedAt": "2026-12-23T13:00:23.000Z",
-      "sample": false
-    },
-    {
       "id": "tde003",
       "title": "Severe weather threatens busy US holiday travel",
       "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
       "category": "environment",
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4400/live/2a300160-fede-11f1-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-23T12:54:11.000Z",
       "sample": false
     },
@@ -94,35 +369,13 @@
     },
     {
       "id": "bdjvbg",
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
       "category": "technology",
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-23T12:36:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "77ycgp",
-      "title": "Farage to receive state-funded armed security after increase in threats",
-      "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg",
-      "publishedAt": "2026-12-23T12:35:17.000Z",
-      "sample": false
-    },
-    {
-      "id": "cwkky6",
-      "title": "Stormont must raise extra £175m as part of budget deal",
-      "summary": "The money is expected to come from rises in rates and increased fees and charges for some services.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b09/live/ee1589b0-e34a-11f1-99aa-0f40b013ad11.jpg",
-      "publishedAt": "2026-12-23T12:04:17.000Z",
       "sample": false
     },
     {
@@ -148,28 +401,6 @@
       "sample": false
     },
     {
-      "id": "6qczh5",
-      "title": "Cambridge University chancellor and vice-chancellor both face calls to resign",
-      "summary": "Chris Smith faces investigation into alleged sexual misconduct while Prof Deborah Prentice has been accused of mis-steps over death of Jason Arday\nThe University of Cambridge’s chancellor and vice-chancellor are both facing calls from students and academics to resign, amid allegations of personal misconduct against the",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
-      "image": "https://i.guim.co.uk/img/media/37c7a1e494dba4a1119a413214ce92d540b558f5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=96c0618c9798511594148768640ba1d1",
-      "publishedAt": "2026-12-23T11:17:58.000Z",
-      "sample": false
-    },
-    {
-      "id": "4f2yjp",
-      "title": "Woman, 32, charged with murder after death of 60-year-old",
-      "summary": "Police were called to The Esplanade, Penmaenmawr, where a woman was taken to hospital but later died.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cvp88ex08gl5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0ca/live/cdea6050-feae-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-23T10:52:21.000Z",
-      "sample": false
-    },
-    {
       "id": "kir0gp",
       "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
       "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’\n\nUK politics live – latest updates\n\nNigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians.\nThe two ",
@@ -178,39 +409,6 @@
       "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
       "image": "https://i.guim.co.uk/img/media/98244593a6cedef703b8c886478b075b7e3fff3d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=70030f5176db80d8e1715c4df09ee128",
       "publishedAt": "2026-12-23T10:47:26.000Z",
-      "sample": false
-    },
-    {
-      "id": "cqc95g",
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-      "publishedAt": "2026-12-23T10:39:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "3mec3b",
-      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-      "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law\nCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.\nJimmy Lai, a UK citizen who founded the pro",
-      "category": "health",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-      "image": "https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=140&quality=85&auto=format&fit=max&s=1692aab5cd863ebbb6ed5fb9c15eefd0",
-      "publishedAt": "2026-12-23T10:30:22.000Z",
-      "sample": false
-    },
-    {
-      "id": "ph9wrq",
-      "title": "Love for those who died in house fire 'cannot be destroyed'",
-      "summary": "Patrick Maguire, his partner Torrie Canning and brother-in-law Matt Thomas died in a fire in Derry on Saturday.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c331/live/97f68cb0-fded-11f1-83aa-1be806eb3ef7.png",
-      "publishedAt": "2026-12-23T10:23:39.000Z",
       "sample": false
     },
     {
@@ -266,17 +464,6 @@
       "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
       "publishedAt": "2026-12-23T09:18:38.000Z",
-      "sample": false
-    },
-    {
-      "id": "89hsxg",
-      "title": "Plan to close a women’s prison in England shelved as recalls surge",
-      "summary": "Projections show number of female prisoners exceeding capacity next year, sources say\nA Labour ambition to close one of the 12 female prisons in England has stalled amid a large increase in the number of women offending, and the “astonishing” number being recalled to jail.\nCatherine McKinnell, the prisons minister, tol",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
-      "image": "https://i.guim.co.uk/img/media/d026eba9c8960f069d2ed7a497c7c581b09ce6b5/233_294_1383_1106/master/1383.jpg?width=140&quality=85&auto=format&fit=max&s=7abd613fa28de615a5ae30c736e6c2d9",
-      "publishedAt": "2026-12-23T09:00:30.000Z",
       "sample": false
     },
     {
@@ -542,7 +729,9 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfce/live/388467c0-f974-11f1-be5f-ddde268a644a.jpg",
       "publishedAt": "2026-12-23T00:00:16.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "pzrd2o",
       "title": "Tech Life",
@@ -588,17 +777,6 @@
       "sample": false
     },
     {
-      "id": "z4zoml",
-      "title": "UK grid operator says it may need more cash as balancing costs rise",
-      "summary": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance\nGreat Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on.\nThe National Energy System Operator (Neso) said it was “likely to require further sources of liquidity” from ",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-      "image": "https://i.guim.co.uk/img/media/d100ea5b34df9f31886d339d693481659de56e9b/571_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=e2be054e0bb1f7ec41a41b517bf33f94",
-      "publishedAt": "2026-12-22T19:32:42.000Z",
-      "sample": false
-    },
-    {
       "id": "9ndjzu",
       "title": "Severe storm to cause major holiday disruption in the US",
       "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
@@ -629,17 +807,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
       "publishedAt": "2026-12-22T18:28:47.000Z",
-      "sample": false
-    },
-    {
-      "id": "7t88z5",
-      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
-      "summary": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet\nGreater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has been told.\nTreasury officials have warned No 10 and the Department for",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-      "image": "https://i.guim.co.uk/img/media/fd492735e11f254bdc6d943836868202e2d9406b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=99b1f4a19b52ec6064f9737da69c4954",
-      "publishedAt": "2026-12-22T18:00:09.000Z",
       "sample": false
     },
     {
@@ -676,39 +843,6 @@
       "sample": false
     },
     {
-      "id": "y4zfg0",
-      "title": "Teenager found with fatal stab wounds after crash",
-      "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
-      "category": "politics",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7511/live/2393de20-2dc0-11f1-b45a-13c2fd78bbe1.jpg",
-      "publishedAt": "2026-12-22T17:14:37.000Z",
-      "sample": false
-    },
-    {
-      "id": "wxek6z",
-      "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
-      "summary": "Exclusive: Peterborough diocese says use of church by party risks distracting from ‘Jesus-centred message at Christmas’\nReform UK’s “unapologetically Christian” Christmas ad was filmed in a village church despite the local diocese advising the parish against it, the Guardian understands.\nThe diocese of Peterborough sai",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
-      "image": "https://i.guim.co.uk/img/media/10f5369128e92e235fabcc29df44c1c00148ebc2/430_64_1513_1210/master/1513.jpg?width=140&quality=85&auto=format&fit=max&s=b1f497982d16906515e2f3adfa99980d",
-      "publishedAt": "2026-12-22T17:00:08.000Z",
-      "sample": false
-    },
-    {
-      "id": "iwl9u7",
-      "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
-      "summary": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve\nRoyal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to receive post.\nLiam Byrne, the chair of the business select committee, which has",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
-      "image": "https://i.guim.co.uk/img/media/e7e7ee5323c3a4209076317094cd197cf5653493/1621_697_6012_4814/master/6012.jpg?width=140&quality=85&auto=format&fit=max&s=124e50e89a264afe1b2e29cf87ddd232",
-      "publishedAt": "2026-12-22T15:12:44.000Z",
-      "sample": false
-    },
-    {
       "id": "phgwr1",
       "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
       "summary": "Hartlepool council’s money-saving measures could also close a cafe run by young people with special needs\nA Reform UK council has been accused of “cultural vandalism” after it set in motion plans to shut a town’s museum, art gallery and a cafe run by young people with special needs.\nThe executive members of Hartlepool ",
@@ -728,17 +862,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-22T15:02:11.000Z",
-      "sample": false
-    },
-    {
-      "id": "gqe05q",
-      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-      "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people\nBritain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Isla",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-      "image": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=140&quality=85&auto=format&fit=max&s=932d767ea0c78a40e4d24aad0f858b97",
-      "publishedAt": "2026-12-22T15:00:06.000Z",
       "sample": false
     },
     {
@@ -762,9 +885,7 @@
       "image": "https://i.guim.co.uk/img/media/e8c262f3bd0fe533d9ed127c3987efdf4f6d8d79/452_0_4351_3480/master/4351.jpg?width=140&quality=85&auto=format&fit=max&s=d3b68835a2e9525bf25993720afb4b32",
       "publishedAt": "2026-12-22T14:12:50.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "158ku7",
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
@@ -807,17 +928,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
       "publishedAt": "2026-12-22T11:04:36.000Z",
-      "sample": false
-    },
-    {
-      "id": "ri9tsg",
-      "title": "How to watch the Ursid meteor shower",
-      "summary": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December.",
-      "category": "environment",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e0e/live/c5254ec0-f563-11f1-8195-9b194497d3ab.jpg",
-      "publishedAt": "2026-12-22T10:47:39.000Z",
       "sample": false
     },
     {
@@ -906,17 +1016,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ckm2mmv4ddjmo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cad0/live/683045c0-fa14-11f1-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-22T06:19:34.000Z",
-      "sample": false
-    },
-    {
-      "id": "ffblo9",
-      "title": "Cancer treatment left me unable to get out of bed - I've now sailed the Atlantic solo",
-      "summary": "Luke Rossiter was diagnosed with Hodgkin lymphoma last Christmas, and has endured a tough 12 months.",
-      "category": "health",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1j49lpjpo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17d6/live/12941d60-f868-11f1-9530-a1ac7bb3bb16.jpg",
-      "publishedAt": "2026-12-22T06:17:20.000Z",
       "sample": false
     },
     {
@@ -1019,17 +1118,6 @@
       "sample": false
     },
     {
-      "id": "g3h4bb",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-      "category": "environment",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
-      "publishedAt": "2026-12-21T22:13:31.000Z",
-      "sample": false
-    },
-    {
       "id": "w8n3ek",
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
@@ -1096,17 +1184,6 @@
       "sample": false
     },
     {
-      "id": "abkniw",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals\nThe EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eatin",
-      "category": "economy",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
-      "publishedAt": "2026-12-21T15:07:24.000Z",
-      "sample": false
-    },
-    {
       "id": "i4xs8q",
       "title": "Why a very early Alzheimer's jab trial is showing promise",
       "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
@@ -1126,17 +1203,6 @@
       "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
       "image": "https://i.guim.co.uk/img/media/027f8c8fbe714e7bbb8d023e389213646a9f7b04/484_0_4459_3567/master/4459.jpg?width=140&quality=85&auto=format&fit=max&s=5f14f7cf453bf6f6ec0152f8c1feabf2",
       "publishedAt": "2026-12-21T14:00:39.000Z",
-      "sample": false
-    },
-    {
-      "id": "qmu9hi",
-      "title": "Not so merry Christmas: UK festive season is tipped to be least boozy ever",
-      "summary": "Marks & Spencer says 31% rise in alcohol-free sales reflects ‘changes to role of alcohol in festive entertaining’\nFor many families across the UK, Christmas is bookended with fizz at breakfast and a sleepy glass of Irish cream in front of the television.\nBut 2026 is tipped to be the least boozy festive season ever, wit",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/21/christmas-least-boozy-ever-alcohol-free-drinks",
-      "image": "https://i.guim.co.uk/img/media/ccc646b9e83d60fc02fe0ebb65d1da31cd6cce71/89_0_2590_2072/master/2590.jpg?width=140&quality=85&auto=format&fit=max&s=3bb8bd06cd31903f04d86d88ee3f62ad",
-      "publishedAt": "2026-12-21T13:22:30.000Z",
       "sample": false
     },
     {
@@ -1203,17 +1269,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
       "publishedAt": "2026-12-21T05:06:46.000Z",
-      "sample": false
-    },
-    {
-      "id": "95wjyf",
-      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-      "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety \nShortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies r",
-      "category": "military",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-      "image": "https://i.guim.co.uk/img/media/64d4a87e2d63f5bc4ea3d3926225dfdd6130bdf7/324_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=1598a952df5f030a945f07a3e050f5cb",
-      "publishedAt": "2026-12-21T05:01:25.000Z",
       "sample": false
     },
     {
@@ -1302,17 +1357,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
       "publishedAt": "2026-12-20T09:37:08.000Z",
-      "sample": false
-    },
-    {
-      "id": "a5wfmz",
-      "title": "BBQ was used to heat home, fire service says",
-      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b243/live/18ad6840-fb02-11f1-a65e-c357c97eeb8b.jpg",
-      "publishedAt": "2026-12-20T07:40:58.000Z",
       "sample": false
     },
     {
@@ -1473,7 +1517,7 @@
       "id": "7iusa3",
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "category": "technology",
+      "category": "economy",
       "source": "bbc-news",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
@@ -1511,17 +1555,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
       "publishedAt": "2026-12-18T10:22:03.000Z",
-      "sample": false
-    },
-    {
-      "id": "nq2clk",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "category": "economy",
-      "source": "bbc-news",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-      "publishedAt": "2026-12-18T08:12:12.000Z",
       "sample": false
     },
     {
@@ -1665,28 +1698,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6345/live/3c05d070-f9ef-11f1-857b-116d6e26972c.jpg",
       "publishedAt": "2026-12-17T00:51:09.000Z",
-      "sample": false
-    },
-    {
-      "id": "93a0yj",
-      "title": "‘It’s a support system’: Duchy of Cornwall housing plans leave families fearing for south London football pitch",
-      "summary": "Parents oppose plan to build 300 homes next to Triangle playground in Kennington\nOne of the oldest and smallest adventure playgrounds in the country is set to lose its football pitch and traffic-free entrance if plans go ahead for new homes to be built by Prince William’s property portfolio, the duchy of Cornwall.\nPare",
-      "category": "society",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/triangle-playground-kennington-south-london-football-pitch-loss",
-      "image": "https://i.guim.co.uk/img/media/a73d6cb16af52d5d1e5973d92d2b9c73ad3d8d90/650_0_6355_5083/master/6355.jpg?width=140&quality=85&auto=format&fit=max&s=f0dcdb9e584baa71187142bb47006290",
-      "publishedAt": "2026-12-16T15:23:54.000Z",
-      "sample": false
-    },
-    {
-      "id": "tz7ja3",
-      "title": "‘I still get messages promising death’: what happens after Tommy Robinson comes for you",
-      "summary": "People have had to change their names and go into hiding. When you come into the focus of the far-right agitator, you can also come to the attention of his fans\n\nTommy Robinson given suspended sentence for campaign of harassment against journalists\n\nIt started as an ordinary Saturday in the peak of summer when Quroum B",
-      "category": "politics",
-      "source": "the-guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
-      "image": "https://i.guim.co.uk/img/media/4a962ef5a8cd7c0b7547e715ea877479d5f3e8d2/246_0_2809_2248/master/2809.jpg?width=140&quality=85&auto=format&fit=max&s=72f738a57320ba84405926f92b5e8658",
-      "publishedAt": "2026-12-16T15:06:39.000Z",
       "sample": false
     }
   ],
