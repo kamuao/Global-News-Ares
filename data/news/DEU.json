@@ -2,8 +2,52 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-24T13:32:23.150Z",
+  "updatedAt": "2026-12-24T22:37:20.179Z",
   "daily": [
+    {
+      "id": "axl11t",
+      "title": "Storms spark US holiday travel chaos",
+      "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T21:31:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "gmwmnf",
+      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+      "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T18:59:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "fqd6gp",
+      "title": "Why the AfD wants to unravel the COVID debate again",
+      "summary": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.",
+      "category": "health",
+      "source": "dw",
+      "url": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T16:05:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "y3v2tc",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "summary": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.",
+      "category": "technology",
+      "source": "dw",
+      "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T15:06:00.000Z",
+      "sample": false
+    },
     {
       "id": "eps5ga",
       "title": "India and Pakistan close 2026 with old rows, new accusations",
@@ -71,20 +115,9 @@
       "sample": false
     },
     {
-      "id": "pkpn3z",
-      "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-      "summary": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-24T09:50:00.000Z",
-      "sample": false
-    },
-    {
       "id": "3ati05",
       "title": "India news: Dense fog descends over New Delhi",
-      "summary": "Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.",
+      "summary": "Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.",
       "category": "politics",
       "source": "dw",
       "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
@@ -135,7 +168,9 @@
       "image": null,
       "publishedAt": "2026-12-23T23:04:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "aazyr4",
       "title": "El Nino fueled mudslides kill dozens in Peru",
@@ -192,17 +227,6 @@
       "sample": false
     },
     {
-      "id": "v40xg0",
-      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-      "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T13:41:00.000Z",
-      "sample": false
-    },
-    {
       "id": "p4laul",
       "title": "German cities turn to controversial tax to bolster budgets",
       "summary": "Many German state governments have large budget deficits, and they are raising taxes to offset the financial blow. One levy is particularly controversial.",
@@ -212,9 +236,7 @@
       "image": null,
       "publishedAt": "2026-12-23T13:33:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "fmen2c",
       "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -444,61 +466,6 @@
       "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-18T11:03:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "1pr0ig",
-      "title": "How much power does Germany's first AfD state premier have?",
-      "summary": "The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T22:15:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "jbehf1",
-      "title": "Germany: Former transport minister sentenced for deceiving parliament",
-      "summary": "Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T17:14:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "t1kr68",
-      "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-      "summary": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence, while reducing the transit leverage of Iran and Russia.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T15:24:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "9wqgn4",
-      "title": "Can Peruvians force a German energy giant to pay for climate risks?",
-      "summary": "A group of Andean villagers has filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
-      "category": "environment",
-      "source": "dw",
-      "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T15:14:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ep6i2y",
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T14:54:00.000Z",
       "sample": false
     }
   ],

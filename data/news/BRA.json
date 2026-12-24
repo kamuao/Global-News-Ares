@@ -2,8 +2,9 @@
   "id": "BRA",
   "name": "Brazil",
   "sample": false,
-  "updatedAt": "2026-12-24T13:32:26.549Z",
-  "daily": [
+  "updatedAt": "2026-12-24T22:37:23.616Z",
+  "daily": [],
+  "weekly": [
     {
       "id": "o2a098",
       "title": "Police Operation Targets Group Suspected of Planning Attacks in Bras�lia Around Lula's Inauguration",
@@ -36,9 +37,7 @@
       "image": null,
       "publishedAt": "2026-12-23T14:59:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "qcq4qq",
       "title": "El Ni�o Forces Manatee Rescues in Central Amazon, Where 66% of Lakes Have Shrunk by Half",
@@ -147,17 +146,6 @@
       "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/business/2026/12/corporate-diversity-in-brazil-advances-slowly-with-more-women-at-the-top-and-black-employees-in-lower-level-positions.shtml",
       "image": null,
       "publishedAt": "2026-12-18T13:31:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "9u0pnn",
-      "title": "Brazil's Senate Approves Competition Rules for Big Tech and Expands Antitrust Authority's Powers",
-      "summary": "Brazil's Senate approved on Wednesday (16) a bill establishing competition rules for digital markets and expanding the powers of Cade (Administrative Council for Economic Defense) over big tech companies. The bill, which has already passed the Chamber of Deputies, now heads to President Lula (PT) for his signature.\nLei",
-      "category": "technology",
-      "source": "folha",
-      "url": "https://redir.folha.com.br/redir/online//rss091/*https://www1.folha.uol.com.br/internacional/en/business/2026/12/brazils-senate-approves-competition-rules-for-big-tech-and-expands-antitrust-authoritys-powers.shtml",
-      "image": null,
-      "publishedAt": "2026-12-17T15:15:00.000Z",
       "sample": false
     }
   ],
