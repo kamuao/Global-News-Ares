@@ -2,8 +2,107 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-24T05:33:08.079Z",
+  "updatedAt": "2026-12-24T13:32:23.150Z",
   "daily": [
+    {
+      "id": "eps5ga",
+      "title": "India and Pakistan close 2026 with old rows, new accusations",
+      "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T12:56:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "ljqpj7",
+      "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+      "summary": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T12:55:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "dhbmle",
+      "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+      "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T12:52:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "am4yr2",
+      "title": "Why are Iran's top universities slipping in the rankings?",
+      "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T12:47:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "azqka6",
+      "title": "Germany: Teenager 'trainsurfs' from Hamburg to Hanover",
+      "summary": "A teenager was arrested after \"trainsurfing\" on a high-speed ICE train between two German cities. Police warned that such activities are not only illegal but also highly dangerous.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T12:29:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "p249h3",
+      "title": "Afghanistan claims retaliatory strikes on Pakistan",
+      "summary": "Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T10:38:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "pkpn3z",
+      "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+      "summary": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T09:50:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "3ati05",
+      "title": "India news: Dense fog descends over New Delhi",
+      "summary": "Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T08:36:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "5lxola",
+      "title": "Germany news: Women shoulder more work over Christmas holiday",
+      "summary": "Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-24T08:19:00.000Z",
+      "sample": false
+    },
     {
       "id": "wdrb7u",
       "title": "US, China extend trade truce by six months amid AI chip tensions",
@@ -35,17 +134,6 @@
       "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-23T23:04:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "1s8hnv",
-      "title": "Ukraine: Christmas holiday ceasefire goes into effect",
-      "summary": "A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T21:24:00.000Z",
       "sample": false
     },
     {
@@ -124,7 +212,9 @@
       "image": null,
       "publishedAt": "2026-12-23T13:33:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "fmen2c",
       "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -134,50 +224,6 @@
       "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-23T13:17:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "huxzhc",
-      "title": "Can the US and China preserve their brittle truce in 2027?",
-      "summary": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
-      "category": "technology",
-      "source": "dw",
-      "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T12:09:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "6ichj8",
-      "title": "Serbia's Student List nominates economics professor as prime minister",
-      "summary": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
-      "category": "economy",
-      "source": "dw",
-      "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T11:56:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "xr5h1d",
-      "title": "Lebanon: Hezbollah supporters block roads, light fires",
-      "summary": "Anti-government protests continued in Beirut as Hezbollah loyalists blocked roads and burned tires. A Hezbollah supporter was killed on Sunday during protests against a clampdown on the militia.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T10:02:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "560rgg",
-      "title": "Germany: AfD hires ex-criminal in state Justice Ministry — reports",
-      "summary": "Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T08:45:00.000Z",
       "sample": false
     },
     {
@@ -191,41 +237,6 @@
       "publishedAt": "2026-12-23T08:37:00.000Z",
       "sample": false
     },
-    {
-      "id": "mzq6is",
-      "title": "India-Bangladesh ties turn icy as  ​Sheikh Hasina plans return",
-      "summary": "Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T08:25:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "21r4hg",
-      "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-      "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T07:57:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "dtmkq5",
-      "title": "Kenya: Ebola outbreak over, says Health Ministry",
-      "summary": "The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.",
-      "category": "health",
-      "source": "dw",
-      "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T06:32:00.000Z",
-      "sample": false
-    }
-  ],
-  "weekly": [
     {
       "id": "h2ci95",
       "title": "Christmas comes early for Spain's El Gordo lottery winners",
@@ -488,50 +499,6 @@
       "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-17T14:54:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "u1jske",
-      "title": "Is China's AI boom starting to show signs of being a bubble?",
-      "summary": "China is pouring billions into an AI build-out that isn't paying off while bracing for a possible US bust. Can China's low-cost AI strategy survive?",
-      "category": "technology",
-      "source": "dw",
-      "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T11:07:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "hsg36d",
-      "title": "MLS Final: Müller's Whitecaps fight for more than a title",
-      "summary": "A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Thomas Müller helped the Whitecaps win the title in 2026. But winning might do little to ease the pain their fans may soon feel.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T09:55:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "s8d98a",
-      "title": "Why your parking spot could soon cost more in Germany",
-      "summary": "Car owners in German cities can essentially \"rent\" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/why-your-parking-spot-could-soon-cost-more-in-germany/a-80242520?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T08:25:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "xwedxt",
-      "title": "Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others",
-      "summary": "Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-17T08:19:00.000Z",
       "sample": false
     }
   ],
