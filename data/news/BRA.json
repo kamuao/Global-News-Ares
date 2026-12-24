@@ -2,7 +2,7 @@
   "id": "BRA",
   "name": "Brazil",
   "sample": false,
-  "updatedAt": "2026-12-23T22:42:54.133Z",
+  "updatedAt": "2026-12-24T05:33:12.242Z",
   "daily": [
     {
       "id": "o2a098",
@@ -36,7 +36,9 @@
       "image": null,
       "publishedAt": "2026-12-23T14:59:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "qcq4qq",
       "title": "El Ni�o Forces Manatee Rescues in Central Amazon, Where 66% of Lakes Have Shrunk by Half",
@@ -47,9 +49,7 @@
       "image": null,
       "publishedAt": "2026-12-23T02:39:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "8ap1u",
       "title": "Rio de Janeiro Has the Most Beaches with Very Poor Water Quality; Ipanema and Leblon Worsen",
