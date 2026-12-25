@@ -2,8 +2,74 @@
   "id": "AUS",
   "name": "Australia",
   "sample": false,
-  "updatedAt": "2026-12-25T05:19:59.868Z",
+  "updatedAt": "2026-12-25T13:23:34.113Z",
   "daily": [
+    {
+      "id": "bnkr4v",
+      "title": "Outback WA town evacuated as bushfire rips through farmland",
+      "summary": "More than one hundred residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.",
+      "category": "politics",
+      "source": "abc-au",
+      "url": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
+      "image": null,
+      "publishedAt": "2026-12-25T13:12:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "m1mjgd",
+      "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+      "summary": "Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.",
+      "category": "military",
+      "source": "abc-au",
+      "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+      "image": null,
+      "publishedAt": "2026-12-25T13:06:13.000Z",
+      "sample": false
+    },
+    {
+      "id": "jrbqjw",
+      "title": "A day of contrasts: how Australians marked Christmas across the country",
+      "summary": "From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.",
+      "category": "politics",
+      "source": "abc-au",
+      "url": "https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556",
+      "image": null,
+      "publishedAt": "2026-12-25T08:21:40.000Z",
+      "sample": false
+    },
+    {
+      "id": "t5lvf1",
+      "title": "Power outages, flood rescues in wild Chistmas Day weather for NSW",
+      "summary": "Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.",
+      "category": "military",
+      "source": "abc-au",
+      "url": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796",
+      "image": null,
+      "publishedAt": "2026-12-25T07:24:30.000Z",
+      "sample": false
+    },
+    {
+      "id": "mwfo8c",
+      "title": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+      "summary": "Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.",
+      "category": "military",
+      "source": "abc-au",
+      "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+      "image": null,
+      "publishedAt": "2026-12-25T06:14:39.000Z",
+      "sample": false
+    },
+    {
+      "id": "1oycdu",
+      "title": "Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town",
+      "summary": "Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.",
+      "category": "health",
+      "source": "abc-au",
+      "url": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642",
+      "image": null,
+      "publishedAt": "2026-12-25T05:47:37.000Z",
+      "sample": false
+    },
     {
       "id": "f2o2o9",
       "title": "Man drowns at Phillip Island in Christmas Day tragedy",
@@ -105,7 +171,7 @@
     },
     {
       "id": "hyr7np",
-      "title": "Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters",
+      "title": "Christmas Day brings mixed bag of weather across Australia",
       "summary": "Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country",
       "category": "politics",
       "source": "abc-au",
@@ -211,72 +277,6 @@
       "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
       "image": null,
       "publishedAt": "2026-12-24T18:59:20.000Z",
-      "sample": false
-    },
-    {
-      "id": "xf4eby",
-      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-      "summary": "Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.",
-      "category": "military",
-      "source": "abc-au",
-      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-      "image": null,
-      "publishedAt": "2026-12-24T18:55:23.000Z",
-      "sample": false
-    },
-    {
-      "id": "6vvqwo",
-      "title": "What keeps It’s a Wonderful Life sparkling, 80 years on?",
-      "summary": "Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.",
-      "category": "politics",
-      "source": "abc-au",
-      "url": "https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418",
-      "image": null,
-      "publishedAt": "2026-12-24T18:30:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "knfgw3",
-      "title": "My friendships in the water spilled into everyday life",
-      "summary": "Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.",
-      "category": "politics",
-      "source": "abc-au",
-      "url": "https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652",
-      "image": null,
-      "publishedAt": "2026-12-24T18:30:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "p5jm27",
-      "title": "Rural communities fear 'flying blind' after mobile failures during fires",
-      "summary": "As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.",
-      "category": "politics",
-      "source": "abc-au",
-      "url": "https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354",
-      "image": null,
-      "publishedAt": "2026-12-24T18:30:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "vu9x75",
-      "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
-      "summary": "Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.",
-      "category": "politics",
-      "source": "abc-au",
-      "url": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
-      "image": null,
-      "publishedAt": "2026-12-24T18:30:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "rm71es",
-      "title": "Delays, cancellations and near-misses highlight pressures on air traffic controllers",
-      "summary": "A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.",
-      "category": "politics",
-      "source": "abc-au",
-      "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352",
-      "image": null,
-      "publishedAt": "2026-12-24T18:30:00.000Z",
       "sample": false
     }
   ],

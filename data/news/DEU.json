@@ -2,8 +2,63 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-25T05:19:56.342Z",
+  "updatedAt": "2026-12-25T13:23:30.910Z",
   "daily": [
+    {
+      "id": "9lqlj0",
+      "title": "Iran: Victims without justice one year after protests",
+      "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
+      "category": "society",
+      "source": "dw",
+      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T13:20:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "wjzd1a",
+      "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+      "summary": "The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T12:30:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "ibvh6n",
+      "title": "Sydney records coldest Christmas in 14 years",
+      "summary": "Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T11:05:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "hm5n8m",
+      "title": "Georgia's surrogacy industry is booming, but at what cost?",
+      "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T10:51:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "j5xo4r",
+      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+      "summary": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T10:03:00.000Z",
+      "sample": false
+    },
     {
       "id": "vv2o0y",
       "title": "Trump doesn't rule out US military action against Cuba",
@@ -38,17 +93,6 @@
       "sample": false
     },
     {
-      "id": "gmwmnf",
-      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-      "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-24T18:59:00.000Z",
-      "sample": false
-    },
-    {
       "id": "fqd6gp",
       "title": "Why the AfD wants to unravel the COVID debate again",
       "summary": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.",
@@ -69,7 +113,9 @@
       "image": null,
       "publishedAt": "2026-12-24T15:06:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "eps5ga",
       "title": "India and Pakistan close 2026 with old rows, new accusations",
@@ -137,29 +183,27 @@
       "sample": false
     },
     {
-      "id": "3ati05",
-      "title": "India news: Dense fog descends over New Delhi",
-      "summary": "Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.",
+      "id": "mkd56m",
+      "title": "India news: Indian sailors missing after attack off Oman",
+      "summary": "A search was still underway for two Indian sailors missing after their oil tanker came under attack near Oman. DW has the latest.",
       "category": "politics",
       "source": "dw",
-      "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-24T08:36:00.000Z",
       "sample": false
     },
     {
-      "id": "5lxola",
-      "title": "Germany news: Women shoulder more work over Christmas holiday",
-      "summary": "Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.",
+      "id": "oew4h0",
+      "title": "Germany news: Christmas marked around the country",
+      "summary": "From decorating Christmas trees to swimming in icy water, many Germans are enjoying their holiday break. Some cities organized dinners for the country's homeless too.",
       "category": "politics",
       "source": "dw",
-      "url": "https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/germany-news-christmas-marked-around-the-country/live-80290454?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-24T08:19:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "wdrb7u",
       "title": "US, China extend trade truce by six months amid AI chip tensions",
@@ -194,17 +238,6 @@
       "sample": false
     },
     {
-      "id": "aazyr4",
-      "title": "El Nino fueled mudslides kill dozens in Peru",
-      "summary": "Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T20:33:00.000Z",
-      "sample": false
-    },
-    {
       "id": "rw5c4y",
       "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
       "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals are feasible, but challenging them in court could be a problem.",
@@ -213,17 +246,6 @@
       "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-23T19:18:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "bv8uqc",
-      "title": "Spain to boycott Eurovision for second year in a row",
-      "summary": "Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T17:27:00.000Z",
       "sample": false
     },
     {
@@ -455,17 +477,6 @@
       "url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-18T14:59:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "8679ht",
-      "title": "Are Serbia and the EU turning a new page?",
-      "summary": "The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-18T11:03:00.000Z",
       "sample": false
     }
   ],
