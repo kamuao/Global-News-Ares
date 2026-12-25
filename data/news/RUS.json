@@ -2,8 +2,140 @@
   "id": "RUS",
   "name": "Russia",
   "sample": false,
-  "updatedAt": "2026-12-24T22:37:21.241Z",
+  "updatedAt": "2026-12-25T05:19:57.677Z",
   "daily": [
+    {
+      "id": "h3xzua",
+      "title": "Roscosmos proposes selecting, training cosmonaut from Turkmenistan",
+      "summary": "A spaceflight by a cosmonaut from Turkmenistan would help strengthen the nation’s standing on the global space stage, CEO Dmitry Bakanov said",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/science/2240973",
+      "image": null,
+      "publishedAt": "2026-12-25T04:58:44.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku4a",
+      "title": "Tehran supports Russia’s initiative to act as mediator in Persian Gulf — envoy",
+      "summary": "Mir Masoud Hosseinian added that Iran shares \"the approaches taken by Russia and China to our region\"",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2240971",
+      "image": null,
+      "publishedAt": "2026-12-25T04:30:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "rq28oi",
+      "title": "Europe will not like Kaliningrad’s response in event of threat — governor",
+      "summary": "Alexey Besprozvannykh pledged an immediate response to aggression",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/politics/2240969",
+      "image": null,
+      "publishedAt": "2026-12-25T04:24:54.000Z",
+      "sample": false
+    },
+    {
+      "id": "tcf85l",
+      "title": "One of oldest department stores in Paris closing down due to bankruptcy",
+      "summary": "BHV Marais opened in 1856",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/economy/2240963",
+      "image": null,
+      "publishedAt": "2026-12-25T03:53:02.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku3f",
+      "title": "Rodriguez announces growth in Venezuela’s economy in Christmas greeting",
+      "summary": "The country’s authorized president added that the economy is expected to double in size in the next five years",
+      "category": "economy",
+      "source": "tass",
+      "url": "https://tass.com/world/2240961",
+      "image": null,
+      "publishedAt": "2026-12-25T03:35:28.000Z",
+      "sample": false
+    },
+    {
+      "id": "tcf84u",
+      "title": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy",
+      "summary": "Spokesperson Liu Chang said that the legislation, which may be adopted, \"is a serious departure from the common understanding between the two presidents\" and earlier agreements attained during China-US consultations",
+      "category": "technology",
+      "source": "tass",
+      "url": "https://tass.com/economy/2240957",
+      "image": null,
+      "publishedAt": "2026-12-25T03:11:11.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku2k",
+      "title": "Brazil to develop its own processing of rare-earth metals — Lula da Silva",
+      "summary": "According to the Brazilian president, the country will manufacture \"products with high added value: smartphones, computers, and batteries for electric vehicles\"",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2240951",
+      "image": null,
+      "publishedAt": "2026-12-25T01:46:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku1x",
+      "title": "Trump says US to decide in coming weeks whether military action in Cuba necessary",
+      "summary": "The US president responded \"I don’t know\" when asked whether Cuban leadership could change due to US military involvement",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2240949",
+      "image": null,
+      "publishedAt": "2026-12-25T01:17:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku1v",
+      "title": "US to sell Patriot interceptors to NATO countries for transferring them to Ukraine — Trump",
+      "summary": "The US president emphasized that the conflict \"should end\"",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2240947",
+      "image": null,
+      "publishedAt": "2026-12-25T00:55:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "rq28lx",
+      "title": "Burnham will not change London’s line of confrontation with Russia — expert",
+      "summary": "The softening of rhetoric is accompanied by record-high military budgets and the strengthening of the UK’s military alliances directed against Russia, Yelena Ananyeva, head of the UK Studies Center at the Russian Academy of Sciences’ Institute of Europe, said",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/politics/2240939",
+      "image": null,
+      "publishedAt": "2026-12-25T00:06:43.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku10",
+      "title": "Musk says Ukraine intentionally violated terms of Starlink use",
+      "summary": "The SpaceX head made this statement in response to a post by US Representative Jimmy Panetta, in which the latter criticized restrictions placed on Starlink’s operation in Ukraine",
+      "category": "politics",
+      "source": "tass",
+      "url": "https://tass.com/world/2240937",
+      "image": null,
+      "publishedAt": "2026-12-24T23:45:35.000Z",
+      "sample": false
+    },
+    {
+      "id": "m3ku0y",
+      "title": "Trump expresses hope ceasefire between Russia, Ukraine to be observed",
+      "summary": "The US president said he had held phone conversations with Vladimir Zelensky and Vladimir Putin, though he did not specify when his conversation with the Russian leader took place",
+      "category": "military",
+      "source": "tass",
+      "url": "https://tass.com/world/2240935",
+      "image": null,
+      "publishedAt": "2026-12-24T23:05:24.000Z",
+      "sample": false
+    },
     {
       "id": "h3xzxs",
       "title": "China launches three Yaogan-51 remote sensing satellites",
@@ -1006,28 +1138,6 @@
       "sample": false
     },
     {
-      "id": "rq25n3",
-      "title": "Kiev’s truce violations, search for new UN chief: new Kremlin briefing",
-      "summary": "Russia takes its commitments under the three announced truces very seriously, Dmitry Peskov emphasized",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2240537",
-      "image": null,
-      "publishedAt": "2026-12-24T11:16:41.000Z",
-      "sample": false
-    },
-    {
-      "id": "rq25mx",
-      "title": "Hard to say where Ukrainian drones might land, Kremlin spokesman says",
-      "summary": "Dmitry Peskov refrained from making comments until an investigation was carried out",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2240531",
-      "image": null,
-      "publishedAt": "2026-12-24T11:10:12.000Z",
-      "sample": false
-    },
-    {
       "id": "qcuhn6",
       "title": "Russia’s 2026 in Photos",
       "summary": "From the fourth anniversary of the start of Moscow’s full-scale invasion of Ukraine to images of fuel tanks exploding in Moscow, to Novaya Gazeta closing its doors and beyond, 2026 was another consequential year for Russia.",
@@ -1036,116 +1146,6 @@
       "url": "https://www.themoscowtimes.com/2026/12/24/russias-2026-in-photos-a812388",
       "image": "https://static.themoscowtimes.com/image/og/82/afp-20260106-89rl7ck-v1-midres-russiatraditionholidaychristm-2cbf1c00.jpg",
       "publishedAt": "2026-12-24T11:05:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "m3kr1d",
-      "title": "Some US official question success of potential Cuba operation — WSJ",
-      "summary": "There is \"deep skepticism\" among US President Donald Trump’s top military and civilian advisers over whether military action would deliver the decisive win the US leader is seeking",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/world/2240527",
-      "image": null,
-      "publishedAt": "2026-12-24T11:04:08.000Z",
-      "sample": false
-    },
-    {
-      "id": "m3kr1f",
-      "title": "Finland believes drone shot down over its territory was Ukrainian — newspaper",
-      "summary": "According to the source, the investigation into the incident is still in its initial stages",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/world/2240529",
-      "image": null,
-      "publishedAt": "2026-12-24T11:03:54.000Z",
-      "sample": false
-    },
-    {
-      "id": "tcf53f",
-      "title": "Russian banking sector’s net profit rises by 18.3% in November — Central Bank",
-      "summary": "The sector’s net profit amounted to 369 bln rubles in November, while banks earned 4.3 trillion rubles since the beginning of the year",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2240525",
-      "image": null,
-      "publishedAt": "2026-12-24T11:02:42.000Z",
-      "sample": false
-    },
-    {
-      "id": "tcf51r",
-      "title": "Bank of Russia purchases yuan worth 7.4 bln rubles with settlement on December 23",
-      "summary": "The volume of foreign currency purchases on the domestic market with settlement on December 22 also amounted to 7.4 bln rubles",
-      "category": "economy",
-      "source": "tass",
-      "url": "https://tass.com/economy/2240507",
-      "image": null,
-      "publishedAt": "2026-12-24T10:29:33.000Z",
-      "sample": false
-    },
-    {
-      "id": "9cdo3a",
-      "title": "Possible to compete against table tennis players from Asian countries — Russia’s champ",
-      "summary": "Elizabet Abraamyan opined that the entire training system should be changed in order to achieve that",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/sports/2240501",
-      "image": null,
-      "publishedAt": "2026-12-24T10:26:28.000Z",
-      "sample": false
-    },
-    {
-      "id": "rq251g",
-      "title": "Kremlin highlights Russia’s responsible approach to observing holiday ceasefires",
-      "summary": "The Russian Defense Ministry said that the intensity of Ukrainian army fire and military operations had declined along the entire frontline since the start of the Western Christmas ceasefire",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2240493",
-      "image": null,
-      "publishedAt": "2026-12-24T10:25:59.000Z",
-      "sample": false
-    },
-    {
-      "id": "m3kqgp",
-      "title": "Polish foreign minister questions need for US military base in Poland — newspaper",
-      "summary": "Radoslaw Sikorski argued that the project would cost $40 billion, which Poland could instead invest in strengthening its own military capabilities and buying equipment from European Union countries",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/world/2240497",
-      "image": null,
-      "publishedAt": "2026-12-24T10:25:41.000Z",
-      "sample": false
-    },
-    {
-      "id": "vswoax",
-      "title": "West would like to 'snatch' Kaliningrad, for Russia this is unacceptable — filmmaker",
-      "summary": "According to Karen Shakhnazarov, the current situation surrounding the region requires Russia to \"stand firm on its principles\"",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/society/2240491",
-      "image": null,
-      "publishedAt": "2026-12-24T10:23:57.000Z",
-      "sample": false
-    },
-    {
-      "id": "rq250p",
-      "title": "Ukrainians in 'European Legion' to be exploited for EU’s interests — MP",
-      "summary": "Europeans treat the Ukrainian military with utter cynicism, Chairman of the Crimean Parliament Vladimir Konstantinov said",
-      "category": "military",
-      "source": "tass",
-      "url": "https://tass.com/politics/2240487",
-      "image": null,
-      "publishedAt": "2026-12-24T10:17:01.000Z",
-      "sample": false
-    },
-    {
-      "id": "rq250l",
-      "title": "Putin updates presidium of Russia’s State Council ahead of meeting",
-      "summary": "The president added to the council’s presidium Kaliningrad Region Governor Alexey Besprozvannykh and removed former Primorsky Region Governor Oleg Kozhemyako and former Murmansk Region Governor Andrey Chibis",
-      "category": "politics",
-      "source": "tass",
-      "url": "https://tass.com/politics/2240483",
-      "image": null,
-      "publishedAt": "2026-12-24T10:14:32.000Z",
       "sample": false
     },
     {

@@ -2,8 +2,217 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-12-24T22:37:22.417Z",
+  "updatedAt": "2026-12-25T05:19:58.735Z",
   "daily": [
+    {
+      "id": "u2hy8j",
+      "title": "An owl’s guide to navigating U.S.–China coexistence",
+      "summary": "What the China debate needs are not binary hawks and doves, but owls, who see the challenges clearly and flex their talons judiciously.",
+      "category": "health",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/25/world/us-china-coexistence/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/thumbs/400x400/578445.jpg",
+      "publishedAt": "2026-12-25T04:22:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "gs3j95",
+      "title": "Cabinet approves record ¥151.7 trillion budget",
+      "summary": "The total for fiscal 2027 is up 24% from this year as inflation and changes in the budget process helped inflate the number.",
+      "category": "economy",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/fiscal-2027-draft-budget/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581107.jpg",
+      "publishedAt": "2026-12-25T04:19:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "5xlkl5",
+      "title": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause",
+      "summary": "SoftBank is putting on hold a plan to list its unit, SB Energy, which is spearheading the development.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581091.jpg",
+      "publishedAt": "2026-12-25T03:59:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "k5u5mu",
+      "title": "Japan-U.S. talks begin on Futenma base site’s return date",
+      "summary": "The development came after Okinawa's governor requested the government to clarify the timeline for the return of the site and restore promotion funds.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/futenma-base-return-talks-start/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581057.jpg",
+      "publishedAt": "2026-12-25T03:19:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "hvq3kv",
+      "title": "From hot spring mist to yoga, Tokyo offices are mixing wellness with work",
+      "summary": "The measures come as businesses are increasingly prioritizing employee health to boost productivity.",
+      "category": "health",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581062.jpg",
+      "publishedAt": "2026-12-25T02:40:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "p4cu12",
+      "title": "Hiroshima Mayor Kazumi Matsui will not seek fifth term",
+      "summary": "The mayor, who is receiving treatment after being found to have a brain tumor, is believed to have decided to prioritize his health.",
+      "category": "health",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/hiroshima-mayor-matsui-forgo-fifth-term/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581069.jpg",
+      "publishedAt": "2026-12-25T02:33:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "cevad5",
+      "title": "Lost for words? Not in Japan’s AI age, you’re not.",
+      "summary": "From fears of job losses to digital fatigue, new vocabulary captures Japan's evolving relationship with artificial intelligence.",
+      "category": "technology",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/life/2026/12/25/language/japanese-ai-vocabulary-buzzwords/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/580619.jpg",
+      "publishedAt": "2026-12-25T02:30:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "cg9z74",
+      "title": "Tokyo inflation exceeds 3%, keeping BOJ on track for hikes",
+      "summary": "The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.",
+      "category": "economy",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581063.jpg",
+      "publishedAt": "2026-12-25T02:08:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "xw384z",
+      "title": "Toyama officials referred to prosecutors over falsified population data",
+      "summary": "21 people, including the head of the city's planning and coordination division, are suspected of falsifying population data for the 2025 census.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/toyama-city-padding-population/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581077.jpg",
+      "publishedAt": "2026-12-25T02:07:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "q8dpxx",
+      "title": "Russia bars 16 executives of Japanese companies over Ukraine support",
+      "summary": "The entry bans are seen as retaliation for Japan's sanctions against Moscow, with the targets including the CEO of Terra Drone.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/russia-entry-bans-japanese-executives/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581056.jpg",
+      "publishedAt": "2026-12-25T01:44:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "qe99ik",
+      "title": "Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco",
+      "summary": "The British company said a Christmas Eve \"put up or shut up\" deadline for a firm offer was extended to Jan. 15, to allow time for a deal to be struck.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581074.jpg",
+      "publishedAt": "2026-12-25T01:39:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "rjl1o9",
+      "title": "Record 1,432 cases of elderly abuse logged at care facilities",
+      "summary": "The welfare ministry attributed the result to the spread of abuse prevention measures and increases in the number of consultations and reports.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/elderly-abuse-cases-record-care-facilities/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581066.jpg",
+      "publishedAt": "2026-12-25T01:21:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "q5aqnp",
+      "title": "Liverpool coach Andoni Iraola searching for more consistency in first season",
+      "summary": "The Merseysiders are fourth in the Premier League standings, just two points adrift of second-place Manchester City.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/25/soccer/liverpool-adoni-iraola-consistency/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581072.jpg",
+      "publishedAt": "2026-12-25T01:17:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "9wvf13",
+      "title": "LeBron James divests in youth league to preserve relationship with Nike",
+      "summary": "Nike said on Thursday James had already divested his interest in the league and would remain a lifetime endorser.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/25/basketball/nba/lebron-james-nike-deal/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581059.jpg",
+      "publishedAt": "2026-12-25T01:04:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "oy63xr",
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "summary": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+      "category": "technology",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581050.jpg",
+      "publishedAt": "2026-12-25T01:02:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "gbjvxf",
+      "title": "Trump says Rubio speaking to Cuba, describes country as in ‘a very weakened state’",
+      "summary": "Cubans have been on edge about the possibility of impending U.S. military action against the island.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/trump-cuba-weakened-state/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581055.jpg",
+      "publishedAt": "2026-12-25T00:46:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "pmb2mk",
+      "title": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
+      "summary": "Conflict in the Middle East has discouraged tourists from visiting the Palestinian town venerated as the birthplace of Jesus Christ.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581052.jpg",
+      "publishedAt": "2026-12-25T00:37:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "h669iy",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "summary": "Ukrainian President Volodymyr Zelenskyy has said most of the battlefield remains \"calm\" but a number of civilians have died in Russian attacks.",
+      "category": "economy",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581051.jpg",
+      "publishedAt": "2026-12-25T00:32:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "w78wu8",
+      "title": "The brief, bright promise of Taisho Japan",
+      "summary": "A century ago, on Christmas Day 1926, Japan's exuberant experiment in freedom and modernity came to an end.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580878.jpg",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "sample": false
+    },
     {
       "id": "yas9g9",
       "title": "Toyota car sales fall for tenth month as China slump worsens",
@@ -91,7 +300,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580922.jpg",
       "publishedAt": "2026-12-24T05:56:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "9w9m6e",
       "title": "The Bank of Japan is now among the ranks of the normies",
@@ -124,217 +335,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580903.jpg",
       "publishedAt": "2026-12-24T03:38:00.000Z",
       "sample": false
-    },
-    {
-      "id": "xfl2zw",
-      "title": "Japan moves to curb shareholder rights amid activist concerns",
-      "summary": "The revisions would eliminate a provision allowing investors with at least 300 voting rights to submit shareholder proposals.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/japan-shareholder-rights-curb/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580876.jpg",
-      "publishedAt": "2026-12-24T03:21:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "4fthws",
-      "title": "Cuba’s limited military still likely to resist in the event of a U.S. invasion",
-      "summary": "While the force may be diminished, in a nation barely able to keep its lights on, that doesn't mean conquest would be easy.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580866.jpg",
-      "publishedAt": "2026-12-24T03:11:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "dh90wy",
-      "title": "Rushed bid and power struggles hinder France’s preparation for 2030 Winter Games",
-      "summary": "At the heart of the turmoil, sources say, lies a bid hurriedly assembled after the IOC identified an opportunity to secure the 2030 Games.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/olympics/2026/12/24/2030-olympics-bid-issues/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580863.jpg",
-      "publishedAt": "2026-12-24T03:01:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "u8knfw",
-      "title": "Hong Kong democracy activists get top court approval to appeal convictions",
-      "summary": "The 11 were among 45 opposition figures jailed in 2024 for organizing an unofficial primary election that authorities labeled a subversive plot.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580920.jpg",
-      "publishedAt": "2026-12-24T02:56:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "lc9xgg",
-      "title": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
-      "summary": "Authorities have not given a cause for the explosion that devastated the town near Belgrade, killed at least 20 people and injured 1,800.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580858.jpg",
-      "publishedAt": "2026-12-24T02:39:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "7vx1e5",
-      "title": "Seven & I scoping out multiple U.S. acquisition targets, CEO says",
-      "summary": "The acquisition push comes as Seven & I seeks to revive its U.S. business ahead of a potential listing of the unit.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/companies/seven-i-ceo-us-acquisition/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580855.jpg",
-      "publishedAt": "2026-12-24T02:32:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "47lb5w",
-      "title": "China party expels former Chongqing mayor, citing graft and ‘political’ books",
-      "summary": "A yearslong anti-graft campaign has ensnared millions within China's vast bureaucracy and has seen hundreds of top officials purged.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580856.jpg",
-      "publishedAt": "2026-12-24T02:24:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "4ozyil",
-      "title": "Rams and Seahawks eye playoffs in crucial Christmas Day showdown",
-      "summary": "The Rams are coming off a 30-23 victory against the Dallas Cowboys, while the Seahawks have won three straight games.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/24/more-sports/seahawks-rams-christmas-day/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580872.jpg",
-      "publishedAt": "2026-12-24T02:23:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "txoz15",
-      "title": "What are you doing for New Year’s? We have a few ideas.",
-      "summary": "Our weekly events newsletter, The Filter, has got you covered for things to do on New Year's Eve.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/24/new-years-eve-events-tokyo-the-filter/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580762.jpg",
-      "publishedAt": "2026-12-24T02:20:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "mvi7mg",
-      "title": "Meta smart glasses may face Dutch ban amid privacy backlash",
-      "summary": "Digital rights groups are concerned the devices could be used to secretly film women or children and collect bystanders' data.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580857.jpg",
-      "publishedAt": "2026-12-24T02:14:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "zighm6",
-      "title": "Challenging road lies ahead for Japan’s new ambassador to Russia",
-      "summary": "Hideki Uyama, the new Japanese ambassador to Russia, has inherited a laundry list of diplomatic grievances.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/new-japan-ambassador-russia/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580860.jpg",
-      "publishedAt": "2026-12-24T02:11:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "lmc09s",
-      "title": "Toyota and Nissan set to begin hybrid system supply talks",
-      "summary": "They will also discuss the possibility of Toyota taking a stake in Nissan, sources said Wednesday.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/companies/toyota-nissan-tieup-talks/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580833.jpg",
-      "publishedAt": "2026-12-24T01:58:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ya726x",
-      "title": "Takaichi’s record budget allays bond fears while risks remain",
-      "summary": "The budget blueprint suggests Takaichi is paying heed to investor concerns as she pursues what she calls \"responsible and proactive finances.\"",
-      "category": "economy",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580838.jpg",
-      "publishedAt": "2026-12-24T01:34:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "8ec3yz",
-      "title": "U.S. and China agree to extend trade truce by another six months",
-      "summary": "The move marks a fresh attempt at detente between the world's two largest economies on trade.",
-      "category": "economy",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580832.jpg",
-      "publishedAt": "2026-12-24T01:31:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "wqvrab",
-      "title": "The future of the AI race is far from written",
-      "summary": "Every technological revolution is like a horse, but if you keep your hands on the reins, it will take you wherever you want to go.",
-      "category": "technology",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/24/world/ai-race-future/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/thumbs/400x400/578439.jpg",
-      "publishedAt": "2026-12-24T01:29:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "nuhhrg",
-      "title": "Is Democratic socialism ‘un-American’? Not by a long shot.",
-      "summary": "Democratic socialism is not an imported ideology but a political tradition deeply embedded in American history.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/24/world/american-democratic-socialism/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580810.jpg",
-      "publishedAt": "2026-12-24T01:25:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "y0v3ae",
-      "title": "Yen watchers split on prospect for currency rebound in 2027",
-      "summary": "Polling shows a lack of consensus on whether higher Japanese interest rates will outweigh U.S. capital outflows and tighter monetary policy.",
-      "category": "economy",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580836.jpg",
-      "publishedAt": "2026-12-24T01:19:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "c82nrt",
-      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-      "summary": "The meeting at Trump's Mar-a-Lago estate in Florida has opened a new chapter in relations between the allies.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580828.jpg",
-      "publishedAt": "2026-12-24T01:15:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "1nojtw",
-      "title": "Finland shoots down suspect drone or missile in its airspace",
-      "summary": "It marks a highly unusual occurrence in Finland, which hasn't carried out a similar interception since the Lapland War of 1944-1945.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580830.jpg",
-      "publishedAt": "2026-12-24T01:02:00.000Z",
-      "sample": false
     }
   ],
-  "weekly": [],
   "developing": []
 }

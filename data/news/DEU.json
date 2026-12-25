@@ -2,8 +2,30 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-24T22:37:20.179Z",
+  "updatedAt": "2026-12-25T05:19:56.342Z",
   "daily": [
+    {
+      "id": "vv2o0y",
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T04:29:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "yaywyy",
+      "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "summary": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-25T00:37:00.000Z",
+      "sample": false
+    },
     {
       "id": "axl11t",
       "title": "Storms spark US holiday travel chaos",
@@ -135,7 +157,9 @@
       "image": null,
       "publishedAt": "2026-12-24T08:19:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "wdrb7u",
       "title": "US, China extend trade truce by six months amid AI chip tensions",
@@ -168,9 +192,7 @@
       "image": null,
       "publishedAt": "2026-12-23T23:04:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "aazyr4",
       "title": "El Nino fueled mudslides kill dozens in Peru",
@@ -202,28 +224,6 @@
       "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-23T17:27:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "fv3bkv",
-      "title": "Myanmar military announces Christmas ceasefire",
-      "summary": "The military-backed leader of the Buddhist-majority country said the truce would not include actions of \"self-defense.\" Factions fighting the military have yet to declare their position on the ceasefire.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T15:46:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "igrm40",
-      "title": "Pakistan's mineral ambitions hampered by division, violence",
-      "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
-      "category": "economy",
-      "source": "dw",
-      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-23T14:15:00.000Z",
       "sample": false
     },
     {
