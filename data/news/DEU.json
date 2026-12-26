@@ -2,8 +2,30 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-25T22:38:09.745Z",
+  "updatedAt": "2026-12-26T05:16:57.978Z",
   "daily": [
+    {
+      "id": "wbkyw6",
+      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+      "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-26T04:56:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "husggi",
+      "title": "Ecuador floods and landslides kill at least 17",
+      "summary": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.",
+      "category": "environment",
+      "source": "dw",
+      "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-26T03:09:00.000Z",
+      "sample": false
+    },
     {
       "id": "nfp2vk",
       "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
@@ -117,14 +139,16 @@
     {
       "id": "t06cm1",
       "title": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
-      "summary": "The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period. DW has more.",
+      "summary": "The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period.",
       "category": "military",
       "source": "dw",
       "url": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-25T10:03:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "vv2o0y",
       "title": "Trump doesn't rule out US military action against Cuba",
@@ -146,9 +170,7 @@
       "image": null,
       "publishedAt": "2026-12-25T00:37:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "axl11t",
       "title": "Storms spark US holiday travel chaos",
@@ -202,28 +224,6 @@
       "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-24T12:55:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "dhbmle",
-      "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-      "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-24T12:52:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "am4yr2",
-      "title": "Why are Iran's top universities slipping in the rankings?",
-      "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-24T12:47:00.000Z",
       "sample": false
     },
     {
