@@ -2,8 +2,19 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2026-12-26T05:17:00.428Z",
+  "updatedAt": "2026-12-26T12:42:09.997Z",
   "daily": [
+    {
+      "id": "ab24qe",
+      "title": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
+      "summary": "The average bonus rose for the fifth straight year, reaching its highest level since comparable data began in 1981, according to a survey.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/thumbs/400x400/581242.jpg",
+      "publishedAt": "2026-12-26T06:18:00.000Z",
+      "sample": false
+    },
     {
       "id": "d00pih",
       "title": "Japan to require developers to protect rare species",
@@ -168,7 +179,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/thumbs/400x400/579381.jpg",
       "publishedAt": "2026-12-25T23:00:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "qbi0ui",
       "title": "Reporting problems followed GSDF officer’s death, investigation finds",
@@ -278,9 +291,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581070.jpg",
       "publishedAt": "2026-12-25T05:36:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "u8thcv",
       "title": "New National Security Strategy is both more and less than it seems",
@@ -323,17 +334,6 @@
       "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581091.jpg",
       "publishedAt": "2026-12-25T03:59:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "rto5s6",
-      "title": "France is a shrunken nation, not a great one",
-      "summary": "Charles de Gaulle's vision of a powerful, independent France stands in sharp contrast to the country's diminished influence today.",
-      "category": "health",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/25/world/france-shrunken-nation/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/580677.jpg",
-      "publishedAt": "2026-12-25T03:30:00.000Z",
       "sample": false
     }
   ],
