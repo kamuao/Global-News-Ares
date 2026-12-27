@@ -2,39 +2,259 @@
   "id": "FRA",
   "name": "France",
   "sample": false,
-  "updatedAt": "2026-12-26T12:42:07.868Z",
+  "updatedAt": "2026-12-27T05:02:56.529Z",
   "daily": [
     {
+      "id": "5putxe",
+      "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
+      "summary": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décembre.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+      "image": "https://img.lemde.fr/2026/12/26/666/0/3989/1994/644/322/60/0/6b68177_ftp-1-0r7ul4fl9xwm-7597f9eee5024ae9851469d3a41a44a1-1-cc16f7e3056f4d1daae0fb0fd3bf107e.jpg",
+      "publishedAt": "2026-12-27T03:39:22.000Z",
+      "sample": false
+    },
+    {
+      "id": "crvwlp",
+      "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+      "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+      "image": "https://img.lemde.fr/2026/12/26/922/0/5532/2766/644/322/60/0/47f08d2_ftp-1-a2z53q3jqh86-d68636c13b934f8896ea8bc4531503a1-0-685037608ae94b36b17f93a9608075cb.jpg",
+      "publishedAt": "2026-12-26T23:45:21.000Z",
+      "sample": false
+    },
+    {
+      "id": "hneete",
+      "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
+      "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+      "image": "https://img.lemde.fr/2026/12/26/426/0/3777/1888/644/322/60/0/4b780db_ftp-1-mwrqjdjathnd-afp-e3fb4ct.jpg",
+      "publishedAt": "2026-12-26T21:50:27.000Z",
+      "sample": false
+    },
+    {
+      "id": "d4kt80",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
+      "publishedAt": "2026-12-26T21:11:33.000Z",
+      "sample": false
+    },
+    {
+      "id": "fvxit8",
+      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are se",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "image": "https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg",
+      "publishedAt": "2026-12-26T19:35:39.000Z",
+      "sample": false
+    },
+    {
+      "id": "r2c47f",
+      "title": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+      "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction essentiellement représentative réside dans la participation.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+      "image": "https://img.lemde.fr/2026/12/25/805/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg",
+      "publishedAt": "2026-12-26T19:31:07.000Z",
+      "sample": false
+    },
+    {
+      "id": "9o78li",
+      "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
+      "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
+      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/c4fec20_upload-1-cc8hw3cy3wzj-frame-1281.jpg",
+      "publishedAt": "2026-12-26T19:25:17.000Z",
+      "sample": false
+    },
+    {
+      "id": "3xeoc9",
+      "title": "Israeli strikes on Gaza kill at least 11, including child",
+      "summary": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+      "category": "health",
+      "source": "france24",
+      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
+      "publishedAt": "2026-12-26T18:17:40.000Z",
+      "sample": false
+    },
+    {
+      "id": "15k8ls",
+      "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+      "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+      "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/314e68c_upload-1-cfgmolza4emd-frame-977.jpg",
+      "publishedAt": "2026-12-26T18:09:50.000Z",
+      "sample": false
+    },
+    {
+      "id": "fr5hg5",
+      "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+      "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
+      "category": "military",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+      "image": "https://img.lemde.fr/2026/12/22/160/0/1920/960/644/322/60/0/81d28d4_upload-1-2c29q2yss7uq-le-racisme-tue-toujours.jpg",
+      "publishedAt": "2026-12-26T18:00:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "3m9cx2",
+      "title": "Rencontre avec Mick Herron, auteur de la saga « Slow Horses » : « Ce qui m’intéresse vraiment, c’est l’échec »",
+      "summary": "Devenu une star avec le succès des séries adaptées de ses romans, le Britannique n’en conserve pas moins une passion pour les ratés, qu’il met de nouveau en scène dans « Les Heures secrètes ».",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/livres/article/2026/12/26/rencontre-avec-mick-herron-auteur-de-la-saga-slow-horses-ce-qui-m-interesse-vraiment-c-est-l-echec_6825518_3260.html",
+      "image": "https://img.lemde.fr/2026/12/22/138/0/533/266/644/322/60/0/cc95b3e_upload-1-ld8xhf70ttn5-bureau-233-bureau233-037278-001.jpg",
+      "publishedAt": "2026-12-26T18:00:01.000Z",
+      "sample": false
+    },
+    {
+      "id": "gjndce",
+      "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en détention provisoire",
+      "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson était toujours en soins intensifs, vendredi soir.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html",
+      "image": "https://img.lemde.fr/2026/12/24/631/0/6000/3000/644/322/60/0/36ddb15_ftp-1-z6ya7dgjd3de-afp-e3db3rm.jpg",
+      "publishedAt": "2026-12-26T17:11:30.000Z",
+      "sample": false
+    },
+    {
+      "id": "tn3gwg",
+      "title": "Serbia to hold presidential election",
+      "summary": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić, the Students List candidate, is campaigning on closer integration with the European",
+      "category": "politics",
+      "source": "france24",
+      "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+      "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
+      "publishedAt": "2026-12-26T17:00:48.000Z",
+      "sample": false
+    },
+    {
+      "id": "up549i",
+      "title": "« Nous assistons à une forme de radicalisation composite, à la carte, où chacun se forge une idéologie ultrapersonnalisée »",
+      "summary": "L’essor, aux côtés de menaces terroristes classiques, de nouvelles trajectoires doit inviter les autorités à adapter la politique de lutte contre la radicalisation, explique Laurence Bindner, spécialiste de la communication des groupes extrémistes violents, dans une tribune au « Monde ».",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/nous-assistons-a-une-forme-de-radicalisation-composite-a-la-carte-ou-chacun-se-forge-une-ideologie-ultrapersonnalisee_6825516_3232.html",
+      "image": "https://img.lemde.fr/2026/02/25/0/0/1500/750/644/322/60/0/d726d2a_upload-1-ml62sdxcd8y6-frame-997.jpg",
+      "publishedAt": "2026-12-26T17:00:08.000Z",
+      "sample": false
+    },
+    {
+      "id": "eawce",
+      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+      "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
+      "publishedAt": "2026-12-26T16:58:49.000Z",
+      "sample": false
+    },
+    {
+      "id": "fg1w86",
+      "title": "Boko Haram attacks kill 56 in Chad",
+      "summary": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite years of joint regional military operat",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+      "image": "https://s.france24.com/media/display/a0432aa2-014b-11f2-b1b2-dda51d11c6f2/w:1024/p:16x9/EN-20261226-160139-160337-CS.jpg",
+      "publishedAt": "2026-12-26T16:56:53.000Z",
+      "sample": false
+    },
+    {
+      "id": "83k0fu",
+      "title": "En Ukraine, à bord du train de nuit Lviv-Krementchouk le soir de Noël : « Je ne souhaite qu’une chose, un ciel sans missiles russes »",
+      "summary": "Le soir du 24 décembre, à la faveur de quarante-huit heures de trêve entre l’Ukraine et la Russie, quelque 500 passagers ont pris place à bord du train reliant Lviv, dans l’Ouest, à Krementchouk, sur les bords du Dniepr. Parmi eux, des déplacés, des retraités, des étudiants et des cheminots racontent un pays épuisé par",
+      "category": "military",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-ukraine-a-bord-du-train-de-nuit-lviv-krementchouk-le-soir-de-noel-je-ne-souhaite-qu-une-chose-un-ciel-sans-missiles-russes-c-est-tout_6825509_3210.html",
+      "image": "https://img.lemde.fr/2026/12/26/1378/0/6427/3213/644/322/60/0/7be831d_upload-1-5zzjjupwrygx-sitararajh-lemonde-25.jpg",
+      "publishedAt": "2026-12-26T16:00:04.000Z",
+      "sample": false
+    },
+    {
+      "id": "kw65gc",
+      "title": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+      "summary": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
+      "image": "https://img.lemde.fr/2026/02/25/63/0/1500/750/644/322/60/0/d30193e_upload-1-ks0q788kaqim-frame-1017.jpg",
+      "publishedAt": "2026-12-26T15:30:04.000Z",
+      "sample": false
+    },
+    {
+      "id": "3dlrmi",
+      "title": "En Russie, Azat Miftakhov, un doctorant condamné par le régime de Poutine, résout des problèmes mathématiques depuis sa prison",
+      "summary": "Après près de huit ans d’emprisonnement pour « hooliganisme », une nouvelle enquête pénale pourrait empêcher la libération de ce mathématicien et militant anarchiste détenu dans le grand Nord russe. A Paris, la communauté mathématique se mobilise et lui soumet des problèmes.",
+      "category": "politics",
+      "source": "le-monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/26/en-russie-azat-miftakhov-un-doctorant-condamne-par-le-regime-de-poutine-resout-des-problemes-mathematiques-depuis-sa-prison_6825505_3210.html",
+      "image": "https://img.lemde.fr/2026/12/25/37/0/1267/633/644/322/60/0/922a493_upload-1-f0gpvzobg7ac-image.png",
+      "publishedAt": "2026-12-26T14:30:09.000Z",
+      "sample": false
+    },
+    {
+      "id": "bb1v19",
+      "title": "Russia restarts strikes across Ukraine",
+      "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The 48-hour truce had raised hopes of a temporary pause in the fighting, with Presid",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+      "image": "https://s.france24.com/media/display/4dba28a4-0136-11f2-8268-dda51d11c6f2/w:1024/p:16x9/EN-20261226-150142-150433-CS.jpg",
+      "publishedAt": "2026-12-26T14:18:37.000Z",
+      "sample": false
+    },
+    {
+      "id": "thc9jr",
+      "title": "South America is grappling with El Niño weather phenomenon",
+      "summary": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while the Paraguay River has reached record levels in the capital, Asunción. But what ex",
+      "category": "politics",
+      "source": "france24",
+      "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+      "image": "https://s.france24.com/media/display/aa93ddc8-0135-11f2-b919-216aed18483f/w:1024/p:16x9/EN-20261226-141249-141431-CS.jpg",
+      "publishedAt": "2026-12-26T14:17:16.000Z",
+      "sample": false
+    },
+    {
+      "id": "vyibt8",
+      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+      "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said.  Ukraine's former ambassador to France and the US in Belgiu",
+      "category": "military",
+      "source": "france24",
+      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+      "image": "https://s.france24.com/media/display/f1a7f87c-0129-11f2-b36e-c96e65c7c051/w:1024/p:16x9/EN-20261226-130133-130746-CS.jpg",
+      "publishedAt": "2026-12-26T12:55:31.000Z",
+      "sample": false
+    },
+    {
       "id": "kg6dm5",
-      "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+      "title": "Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
       "summary": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur.",
       "category": "politics",
       "source": "le-monde",
       "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
       "image": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg",
-      "publishedAt": "2026-12-26T12:06:23.000Z",
-      "sample": false
-    },
-    {
-      "id": "5fhjd3",
-      "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque aérienne russe sur Kiev s’alourdit à un mort et 13 blessés",
-      "summary": "La Russie a frappé Kiev avec des missiles, une heure après la fin de la trêve de Noël, selon le maire de la capitale, Vitali Klitschko, qui affirme que ces bombardements ont coupé l’approvisionnement en eau dans une grande partie de la ville.",
-      "category": "military",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-aerienne-russe-sur-kiev-s-alourdit-a-un-mort-et-13-blesses_6823647_3210.html",
-      "image": "https://img.lemde.fr/2026/12/26/219/0/5305/2652/644/322/60/0/819502f_ftp-1-zs5flj1divuz-afp-e3et29h.jpg",
-      "publishedAt": "2026-12-26T11:49:57.000Z",
-      "sample": false
-    },
-    {
-      "id": "u2nujn",
-      "title": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
-      "summary": "« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus lors d’un déplacement dans l’un des foyers du virus en RDC, où des conflits freinent les soins.",
-      "category": "health",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
-      "image": "https://img.lemde.fr/2026/12/25/321/0/5472/2736/644/322/60/0/1feafba_ftp-1-3fijej4fq0kf-2026-12-25t122207z-132306580-rc2depa1r985-rtrmadp-3-health-ebola-congo-christmas.JPG",
-      "publishedAt": "2026-12-26T11:38:29.000Z",
+      "publishedAt": "2026-12-26T12:06:21.000Z",
       "sample": false
     },
     {
@@ -49,28 +269,6 @@
       "sample": false
     },
     {
-      "id": "up120n",
-      "title": "Jay Duplass, cinéaste de la débrouille, signe son grand retour avec « The Baltimorons. Noël à Baltimore »",
-      "summary": "Le réalisateur américain de 53 ans, révélé au mitan des années 2000 pour les films bricolés à quatre mains avec son frère Mark, reprend la caméra en solo pour son 7ᵉ long-métrage, le premier à sortir en France.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/culture/article/2026/12/26/jay-duplass-cineaste-de-la-debrouille-signe-son-grand-retour-avec-the-baltimorons-noel-a-baltimore_6825493_3246.html",
-      "image": "https://img.lemde.fr/2026/12/16/313/0/3148/1574/644/322/60/0/86b7da3_upload-1-f8zlhwxffarq-afp-20261024-d4c4497-v1-highres-iplayrockycastwalksredcarpetatamericanfilminsti.jpg",
-      "publishedAt": "2026-12-26T11:00:12.000Z",
-      "sample": false
-    },
-    {
-      "id": "z4e2ai",
-      "title": "Quand des locataires quittent leur logement de peur d’une expulsion et se retrouvent sans solution durable",
-      "summary": "Sous la menace de propriétaires agissant hors de toute procédure judiciaire, des ménages partent volontairement et se replient sur des hébergements provisoires qui peuvent durer, sans que les associations parviennent toujours à les suivre.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/26/quand-des-locataires-quittent-leur-logement-de-peur-d-une-expulsion-et-se-retrouvent-sans-solution-durable_6825492_3224.html",
-      "image": "https://img.lemde.fr/2026/11/23/3659/0/5200/2600/644/322/60/0/137f747_upload-1-e0obulehvrvb-pghe3484.jpg",
-      "publishedAt": "2026-12-26T11:00:10.000Z",
-      "sample": false
-    },
-    {
       "id": "o34sht",
       "title": "US warship spotted off Cuban coast",
       "summary": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard a cruise ship around 12 kilometres from the Cuban coast. President Donald Trump's administration has ",
@@ -79,17 +277,6 @@
       "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
       "image": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg",
       "publishedAt": "2026-12-26T10:48:12.000Z",
-      "sample": false
-    },
-    {
-      "id": "vkljgh",
-      "title": "Quiz de fin d’année : saurez-vous identifier ce que représentent ces cartes et graphiques ?",
-      "summary": "Aux chiffres comme aux images, on peut faire dire ce qu’on veut, dixit la prétendue sagesse populaire. A vous de démêler le vrai du faux parmi nos propositions.",
-      "category": "technology",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/26/quiz-de-fin-d-annee-saurez-vous-identifier-ce-que-representent-ces-cartes-et-graphiques_6825489_4355770.html",
-      "image": "https://img.lemde.fr/2026/12/18/0/0/3249/1624/644/322/60/0/75585d0_upload-1-oiyz1kab1n9h-quiz-graphes-ma.png",
-      "publishedAt": "2026-12-26T10:30:08.000Z",
       "sample": false
     },
     {
@@ -137,17 +324,6 @@
       "sample": false
     },
     {
-      "id": "4e8gib",
-      "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
-      "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
-      "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/c4fec20_upload-1-cc8hw3cy3wzj-frame-1281.jpg",
-      "publishedAt": "2026-12-26T09:32:41.000Z",
-      "sample": false
-    },
-    {
       "id": "vmw0pz",
       "title": "Suspected Russian plane near Porvoo",
       "summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down over central Finland",
@@ -156,17 +332,6 @@
       "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
       "image": "https://s.france24.com/media/display/0efb028c-010e-11f2-a739-216aed18483f/w:1024/p:16x9/EN-20261226-100345-100549-CS.jpg",
       "publishedAt": "2026-12-26T09:31:29.000Z",
-      "sample": false
-    },
-    {
-      "id": "51inq7",
-      "title": "Le Boxing Day, une institution au Royaume-Uni qui peine à séduire les autres grands championnats européens de football",
-      "summary": "Sept rencontres de Premier League sont au programme, samedi 26 décembre, au lendemain des festivités de Noël. Les autres championnats du Big 5 continental, quant à eux, observent une trêve hivernale pour permettre aux joueurs de se ressourcer.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/sport/article/2026/12/26/le-boxing-day-une-institution-au-royaume-uni-qui-peine-a-seduire-les-autres-grands-championnats-europeens-de-football_6825485_3242.html",
-      "image": "https://img.lemde.fr/2026/12/21/74/0/3353/1676/644/322/60/0/0ef401f_ftp-1-k21gyqh6t4ug-2026-12-21t220203z-49983099-up1emcl1p7dj2-rtrmadp-3-soccer-england-che-avl.JPG",
-      "publishedAt": "2026-12-26T09:30:04.000Z",
       "sample": false
     },
     {
@@ -181,39 +346,6 @@
       "sample": false
     },
     {
-      "id": "gvl5cl",
-      "title": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
-      "summary": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, les agents virtuels pour manager sa vie personnelle et professionnelle comme une entreprise du CAC 40.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
-      "image": "https://img.lemde.fr/2026/12/22/827/0/6011/3005/644/322/60/0/056ab4c_upload-1-k4twsf0wkife-sipa-sipausa30592840-000052.jpg",
-      "publishedAt": "2026-12-26T09:00:16.000Z",
-      "sample": false
-    },
-    {
-      "id": "wii12b",
-      "title": "« Qu’y a-t-il de plus sain que les controverses politiques de réveillon à l’heure des bulles algorithmiques ? »",
-      "summary": "Les discussions agitées et les débats enflammés lors des repas Noël et de la Saint-Sylvestre ne sont absolument pas une nouveauté, raconte Philippe Bernard, chroniqueur au « Monde ».",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/26/qu-y-a-t-il-de-plus-sain-que-les-controverses-politiques-de-reveillon-a-l-heure-des-bulles-algorithmiques_6825481_3232.html",
-      "image": "https://img.lemde.fr/2026/12/25/666/0/8000/4000/644/322/60/0/50815e0_upload-1-tovg9fadmwst-afp-20260115-92rx29g-v1-highres-franceenvironmentclimateerosion.jpg",
-      "publishedAt": "2026-12-26T09:00:10.000Z",
-      "sample": false
-    },
-    {
-      "id": "89ught",
-      "title": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-      "summary": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-      "image": "https://img.lemde.fr/2026/12/04/177/0/5309/2654/644/322/60/0/f402c46_ftp-1-ee5m6xeowrvp-2026-12-04t120812z-641625955-rc2z0pavnpbe-rtrmadp-3-business-ai.JPG",
-      "publishedAt": "2026-12-26T09:00:10.000Z",
-      "sample": false
-    },
-    {
       "id": "i8elwt",
       "title": "El Nino-linked landslides kill at least 17 in Ecuador",
       "summary": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday.",
@@ -222,17 +354,6 @@
       "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
       "image": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg",
       "publishedAt": "2026-12-26T08:25:23.000Z",
-      "sample": false
-    },
-    {
-      "id": "ce3lld",
-      "title": "Un jour, une visite pour préparer le bac : décrypter Descartes et Platon au Musée des illusions",
-      "summary": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la philosophie.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/intimites/article/2026/12/26/un-jour-une-visite-pour-preparer-le-bac-decrypter-descartes-et-platon-au-musee-des-illusions_6825479_6190330.html",
-      "image": "https://img.lemde.fr/2026/12/01/247/0/4700/2350/644/322/60/0/2aed2f6_upload-1-yjeanzjn6xcz-moi-amesroom-youngadults-couples-1-1.jpg",
-      "publishedAt": "2026-12-26T08:00:08.000Z",
       "sample": false
     },
     {
@@ -247,47 +368,38 @@
       "sample": false
     },
     {
-      "id": "l5ogg3",
-      "title": "Trois recettes pour recycler les restes de Noël",
-      "summary": "Que faire des morceaux de dinde ou de saumon que vos convives n’auront pas dégustés ? Deux chefs s’emparent de la question et nous livrent leurs solutions, aussi bonnes que réjouissantes.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/m-styles/article/2026/12/26/trois-recettes-pour-recycler-les-restes-de-noel_6825475_4497319.html",
-      "image": "https://img.lemde.fr/2026/12/10/848/0/1333/666/644/322/60/0/b379e25_upload-1-u3r8r5u34ehr-img-4968b.jpg",
-      "publishedAt": "2026-12-26T07:00:06.000Z",
-      "sample": false
-    },
-    {
       "id": "vv9raa",
-      "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-      "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
+      "title": "Polish army says airspace breached by Russian drone",
+      "summary": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on NATO's eastern ​flank after ‌a series of similar incidents. Earlier, Russian strikes on Ukraine's capital Kyiv killed at least one person and wounded 13 others after a 48-hour Christmas ceasefire ended. Read about the da",
       "category": "military",
       "source": "france24",
       "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "image": "https://s.france24.com/media/display/96e0357c-010a-11f2-a27d-93f4f5b28d02/w:1024/p:16x9/Kyiv-BoxingDay.jpg",
+      "image": "https://s.france24.com/media/display/ef1ae1a0-0165-11f2-838b-dda51d11c6f2/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg",
       "publishedAt": "2026-12-26T06:05:34.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
-      "id": "930dcu",
-      "title": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
-      "summary": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble et en exclut d’autres.",
-      "category": "politics",
+      "id": "tn82vk",
+      "title": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers des pays d’Europe de l’Est en pleine guerre froide",
+      "summary": "En septembre 1950, la police française a lancé plusieurs centaines d’arrestations visant principalement des républicains espagnols d’obédience communiste. Soupçonnés d’agir pour le compte de l’URSS, nombre de ces anciens combattants, installés légalement en France, ont été conduits hors du pays.",
+      "category": "military",
       "source": "le-monde",
-      "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
-      "image": "https://img.lemde.fr/2026/12/21/399/0/2480/1240/644/322/60/0/723293b_upload-1-ybtrdz3zdrrg-image-from-rawpixel-id-8864826-original.jpg",
-      "publishedAt": "2026-12-26T05:00:39.000Z",
+      "url": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html",
+      "image": "https://img.lemde.fr/2026/12/21/33/0/3024/1512/644/322/60/0/6cd7fd6_upload-1-rgtddsvhkfoj-img-2082.jpeg",
+      "publishedAt": "2026-12-26T04:30:04.000Z",
       "sample": false
     },
     {
-      "id": "7dtrvq",
-      "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
-      "summary": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
+      "id": "ju6ow7",
+      "title": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+      "summary": "« Macron, histoire d’une révolution manquée » (5/7). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pour répercuter ses opérations de communication et ses messages politiques.",
       "category": "politics",
       "source": "le-monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
-      "image": "https://img.lemde.fr/2026/12/25/104/0/1917/958/644/322/60/0/6cd31d1_upload-1-afkrigpuiqtg-afp-20261128-d8vx7nq-v1-highres-filesfrancepoliticspartiesrnjustice.jpg",
-      "publishedAt": "2026-12-26T05:00:08.000Z",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
+      "image": "https://img.lemde.fr/2026/12/23/1377/0/4000/2000/644/322/60/0/c7020b5_upload-1-m85ikeqlxryy-kzihnioglu-pol-macron-portrait-09022026-22.JPG",
+      "publishedAt": "2026-12-26T04:30:04.000Z",
       "sample": false
     },
     {
@@ -324,17 +436,6 @@
       "sample": false
     },
     {
-      "id": "5u5ndo",
-      "title": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison",
-      "summary": "Le rappeur avait été libéré en novembre de la prison marocaine où il purgeait une peine d’un an ferme, contre sept initialement prononcés, pour « tentative d’enlèvement et de séquestration ». En France, il est soupçonné d’être le commanditaire de trois attaques ayant fait deux morts.",
-      "category": "politics",
-      "source": "le-monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html",
-      "image": "https://img.lemde.fr/2026/12/25/676/0/5389/2694/644/322/60/0/335ab35_upload-1-b8sjta6uipwh-afp-20200117-1ns1ps-v2-highres-musicfrancecultureartsmusicrapportrait.jpg",
-      "publishedAt": "2026-12-25T17:21:28.000Z",
-      "sample": false
-    },
-    {
       "id": "aolc3p",
       "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
       "summary": "Britain's King Charles III warned that new technologies must not be allowed to \"eclipse\" the \"light of humanity\" and described the desire to help those in need as \"the very essence ... of what it means to be human\" in his annual Christmas Day broadcast.",
@@ -343,107 +444,6 @@
       "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
       "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
       "publishedAt": "2026-12-25T17:18:34.000Z",
-      "sample": false
-    },
-    {
-      "id": "34wm0x",
-      "title": "Ex-PM Hasina plans to enter Bangladesh",
-      "summary": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile in India, her potential return has heightened political tensions in Bangladesh, where at least 26 peopl",
-      "category": "society",
-      "source": "france24",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "image": "https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg",
-      "publishedAt": "2026-12-25T16:42:59.000Z",
-      "sample": false
-    },
-    {
-      "id": "cgc2g6",
-      "title": "Myanmar: Tense Christmas in Karen region",
-      "summary": "Myanmar has been gripped by civil war since a military coup in 2021, with civilians bearing the brunt of the violence. In the predominantly Buddhist country, Christian communities are particularly vulnerable. For them, Christmas Eve is a time of celebration but also fear, as the conflict continues to threaten their saf",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region",
-      "image": "https://s.france24.com/media/display/3256bb96-0072-11f2-8284-93f4f5b28d02/w:1024/p:16x9/EN-20261225-151113-151318-CS.jpg",
-      "publishedAt": "2026-12-25T14:50:44.000Z",
-      "sample": false
-    },
-    {
-      "id": "28nwfj",
-      "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-      "summary": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russi",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-      "image": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
-      "publishedAt": "2026-12-25T14:42:36.000Z",
-      "sample": false
-    },
-    {
-      "id": "51e5e3",
-      "title": "Ndjili River overflows banks, causing landslides",
-      "summary": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and ",
-      "category": "environment",
-      "source": "france24",
-      "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-      "image": "https://s.france24.com/media/display/ca8a872e-0065-11f2-a903-216aed18483f/w:1024/p:16x9/EN-20261225-140905-141022-CS.jpg",
-      "publishedAt": "2026-12-25T13:54:41.000Z",
-      "sample": false
-    },
-    {
-      "id": "roas9a",
-      "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-      "summary": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
-      "category": "health",
-      "source": "france24",
-      "url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
-      "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif",
-      "publishedAt": "2026-12-25T12:50:00.000Z",
-      "sample": false
-    }
-  ],
-  "weekly": [
-    {
-      "id": "kawchb",
-      "title": "Pope seeks end to humanity's darkness",
-      "summary": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas.  France 24 correspondent Seema Gupta is in Rome reporting.",
-      "category": "politics",
-      "source": "france24",
-      "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
-      "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg",
-      "publishedAt": "2026-12-25T12:18:27.000Z",
-      "sample": false
-    },
-    {
-      "id": "lb6z9f",
-      "title": "Santa visits war-torn Goma, DRC",
-      "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
-      "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg",
-      "publishedAt": "2026-12-25T11:37:59.000Z",
-      "sample": false
-    },
-    {
-      "id": "ipluvs",
-      "title": "Kyiv, Moscow trade blame over ceasefire violations",
-      "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.",
-      "category": "military",
-      "source": "france24",
-      "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-      "image": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
-      "publishedAt": "2026-12-25T11:33:43.000Z",
-      "sample": false
-    },
-    {
-      "id": "7bls6b",
-      "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-      "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
-      "category": "health",
-      "source": "france24",
-      "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-      "image": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
-      "publishedAt": "2026-12-25T10:38:01.000Z",
       "sample": false
     }
   ],
