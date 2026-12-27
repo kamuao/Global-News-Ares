@@ -2,8 +2,74 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-27T05:02:56.803Z",
+  "updatedAt": "2026-12-27T12:54:00.426Z",
   "daily": [
+    {
+      "id": "yjaq6h",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-27T10:53:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "sqyzz8",
+      "title": "Serbia votes for president in shadow of factory blasts",
+      "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+      "category": "society",
+      "source": "dw",
+      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-27T09:46:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "9wgcwg",
+      "title": "Four killed in helicopter crash in Nepal",
+      "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-27T09:12:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "3rbhxc",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+      "category": "society",
+      "source": "dw",
+      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-27T08:44:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "eryzhg",
+      "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+      "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-27T06:17:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "pw44xr",
+      "title": "India news: Texas couple held over child sexual abuse",
+      "summary": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2026-12-27T05:54:00.000Z",
+      "sample": false
+    },
     {
       "id": "ogwoey",
       "title": "Cuba's president vows 'no surrender' as US tensions rise",
@@ -124,7 +190,9 @@
       "image": null,
       "publishedAt": "2026-12-26T13:47:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "r532p5",
       "title": "Far right in power: How Europe's parties compare to AfD",
@@ -156,74 +224,6 @@
       "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-26T10:47:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "nfp2vk",
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-26T10:10:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "pnm8hy",
-      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "summary": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-26T09:45:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "6qmgks",
-      "title": "Fire at retirement home in Brazil leaves several dead",
-      "summary": "At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-26T08:00:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "9lqlj0",
-      "title": "Iran: Victims without justice one year after protests",
-      "summary": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response.",
-      "category": "society",
-      "source": "dw",
-      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-26T07:40:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "wa3v5",
-      "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-      "summary": "Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-26T07:09:00.000Z",
-      "sample": false
-    }
-  ],
-  "weekly": [
-    {
-      "id": "tvefix",
-      "title": "India news: US couple arrested over alleged child sexual abuse racket",
-      "summary": "The couple allegedly lured children to their Jaipur home and filmed sexually explicit videos to be circulated through Telegram, police said.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/india-news-us-couple-arrested-over-alleged-child-sexual-abuse-racket/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-26T04:56:00.000Z",
       "sample": false
     },
     {
@@ -444,17 +444,6 @@
       "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-20T19:04:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ufk1xd",
-      "title": "Austrian aid group supports Romania's poorest children",
-      "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-20T08:07:00.000Z",
       "sample": false
     }
   ],
