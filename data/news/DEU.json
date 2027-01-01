@@ -2,8 +2,30 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2026-12-31T23:18:21.889Z",
+  "updatedAt": "2027-01-01T06:02:48.766Z",
   "daily": [
+    {
+      "id": "1txdf7",
+      "title": "Germany's foreign policy bets on Ukraine and new alliances",
+      "summary": "Despite a few glimmers of hope, the German government continues to face major foreign policy challenges. Meanwhile, Germans are growing weary of war and crises.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T05:35:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "p030ck",
+      "title": "India news: Race to find 34 people missing under snow in Kashmir",
+      "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T05:22:00.000Z",
+      "sample": false
+    },
     {
       "id": "t9fr64",
       "title": "Pakistan: Dozens killed as Baloch rebels target army post",
@@ -93,12 +115,12 @@
       "sample": false
     },
     {
-      "id": "s9j28c",
-      "title": "Germany news: Revelers and police gear up for NYE celebrations",
+      "id": "yh9681",
+      "title": "Germany news: Revelers and police out in force for NYE celebrations",
       "summary": "As millions party into the new year, German police are wary of potential sporadic violence and are increasing their presence in cities. In Essen, a rare set of triplets was born. Follow DW for more.",
       "category": "military",
       "source": "dw",
-      "url": "https://www.dw.com/en/germany-news-revelers-and-police-gear-up-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/germany-news-revelers-and-police-out-in-force-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-31T10:48:00.000Z",
       "sample": false
@@ -137,12 +159,12 @@
       "sample": false
     },
     {
-      "id": "brgkak",
-      "title": "India news: Scores feared dead after avalanche buries Kashmir village",
-      "summary": "More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.",
+      "id": "5fhqjm",
+      "title": "India news: Dozens dead after avalanche buries Kashmir village",
+      "summary": "More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.",
       "category": "politics",
       "source": "dw",
-      "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-31T09:38:00.000Z",
       "sample": false
@@ -201,7 +223,9 @@
       "image": null,
       "publishedAt": "2026-12-31T06:20:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "ar6afm",
       "title": "Germany 2027: A fateful year for Chancellor Merz?",
@@ -212,9 +236,7 @@
       "image": null,
       "publishedAt": "2026-12-31T05:52:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "e2svd9",
       "title": "'Germany sticks together,' says Merz in New Year's address",
@@ -268,17 +290,6 @@
       "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-30T08:28:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "k0b6wt",
-      "title": "Man charged with murder over Leverkusen building collapse",
-      "summary": "Eight people were killed when an apartment building in Leverkusen, north of Cologne, collapsed this week. One of the tenants now faces multiple charges of murder and attempted murder.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/man-charged-with-murder-over-leverkusen-building-collapse/a-79708217?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-30T07:18:00.000Z",
       "sample": false
     },
     {
