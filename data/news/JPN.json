@@ -2,8 +2,30 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2027-01-01T06:02:51.087Z",
+  "updatedAt": "2027-01-01T19:38:01.822Z",
   "daily": [
+    {
+      "id": "di9acx",
+      "title": "April local elections to test resilience of Takaichi and ruling bloc",
+      "summary": "Voters' financial woes are seen as a key issue, but attention may fall on the challenges surrounding more foreign nationals in the country.",
+      "category": "society",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/580957.jpg",
+      "publishedAt": "2027-01-01T08:08:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "iimr3q",
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "summary": "One exploit could steal web traffic data that might allow hackers to log into a target's accounts without a password or additional authentication.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582037.jpg",
+      "publishedAt": "2027-01-01T06:30:00.000Z",
+      "sample": false
+    },
     {
       "id": "5p5aqh",
       "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
@@ -168,7 +190,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/581026.jpg",
       "publishedAt": "2026-12-31T19:40:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "lbr8vt",
       "title": "Cinema’s arrival in Japan 130 years ago",
@@ -300,9 +324,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581053.jpg",
       "publishedAt": "2026-12-31T06:30:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "u7hqc6",
       "title": "Generative AI certification test gains popularity as Japan lags in AI adoption",
@@ -312,28 +334,6 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/science-health/ai-certification-test-japan/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581196.jpg",
       "publishedAt": "2026-12-31T05:47:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "as41do",
-      "title": "Bank of Japan might be forced to tighten in 2027 more than forecast",
-      "summary": "Inflation and a weak yen mean that two increases might not be enough and that rates might not pause at 2%.",
-      "category": "economy",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/markets/yearedner-boj-monetary/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/580996.jpg",
-      "publishedAt": "2026-12-31T05:23:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "8c5e1m",
-      "title": "Japanese trains face hurdle in India’s bullet train project",
-      "summary": "India has yet to decide whether to adopt a Japanese signal system necessary for their operation.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/japanese-trains-india-bullet-train/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581928.jpg",
-      "publishedAt": "2026-12-31T05:05:00.000Z",
       "sample": false
     }
   ],
