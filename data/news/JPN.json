@@ -2,8 +2,96 @@
   "id": "JPN",
   "name": "Japan",
   "sample": false,
-  "updatedAt": "2027-01-01T19:38:01.822Z",
+  "updatedAt": "2027-01-02T05:32:52.060Z",
   "daily": [
+    {
+      "id": "vya9dq",
+      "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+      "summary": "Tehran said the attack targeted its Fordo atomic site, while U.S. Gulf allies and Israel said they were battling Iranian drone and missile strikes.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582046.jpg",
+      "publishedAt": "2027-01-02T05:19:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "iggkw7",
+      "title": "Taiwan vice president made rare visit to Austria",
+      "summary": "Vice President Hsiao Bi-khim was accompanied by Foreign Minister Lin Chia-lung, a rare trip to Europe by such senior Taiwan officials.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582045.jpg",
+      "publishedAt": "2027-01-02T02:33:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "kl60bu",
+      "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "summary": "Mojtaba Khamenei has not appeared in public since he was injured in a strike that killed his father on the first day of the war.",
+      "category": "military",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582044.jpg",
+      "publishedAt": "2027-01-02T01:40:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "dhcsmx",
+      "title": "NISA program for children to promote early asset building",
+      "summary": "The tax-exemption system for small-lot investments is expected to help prepare funds for children's education and future planning.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582041.jpg",
+      "publishedAt": "2027-01-02T00:14:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "oe9vgw",
+      "title": "South Korean voting systems exporter probed over election woes",
+      "summary": "Special prosecutors are now probing South Korea's National Election Commission after ballot paper shortages marred June's local polls.",
+      "category": "society",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582042.jpg",
+      "publishedAt": "2027-01-01T23:55:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "qwx88h",
+      "title": "Trump’s Cuba fascination began with golf resort dreams, not politics",
+      "summary": "Decades before U.S. President Donald Trump ordered an attack on Cuba, he dreamed of building there.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/news/2027/01/02/world/politics/trump-cuba-fascination-golf-resort/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582043.jpg",
+      "publishedAt": "2027-01-01T23:54:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "1wtrtq",
+      "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+      "summary": "Canadian Prime Minister Mark Carney will be under pressure to publicly stand up for an industry that's both politically and economically important.",
+      "category": "economy",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582040.jpg",
+      "publishedAt": "2027-01-01T23:53:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "8dgfyc",
+      "title": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
+      "summary": "A British dolphin researcher shows how a Japanese education ministry program can connect Japanese universities with foreign talent.",
+      "category": "politics",
+      "source": "japan-times",
+      "url": "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/581525.jpg",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "sample": false
+    },
     {
       "id": "di9acx",
       "title": "April local elections to test resilience of Takaichi and ruling bloc",
@@ -25,7 +113,9 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582037.jpg",
       "publishedAt": "2027-01-01T06:30:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "5p5aqh",
       "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
@@ -190,9 +280,7 @@
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/581026.jpg",
       "publishedAt": "2026-12-31T19:40:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "lbr8vt",
       "title": "Cinema’s arrival in Japan 130 years ago",
@@ -246,94 +334,6 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/society/japan-local-govts-outsider-registration/",
       "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581980.jpg",
       "publishedAt": "2026-12-31T09:18:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "40nsy2",
-      "title": "Major winter storm to hit parts of Japan over New Year holidays",
-      "summary": "A low-pressure system mainly affecting parts of the country along the Sea of Japan is expected to disrupt travel amid holiday season.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581988.jpg",
-      "publishedAt": "2026-12-31T09:03:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "qlocqn",
-      "title": "Asian financial firms sacrifice speed and efficiency as cyber threats mount",
-      "summary": "Asia is particularly exposed due to its rapid adoption of instant payments and growing dependence on shared cloud, payment and market data systems.",
-      "category": "technology",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/markets/asia-financial-firms-cyber-threats/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581978.jpg",
-      "publishedAt": "2026-12-31T08:38:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "j0hyqu",
-      "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-      "summary": "Heavy snowfall has led to multiple avalanches in the Himalayan region, cutting off crucial access routes and leaving thousands stranded.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581986.jpg",
-      "publishedAt": "2026-12-31T08:36:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "up9mj1",
-      "title": "U.S. intelligence has not found Cuba is developing missiles cited by Trump, sources say",
-      "summary": "Trump said he ordered the operation to destroy a covert program that was building, developing and testing missiles and drones that threatened the U.S.",
-      "category": "military",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-intelligence-no-cuba-missiles/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581977.jpg",
-      "publishedAt": "2026-12-31T08:10:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ym1r7q",
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581966.jpg",
-      "publishedAt": "2026-12-31T06:37:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "kkxiga",
-      "title": "Farage’s billions and Burnham’s ascent: The U.K. year in numbers",
-      "summary": "Some key numbers that helped define the U.K. over the past year as Andy Burnham brandishes a shopping list of plans to transform the country in 2027.",
-      "category": "politics",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/farage-burnham-year-uk/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581959.jpg",
-      "publishedAt": "2026-12-31T06:32:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "snu15b",
-      "title": "For Takaichi, 2027 to decide trajectory of her premiership",
-      "summary": "Whether Takaichi can translate her domestic political strength into shaping the strategic environment will be a key question in the year ahead.",
-      "category": "environment",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/japan-sanae-takaichi-2027/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581053.jpg",
-      "publishedAt": "2026-12-31T06:30:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "u7hqc6",
-      "title": "Generative AI certification test gains popularity as Japan lags in AI adoption",
-      "summary": "More are looking to prove their qualifications as artificial intelligence skills are seen as increasingly necessary to keep up in the workplace.",
-      "category": "technology",
-      "source": "japan-times",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/science-health/ai-certification-test-japan/",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581196.jpg",
-      "publishedAt": "2026-12-31T05:47:00.000Z",
       "sample": false
     }
   ],

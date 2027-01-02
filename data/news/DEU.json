@@ -2,8 +2,74 @@
   "id": "DEU",
   "name": "Germany",
   "sample": false,
-  "updatedAt": "2027-01-01T19:37:59.021Z",
+  "updatedAt": "2027-01-02T05:32:48.085Z",
   "daily": [
+    {
+      "id": "xhbeq1",
+      "title": "US, Israel launch new strikes on Iran",
+      "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T23:52:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "o73ng",
+      "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+      "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T22:46:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "59llcr",
+      "title": "Severe storm washes out New Year celebrations across California",
+      "summary": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.",
+      "category": "environment",
+      "source": "dw",
+      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T22:38:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "fcint0",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "summary": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T20:48:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "xiq3ri",
+      "title": "Storm Eric disrupts New Year travel, cuts power across France",
+      "summary": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+      "category": "military",
+      "source": "dw",
+      "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T20:04:00.000Z",
+      "sample": false
+    },
+    {
+      "id": "yr7v5j",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism.",
+      "category": "politics",
+      "source": "dw",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-xml-mrss",
+      "image": null,
+      "publishedAt": "2027-01-01T20:03:00.000Z",
+      "sample": false
+    },
     {
       "id": "2yh8oj",
       "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
@@ -124,7 +190,9 @@
       "image": null,
       "publishedAt": "2027-01-01T05:35:00.000Z",
       "sample": false
-    },
+    }
+  ],
+  "weekly": [
     {
       "id": "dmxx5u",
       "title": "India news: Race to find dozens missing under snow in Kashmir",
@@ -146,9 +214,7 @@
       "image": null,
       "publishedAt": "2026-12-31T21:01:00.000Z",
       "sample": false
-    }
-  ],
-  "weekly": [
+    },
     {
       "id": "o8nyq1",
       "title": "India's space start-ups struggle to lift off commercially",
@@ -158,28 +224,6 @@
       "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-31T18:22:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "vwisxa",
-      "title": "US: Trump signs aviation safety bill after deadly midair collision",
-      "summary": "The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-31T16:18:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "tbpwpm",
-      "title": "After US airstrikes, an uneasy calm in Havana",
-      "summary": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-31T15:46:00.000Z",
       "sample": false
     },
     {
@@ -202,28 +246,6 @@
       "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-xml-mrss",
       "image": null,
       "publishedAt": "2026-12-31T14:45:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "ieq3vq",
-      "title": "Hungary: Man shoots dead 9-year-old Roma girl",
-      "summary": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\"",
-      "category": "politics",
-      "source": "dw",
-      "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-31T13:45:00.000Z",
-      "sample": false
-    },
-    {
-      "id": "h9tfao",
-      "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
-      "summary": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
-      "category": "military",
-      "source": "dw",
-      "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-xml-mrss",
-      "image": null,
-      "publishedAt": "2026-12-31T12:27:00.000Z",
       "sample": false
     },
     {
